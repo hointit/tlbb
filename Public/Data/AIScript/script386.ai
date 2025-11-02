@@ -1,0 +1,24 @@
+;观山海NPC技能 陶华潘涂
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(1424)=1){AIS_ToSkill(1424);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<25&AIS_IsCanSkill(1471)=1){AIS_ToSkill(1471);AIS_SetTimes(5);AIS_SetPRI(35);};人之可诛·附
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<30&AIS_IsCanSkill(1452)=1){AIS_ToSkill(1452);AIS_SetTimes(30);AIS_SetPRI(38);};溪山行旅·精准
+3:if(AIS_GetAIState()=SATTACK&AIS_Rand()<28&AIS_IsCanSkill(1461)=1){AIS_ToSkill(1461);AIS_SetTimes(20);AIS_SetPRI(40);};万箭齐发·附
+4:if(AIS_GetAIState()=SATTACK&AIS_Rand()<50&AIS_IsCanSkill(209)=1){AIS_ToSkill(209);AIS_SetTimes(10);AIS_SetPRI(42);};烽火连城
+5:if(AIS_GetAIState()=SATTACK&AIS_Rand()<5&AIS_IsCanSkill(325)=1){AIS_ToSkill(325);AIS_SetTimes(-1);AIS_SetPRI(34);};静影沉璧
+6:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<95&AIS_IsCanSkill(417)=1){AIS_ToSkill(417);AIS_SetTimes(1);AIS_SetPRI(50);};破天式
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

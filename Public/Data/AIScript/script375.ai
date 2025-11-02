@@ -1,0 +1,23 @@
+;观山海NPC技能 明教
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(513)=1){AIS_ToSkill(513);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<40&AIS_IsCanSkill(1415)=1){AIS_ToSkill(1415);AIS_SetTimes(-1);AIS_SetPRI(40);};在攻击状态20%的机率释放572号技能，次数30
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<30&AIS_IsCanSkill(1416)=1){AIS_ToSkill(1416);AIS_SetTimes(3);AIS_SetPRI(50);};在攻击状态20%的机率释放572号技能，次数30
+3:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<99&AIS_IsCanSkill(1418)=1){AIS_ToSkill(1418);AIS_SetTimes(1);AIS_SetPRI(55);};血少于50%时释放603号技能（群体恐惧），次数3次
+4:if(AIS_GetAIState()=SATTACK&AIS_Rand()<20&AIS_IsCanSkill(195)=1){AIS_ToSkill(195);AIS_SetTimes(10);AIS_SetPRI(45);};在攻击状态20%的机率释放572号技能，次数30
+5:if(AIS_GetAIState()=SATTACK&AIS_Rand()<50&AIS_IsCanSkill(209)=1){AIS_ToSkill(209);AIS_SetTimes(5);AIS_SetPRI(56);};在攻击状态20%的机率释放572号技能，次数30
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

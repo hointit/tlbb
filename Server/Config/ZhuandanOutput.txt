@@ -1,0 +1,393 @@
+INT	INT	INT	INT	INT	INT	INT	STRING
+Index	CrossIndex	ProductID	ProductNum	Rate	Bind	BroadCast	NOTE
+#²úÆ·Ë÷Òý	½»²æË÷Òý	²úÆ·ID	²úÆ·¸öÊý	¼¸ÂÊ	°ó¶¨£¿1°ó¶¨£º0²»°ó¶¨	¹ã²¥£¿1¹ã²¥£º0²»¹ã²¥	±¸×¢
+0	0	30008034	1	120000	0	0	Uy Lñc Chuy¬n Ðän
+1	0	30008048	1	80000	0	0	Uy Lñc Chuy¬n Ðän
+2	0	30503018	1	100000	0	0	Uy Lñc Chuy¬n Ðän
+3	0	30503019	1	100000	0	0	Uy Lñc Chuy¬n Ðän
+4	0	30700203	2	144720	0	0	Uy Lñc Chuy¬n Ðän
+5	0	30900006	1	150000	0	0	Uy Lñc Chuy¬n Ðän
+6	0	50701001	1	15	0	1	Uy Lñc Chuy¬n Ðän
+7	0	50701002	1	15	0	1	Uy Lñc Chuy¬n Ðän
+8	0	50601001	1	75	0	1	Uy Lñc Chuy¬n Ðän
+9	0	50601002	1	75	0	1	Uy Lñc Chuy¬n Ðän
+10	0	50612003	1	75	0	1	Uy Lñc Chuy¬n Ðän
+11	0	50612004	1	75	0	1	Uy Lñc Chuy¬n Ðän
+12	0	50612001	1	75	0	1	Uy Lñc Chuy¬n Ðän
+13	0	50612002	1	75	0	1	Uy Lñc Chuy¬n Ðän
+14	0	50501001	1	375	0	1	Uy Lñc Chuy¬n Ðän
+15	0	50501002	1	375	0	1	Uy Lñc Chuy¬n Ðän
+16	0	50512003	1	375	0	1	Uy Lñc Chuy¬n Ðän
+17	0	50512004	1	375	0	1	Uy Lñc Chuy¬n Ðän
+18	0	50512001	1	375	0	1	Uy Lñc Chuy¬n Ðän
+19	0	50512002	1	375	0	1	Uy Lñc Chuy¬n Ðän
+20	0	30509016	10	35000	0	0	Uy Lñc Chuy¬n Ðän
+21	0	30509020	10	35000	0	0	Uy Lñc Chuy¬n Ðän
+22	0	30502000	10	187500	0	0	Uy Lñc Chuy¬n Ðän
+23	0	30502001	10	37550	0	0	Uy Lñc Chuy¬n Ðän
+24	0	30502002	10	7500	0	0	Uy Lñc Chuy¬n Ðän
+25	1	30008007	1	48300	0	0	Gia Niên Hoa Chuy¬n Ðän
+26	1	30008006	1	48300	0	0	Gia Niên Hoa Chuy¬n Ðän
+27	1	30008033	1	48300	0	0	Gia Niên Hoa Chuy¬n Ðän
+28	1	30503019	1	78700	0	0	Gia Niên Hoa Chuy¬n Ðän
+29	1	30008002	1	78700	0	0	Gia Niên Hoa Chuy¬n Ðän
+30	1	30501169	5	78700	0	0	Gia Niên Hoa Chuy¬n Ðän
+31	1	30700203	2	60000	0	0	Gia Niên Hoa Chuy¬n Ðän
+32	1	30008034	1	125960	0	0	Gia Niên Hoa Chuy¬n Ðän
+33	1	30900006	2	125960	0	0	Gia Niên Hoa Chuy¬n Ðän
+34	1	30607001	1	60000	0	0	Gia Niên Hoa Chuy¬n Ðän
+35	1	30502002	2	78540	0	0	Gia Niên Hoa Chuy¬n Ðän
+36	1	30900045	1	78540	0	0	Gia Niên Hoa Chuy¬n Ðän
+37	1	30008048	1	60000	0	0	Gia Niên Hoa Chuy¬n Ðän
+38	1	10141133	1	10000	0	0	Gia Niên Hoa Chuy¬n Ðän
+39	1	10124104	1	10000	0	0	Gia Niên Hoa Chuy¬n Ðän
+40	1	30402072	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+41	1	30402094	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+42	1	30402092	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+43	1	30402056	1	430	0	1	Gia Niên Hoa Chuy¬n Ðän
+44	1	30402060	1	430	0	1	Gia Niên Hoa Chuy¬n Ðän
+45	1	30402046	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+46	1	30402036	1	430	0	1	Gia Niên Hoa Chuy¬n Ðän
+47	1	30402026	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+48	1	30402095	1	420	0	1	Gia Niên Hoa Chuy¬n Ðän
+49	1	50401001	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+50	1	50401002	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+51	1	50402001	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+52	1	50402002	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+53	1	50402003	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+54	1	50402004	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+55	1	50412003	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+56	1	50412004	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+57	1	50412001	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+58	1	50412002	1	373	0	1	Gia Niên Hoa Chuy¬n Ðän
+59	1	50501001	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+60	1	50501002	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+61	1	50502001	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+62	1	50502002	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+63	1	50502003	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+64	1	50502004	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+65	1	50512003	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+66	1	50512004	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+67	1	50512001	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+68	1	50512002	1	236	0	1	Gia Niên Hoa Chuy¬n Ðän
+69	1	50513004	1	100	0	1	Gia Niên Hoa Chuy¬n Ðän
+70	2	30700203	4	226700	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+71	2	30900006	2	200000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+72	2	30501169	15	200000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+73	2	30008034	3	40000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+74	2	30503019	3	40000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+75	2	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+76	2	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+77	2	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Ðông )
+78	2	50301001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+79	2	50301002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+80	2	50302001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+81	2	50302002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+82	2	50302003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+83	2	50302004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+84	2	50303001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+85	2	50304002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+86	2	50311001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+87	2	50311002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+88	2	50312001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+89	2	50312002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+90	2	50312003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+91	2	50312004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+92	2	50313001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+93	2	50313002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+94	2	50313003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+95	2	50313004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+96	2	50313005	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+97	2	50313006	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+98	2	50314001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+99	2	10141133	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+100	2	10124070	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+101	2	50401001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+102	2	50401002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+103	2	50402001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+104	2	50402002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+105	2	50402003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+106	2	50402004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+107	2	50403001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+108	2	50404002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+109	2	50411001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+110	2	50411002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+111	2	50412001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+112	2	50412002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+113	2	50412003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+114	2	50412004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+115	2	50413001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+116	2	50413002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+117	2	50413003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+118	2	50413004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+119	2	50413005	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+120	2	50413006	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+121	2	50414001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+122	2	30505907	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+123	2	30309703	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+124	2	10124113	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+125	2	10124114	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+126	2	10124115	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+127	2	10124116	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+128	2	10124117	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+129	2	10124118	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+130	2	10124119	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+131	2	10124120	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+132	2	10124121	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+133	2	30504101	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Ðông )
+134	3	30700203	4	177600	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+135	3	30900006	2	100000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+136	3	30501167	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+137	3	30501358	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+138	3	30501356	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+139	3	30900056	1	10000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+140	3	30501169	15	180000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+141	3	30008034	3	40000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+142	3	30503019	3	40000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+143	3	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+144	3	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+145	3	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( B¡c )
+146	3	30900057	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+147	3	50301001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+148	3	50301002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+149	3	50302001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+150	3	50302002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+151	3	50302003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+152	3	50302004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+153	3	50303001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+154	3	50304002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+155	3	50311001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+156	3	50311002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+157	3	50312001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+158	3	50312002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+159	3	50312003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+160	3	50312004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+161	3	50313001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+162	3	50313002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+163	3	50313003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+164	3	50313004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+165	3	50313005	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+166	3	50313006	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+167	3	50314001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+168	3	10141133	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+169	3	10124070	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+170	3	50401001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+171	3	50401002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+172	3	50402001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+173	3	50402002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+174	3	50402003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+175	3	50402004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+176	3	50403001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+177	3	50404002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+178	3	50411001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+179	3	50411002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+180	3	50412001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+181	3	50412002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+182	3	50412003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+183	3	50412004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+184	3	50413001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+185	3	50413002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+186	3	50413003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+187	3	50413004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+188	3	50413005	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+189	3	50413006	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+190	3	50414001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+191	3	30309605	1	100	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+192	3	10124113	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+193	3	10124114	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+194	3	10124115	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+195	3	10124116	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+196	3	10124117	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+197	3	10124118	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+198	3	10124119	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+199	3	10124120	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+200	3	10124121	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+201	3	30504102	1	200	0	1	Løc Hþp Chuy¬n Ðän ( B¡c )
+202	4	30700203	4	196000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+203	4	20307001	1	120000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+204	4	30501167	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+205	4	30501358	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+206	4	30501356	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+207	4	30501169	15	180000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+208	4	30503019	3	40000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+209	4	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+210	4	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+211	4	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Tây )
+212	4	50301001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+213	4	50301002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+214	4	50302001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+215	4	50302002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+216	4	50302003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+217	4	50302004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+218	4	30008048	1	60000	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+219	4	50321001	1	300	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+220	4	50321002	1	300	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+221	4	50321003	1	300	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+222	4	50321004	1	300	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+223	4	10124101	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+224	4	30309703	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+225	4	50601001	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+226	4	50601002	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+227	4	50602001	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+228	4	50602002	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+229	4	50602003	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+230	4	50602004	1	200	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+231	4	50621001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+232	4	50621002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+233	4	50621003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+234	4	50621004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+235	4	30504103	1	500	0	1	Løc Hþp Chuy¬n Ðän ( Tây )
+236	5	30700203	4	159800	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+237	5	20307001	1	100000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+238	5	30501167	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+239	5	30501358	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+240	5	30501356	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+241	5	30501169	15	150000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+242	5	30502002	5	20000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+243	5	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+244	5	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+245	5	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Nam )
+246	5	50301001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+247	5	50301002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+248	5	50302001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+249	5	50302002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+250	5	50302003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+251	5	50302004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+252	5	50303001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+253	5	50304002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+254	5	50311001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+255	5	50311002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+256	5	50313001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+257	5	50313002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+258	5	50313003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+259	5	50313004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+260	5	50313005	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+261	5	50314001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+262	5	30402096	1	5000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+263	5	30402097	1	5000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+264	5	30402098	1	5000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+265	5	30402099	1	5000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+266	5	30402051	1	4000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+267	5	30402052	1	4000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+268	5	30402053	1	4000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+269	5	30402054	1	4000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+270	5	30402012	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+271	5	30402014	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+272	5	30402016	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+273	5	30402018	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+274	5	30402020	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+275	5	30402068	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+276	5	30402070	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+277	5	30402074	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+278	5	30402062	1	3000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+279	5	30501171	1	50000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+280	5	10124101	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+281	5	30008048	1	40000	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+282	5	30505907	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+283	5	10141145	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+284	5	30402021	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+285	5	50621001	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+286	5	50621002	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+287	5	50621003	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+288	5	50621004	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+289	5	30504104	1	500	0	1	Løc Hþp Chuy¬n Ðän ( Nam )
+290	6	30700203	4	174400	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+291	6	20307001	1	100000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+292	6	30501167	2	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+293	6	30501358	2	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+294	6	30501356	2	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+295	6	30501169	15	150000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+296	6	30502002	5	20000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+297	6	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+298	6	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+299	6	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( HÕ )
+300	6	50301001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+301	6	50301002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+302	6	50302001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+303	6	50302002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+304	6	50302003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+305	6	50302004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+306	6	50303001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+307	6	50304002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+308	6	50311001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+309	6	50311002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+310	6	50313001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+311	6	50313002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+312	6	50313003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+313	6	50313005	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+314	6	50314001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+315	6	30008048	1	40000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+316	6	10141133	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+317	6	10124022	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+318	6	30309605	1	100	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+319	6	30504106	1	500	0	1	Løc Hþp Chuy¬n Ðän ( HÕ )
+320	7	30700203	4	184860	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+321	7	20307001	1	150000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+322	7	30501167	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+323	7	30501358	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+324	7	30501356	2	50000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+325	7	30501169	15	180000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+326	7	30502002	5	20000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+327	7	30607001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+328	7	31000001	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+329	7	31000003	1	80000	0	0	Løc Hþp Chuy¬n Ðän ( Thßþng )
+330	7	50301001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+331	7	50301002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+332	7	50302001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+333	7	50302002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+334	7	50302003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+335	7	50302004	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+336	7	50303001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+337	7	50304002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+338	7	50311001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+339	7	50311002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+340	7	50313001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+341	7	50313002	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+342	7	50313003	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+343	7	50313005	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+344	7	50314001	1	1000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+345	7	30008048	1	40000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+346	7	10141133	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+347	7	10124022	1	10000	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+348	7	30309605	1	100	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+349	7	30504105	1	40	0	1	Løc Hþp Chuy¬n Ðän ( Thßþng )
+350	8	30503019	1	12420	0	0	Th¥n Ng÷c HÕp
+351	8	30502000	10	50000	0	0	Th¥n Ng÷c HÕp
+352	8	30502001	10	50000	0	0	Th¥n Ng÷c HÕp
+353	8	30502002	10	50000	0	0	Th¥n Ng÷c HÕp
+354	8	30501167	2	80000	0	0	Th¥n Ng÷c HÕp
+355	8	30501358	2	80000	0	0	Th¥n Ng÷c HÕp
+356	8	30501356	2	80000	0	0	Th¥n Ng÷c HÕp
+357	8	30503119	1	100000	0	1	Th¥n Ng÷c HÕp
+358	8	30503120	1	100000	0	1	Th¥n Ng÷c HÕp
+359	8	20310020	10	200000	0	1	Th¥n Ng÷c HÕp
+360	8	10124154	1	50000	0	1	Th¥n Ng÷c HÕp
+361	8	10141140	1	50000	0	1	Th¥n Ng÷c HÕp
+362	8	10141136	1	50000	0	1	Th¥n Ng÷c HÕp
+363	8	30309683	1	5000	0	1	Th¥n Ng÷c HÕp
+364	8	30309161	1	10000	0	1	Th¥n Ng÷c HÕp
+365	8	30309174	1	10000	0	1	Th¥n Ng÷c HÕp
+366	8	50301001	1	500	0	1	Th¥n Ng÷c HÕp
+367	8	50301002	1	500	0	1	Th¥n Ng÷c HÕp
+368	8	50302001	1	500	0	1	Th¥n Ng÷c HÕp
+369	8	50302002	1	500	0	1	Th¥n Ng÷c HÕp
+370	8	50302003	1	500	0	1	Th¥n Ng÷c HÕp
+371	8	50302004	1	500	0	1	Th¥n Ng÷c HÕp
+372	8	50303001	1	2000	0	1	Th¥n Ng÷c HÕp
+373	8	50304002	1	2000	0	1	Th¥n Ng÷c HÕp
+374	8	50311001	1	2000	0	1	Th¥n Ng÷c HÕp
+375	8	50311002	1	2000	0	1	Th¥n Ng÷c HÕp
+376	8	50313001	1	2000	0	1	Th¥n Ng÷c HÕp
+377	8	50313002	1	2000	0	1	Th¥n Ng÷c HÕp
+378	8	50313003	1	2000	0	1	Th¥n Ng÷c HÕp
+379	8	50313005	1	2000	0	1	Th¥n Ng÷c HÕp
+380	8	50314001	1	2000	0	1	Th¥n Ng÷c HÕp
+381	8	50321001	1	300	0	1	Th¥n Ng÷c HÕp
+382	8	50321002	1	300	0	1	Th¥n Ng÷c HÕp
+383	8	50321003	1	300	0	1	Th¥n Ng÷c HÕp
+384	8	50321004	1	300	0	1	Th¥n Ng÷c HÕp
+385	8	30402021	1	300	0	1	Th¥n Ng÷c HÕp
+386	8	50621001	1	20	0	1	Th¥n Ng÷c HÕp
+387	8	50621002	1	20	0	1	Th¥n Ng÷c HÕp
+388	8	50621003	1	20	0	1	Th¥n Ng÷c HÕp
+389	8	50621004	1	20	0	1	Th¥n Ng÷c HÕp

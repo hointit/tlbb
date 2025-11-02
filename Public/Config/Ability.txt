@@ -1,0 +1,63 @@
+INT	STRING	INT	INT	STRING	INT	INT	INT	FLOAT	INT	INT	STRING	INT	STRING	INT	STRING	INT	INT	INT	INT	INT
+ID	Ãû³Æ$1$	ËùÐèµÈ¼¶	×î¸ßµÈ¼¶	Éý¼¶ÐèÇóºÍÏûºÄ±í	²Ù×÷Ê±¼ä»ùÊý	¹¤¾ßID	¹¤¾ßID2	¸¨ÖúÆ½Ì¨µÄÓÐÐ§¾àÀë	¸¨ÖúÆ½Ì¨ID	²Ù×÷¶¯×÷ID	Í¼±ê	¶ÔÓ¦¶¯×÷±íÏÖ¹¤¾ß±àºÅ£¨Itemvisuallocator)	¼¼ÄÜËµÃ÷$1$	ÊÇ·ñÓÐºÏ³É½çÃæ	½ø¶ÈÌõÏÔÊ¾µÄ×Ö$1$	ÏûºÄ»îÁ¦»¹ÊÇ¾«Á¦£¨0±íÊ¾²»ÏûºÄ»îÁ¦¾«Á¦£¬1±íÊ¾ÏûºÄ»îÁ¦£¬2±íÊ¾ÏûºÄ¾«Á¦£¬3±íÊ¾ÏûºÄ»îÁ¦ºÍ¾«Á¦£©	¿ªÊ¼Ê±²¥·ÅµÄÉùÒô	ÊÇ·ñÑ­»· 0£º²»Ñ­»· 1£ºÑ­»·	³É¹¦Ê±²¥·ÅµÄÉùÒô	Ê§°ÜÊ±²¥·ÅµÄÉùÒô
+1	N¤u Nß¾ng	-1	10	pengren.txt	5000	-1	-1	5	-1	118	CommonLiveSkill_6	-1	Dân l¤y cái ån làm g¯c, thñc ph¦m giúp h°i phøc th¬ lñc và nµi lñc. Cá, th¸t lß½ng thñc ð«u dùng ð¬ tÕo ra món ngon.#rMu¯n tìm hi¬u thª gi¶ ¦m thñc không? Hãy ðªn Thiên Hoang C± Cänh thØ xem.	1	N¤u Nß¾ng	1	250	0	-1	-1
+2	Chª Dßþc	15	10	zhiyao.txt	5000	-1	-1	5	1	118	CommonLiveSkill_10	-1	Không mu¯n b¸ b®nh? Mu¯n tr· nên cß¶ng tráng? Ðem thäo dßþc ði luy®n ðan ði.#rMu¯n tìm hi¬u Linh Dßþc? Ði Thiên Hoang C± Cänh tìm hi¬u ði.	1	Chª Dßþc	1	252	0	-1	-1
+3	Khäm	-1	10	putongshenghuo.txt	5000	-1	-1	-1	-1	118	CommonLiveSkill_4	-1	Thêm vào trang b¸ cüa ngß½i Bäo ThÕch v×a lµng lçy v×a có giá tr¸ sØ døng này có th¬ tång sÑc chiªn ð¤u cüa ngß½i	2	Khäm	2	253	1	-1	-1
+4	Ðúc	20	10	zhuzao.txt	5000	-1	-1	5	2	118	CommonLiveSkill_7	-1	Mu¯n làm t¯t các công vi®c, phäi có døng cø t¯t. Hãy dùng qu£ng trên dàn ð¬ ðúc ra mµt lßÞi ðao s¡c bén mà ngß½i yêu thích ði	1	Ðúc	1	253	1	-1	-1
+5	May M£c	25	10	fengren.txt	5000	-1	-1	5	4	118	CommonLiveSkill_5	-1	Vû y nghê thß¶ng, ngân giáp kim khäi, chï c¥n ngß½i thích thì l¤y các sän ph¦m d®t này ði may ði	1	May M£c	1	254	0	-1	-1
+6	Công Ngh®	25	10	gongyi.txt	5000	-1	-1	5	5	118	CommonLiveSkill_11	-1	Các loÕi trang sÑc ð©p ð¨, ð° v§t xinh x¡n ngß½i ð«u có th¬ làm, hãy tìm Bàn Thü Công	1	Công Ngh®	2	252	1	-1	-1
+7	Khai Khoáng	20	10	caikuang.txt	6000	10102012	-1	3	-1	142	CommonLiveSkill_3	363	Khoáng thÕch l¤p lánh chôn d¤u ngoài ð°ng hoang, hãy dùng cu¯c ðào qu£ng ðào lên ði	-1	Khai Khoáng	1	248	1	-1	-1
+8	Hái Dßþc	15	10	caiyao.txt	6000	10102013	-1	3	-1	121	CommonLiveSkill_2	361	Ngß½i s¨ th¤y ngoài ð°ng có r¤t nhi«u thäo dßþc, hãy dùng li«m hái dßþc ði hái v« ði	-1	Hái Dßþc	1	249	1	-1	-1
+9	Câu Cá	10	10	diaoyu.txt	41000	10100031	10100032	3	-1	119	CommonLiveSkill_9	362	Hãy c¥m c¥n câu ðªn b¶ sông ði, cá ðang ðþi ngß½i	-1	Câu Cá	0	251	0	-1	-1
+10	Tr°ng Tr÷t	10	10	zhongzhi.txt	5000	-1	-1	3	-1	120	CommonLiveSkill_1	-1	Có th¬ gieo hÕt và thu hoÕch trên ð°ng ruµng	-1	G£t	1	249	1	-1	-1
+11	Khai Quang	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_1	-1	V¾i sñ gia trì cüa Ph§t ¤n, dßþc li®u s¨ tr· nên th¥n kÏ	1	Khai Quang	1	252	0	-1	-1
+12	Thánh Höa Thu§t	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_2	-1	LØa luy®n ðan có th¬ tôi luy®n thäo dßþc thành v§t ph¦m mÕnh m¨ h½n	1	Thánh Höa Thu§t	1	252	0	-1	-1
+13	N¤u Rßþu	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_3	-1	Dùng rßþu làm nguyên li®u, cho thêm thäo dßþc và côn trùng vào chª thành rßþu thu¯c	1	N¤u Rßþu	1	252	0	-1	-1
+14	Huy«n Bång Thu§t	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_4	-1	Bång tinh ngàn nåm h¤p thu tinh hoa cüa dßþc li®u tr· nên th¥n kÏ h½n	1	Huy«n Bång Thu§t	2	252	0	-1	-1
+15	Chª C±	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_9	-1	Cho trùng ðµc ån dßþc li®u nó s¨ giúp ngß½i ðßþc nhi«u vi®c	1	Chª C±	2	252	0	-1	-1
+16	Chª Ðµc	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_5	-1	Th§t khó tß·ng tßþng thäo dßþc cÑu ngß¶i và trùng ðµc hÕi ngß¶i trµn lçn v¾i nhau s¨ tÕo ra cái gì	1	Chª Ðµc	2	252	0	-1	-1
+17	Chª Phù	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_6	-1	L¤y nß¾c thu¯c v¨ bùa lên gi¤y s¨ có công hi®u mà ngß½i không th¬ nghî ðªn	1	Chª Phù	2	252	0	-1	-1
+18	Luy®n Ðan	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_7	-1	Tác døng cüa s¯ ðan dßþc này là dßþc ph¦m thông thß¶ng khó mà ð¸ch n±i	1	Luy®n Ðan	1	252	0	-1	-1
+19	KÏ Môn Ðµn Giáp 	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill_8	-1	Nß¾c thu¯c v¨ thành tranh có tác døng th¥n kÏ	1	KÏ Môn Ðµn Giáp 	1	252	0	-1	-1
+20	Công Trình H÷c	10	99	assistant.txt	5000	-1	-1	-1	-1	118	Food_1	-1	Tr¯ng	1	Công Trình H÷c	1	-1	0	-1	-1
+21	Tr× Ma	10	200	assistant.txt	5000	-1	-1	1	-1	132	Food_1	-1	Tr¯ng	-1	Tr× Ma	1	-1	0	-1	-1
+22	Ðào Báu V§t	10	100	assistant.txt	5000	-1	-1	1	-1	132	Food_1	-1	Kho báu cüa ngß¶i xßa · ðâu? KÛ nång ðào bäo v§t dÕy ngß½i, tìm bäo v§t, ðào bäo v§t	-1	Ðào Báu V§t	1	-1	0	-1	-1
+23	Bào Thß½ng	10	50	assistant.txt	0	-1	-1	-1	-1	-1	Food_1	-1	Mu¯n làm cho mình giàu có nh¤t thiên hÕ không? V§y thì hãy làm mµt thß½ng nhân thông minh sáng su¯t ði	-1	Bào Thß½ng	1	-1	0	-1	-1
+24	Ép Giá	10	1	assistant.txt	0	-1	-1	-1	-1	-1	Food_1	-1	Phäi ép giá là chính, mua vào v¾i giá th¤p s¨ giúp ngß½i tiªt ki®m ti«n	-1	Ép Giá	1	-1	0	-1	-1
+25	Bán ChÕy	10	1	assistant.txt	0	-1	-1	-1	-1	-1	Food_1	-1	Tång giá cä hàng hóa ngß½i có th¬ kiªm l¶i nhi«u h½n mµt chút	-1	Bán ChÕy	1	-1	0	-1	-1
+26	Ðang thao tác	-1	12	assistant.txt	5000	-1	-1	2	-1	118	Food_1	-1	Trong thao tác, KÛ nång này không c¥n hi¬n th¸, ð¬ sØ døng cho nhi®m vø m· hàng hóa	-1	Ðang thao tác	1	-1	0	-1	-1
+27	Dßþc Lý	10	99	yaoli.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_10	-1	B± trþ kÛ nång chª dßþc, giäm ðµ tiêu hao hoÕt lñc khi chª dßþc.	-1	Dßþc Lý	0	-1	0	-1	-1
+28	DßÞng Sinh Pháp	10	99	yangsheng.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_11	-1	B± trþ kÛ nång n¤u ån, giäm ðµ tiêu hao hoÕt lñc khi n¤u ån.	-1	DßÞng Sinh Pháp	0	-1	0	-1	-1
+29	Ph§t Pháp	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_1	-1	B± trþ kÛ nång khai quang, giäm ðµ tiêu hao hoÕt lñc khi khai quang, kÛ nång s¯ng ðµc môn cüa phái Thiªu Lâm.	-1	Ph§t Pháp	0	-1	0	-1	-1
+30	Thái Höa Thu§t 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_2	-1	B± trþ kÛ nång thánh höa thu§t, giäm ðµ tiêu hao hoÕt lñc cüa thánh höa thu§t, kÛ nång s¯ng ðµc môn cüa phái Minh Giáo.	-1	Thái Höa Thu§t 	0	-1	0	-1	-1
+31	Liên Hoa LÕc 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_3	-1	B± trþ kÛ nång n¤u rßþu, giäm ðµ tiêu hao hoÕt lñc khi n¤u rßþu, kÛ nång s¯ng ðµc môn cüa phái Cái Bang.	-1	Liên Hoa LÕc 	0	-1	0	-1	-1
+32	Thái Bång Thu§t 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_4	-1	B± trþ kÛ nång huy«n bång thu§t, giäm ðµ tiêu hao hoÕt lñc cüa huy«n bång thu§t, kÛ nång s¯ng ðµc môn cüa phái Thiên S½n.	-1	Thái Bång Thu§t 	0	-1	0	-1	-1
+33	Kinh MÕch Bách Quyªt	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_9	-1	KÛ nång chª c± b± trþ, giäm tiêu hao hoÕt lñc chª c±, kÛ nång s¯ng cüa Thiên Long Phái. 	-1	Kinh MÕch Bách Quyªt	0	-1	0	-1	-1
+34	Dçn Trùng Thu§t 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_5	-1	B± trþ kÛ nång chª ðµc, giäm ðµ tiêu hao hoÕt lñc khi chª ðµc, kÛ nång s¯ng ðµc môn cüa phái Tinh Túc.	-1	Dçn Trùng Thu§t 	0	-1	0	-1	-1
+35	Tâm Linh Thu§t 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_6	-1	B± trþ kÛ nång chª phù, giäm ðµ tiêu hao hoÕt lñc khi chª phù, kÛ nång s¯ng ðµc môn cüa phái Nga Mi.	-1	Tâm Linh Thu§t 	0	-1	0	-1	-1
+36	ÐÕo Pháp 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_7	-1	B± trþ kÛ nång luy®n ðan, giäm ðµ tiêu hao hoÕt lñc khi luy®n ðan, kÛ nång s¯ng ðµc môn cüa phái Võ Ðang.	-1	ÐÕo Pháp 	0	-1	0	-1	-1
+37	Løc Ngh® Phong C¯t 	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill_8	-1	B± trþ kÛ nång kÏ môn ðµn giáp, giäm ðµ tiêu hao hoÕt lñc cüa kÏ môn ðµn giáp, kÛ nång s¯ng ðµc môn cüa phái Tiêu Dao.	-1	Løc Ngh® Phong C¯t 	0	-1	0	-1	-1
+38	KÜ Thu§t	30	1	assistant.txt	5000	-1	-1	-1	-1	-1	RideHeader1_1	-1	KÜ Thu§t	-1	KÜ Thu§t	0	-1	0	-1	-1
+39	 Chï Xích Thiên Nhai	10	3	dingweifu.txt	10000	-1	-1	-1	-1	118	Charm_4	-1	SØ døng kÛ nång này có th¬ chª tÕo ra loÕi phù tr· v« ð¸a ði¬m ðã ð¸nh.	1	 Chï Xích Thiên Nhai	1	-1	0	-1	-1
+40	HoÕt Huyªt	10	100	assistant.txt	0	-1	-1	-1	-1	-1	CommonLiveSkill_12	-1	Tång gi¾i hÕn sinh lñc	-2	HoÕt Huyªt	0	-1	0	-1	-1
+41	DßÞng Khí	10	100	assistant.txt	0	-1	-1	-1	-1	-1	CommonLiveSkill_13	-1	Tång gi¾i hÕn khí	-2	DßÞng Khí	0	-1	0	-1	-1
+42	Cß¶ng Thân	10	100	assistant.txt	0	-1	-1	-1	-1	-1	CommonLiveSkill_14	-1	Tång gi¾i hÕn hoÕt lñc	-2	Cß¶ng Thân	0	-1	0	-1	-1
+43	Ki®n Th¬	10	100	assistant.txt	0	-1	-1	-1	-1	-1	CommonLiveSkill_15	-1	Tång gi¾i hÕn tinh lñc	-2	Ki®n Th¬	0	-1	0	-1	-1
+44	Tu Thân	10	100	assistant.txt	0	-1	-1	-1	-1	-1	CommonLiveSkill_16	-1	Tång t¯c ðµ phát tri¬n hoÕt lñc	-2	Tu Thân	0	-1	0	-1	-1
+45	T¯ Th¬	10	100	assistant.txt	0	-1	-1	-1	-1	-1	MenpaiLiveSkill2_8	-1	Tång t¯c ðµ phát tri¬n tinh lñc	-2	T¯ Th¬	0	-1	0	-1	-1
+46	Tinh luy®n	10	1	assistant.txt	5000	-1	-1	-1	-1	118	TaskTools4_13	-1	Tinh luy®n thiên chú, th¥n binh hþp thành, vû khí s¡c bén	1	Tinh luy®n	0	253	1	-1	-1
+47	Tinh chª	10	1	assistant.txt	5000	-1	-1	-1	-1	118	TaskTools4_14	-1	Tinh chª tiên chÑc, c¦m bao ng÷c ðai, hµ th¬ th¥n giáp	1	Tinh chª	0	254	1	-1	-1
+48	Tinh công	10	1	assistant.txt	5000	-1	-1	-1	-1	118	TaskTools4_15	-1	Tinh công linh tÕo, hi«n khí thành hình, hµ chü tinh h°n	1	Tinh công	0	252	1	-1	-1
+49	Gia công nguyên li®u	10	1	cailiaojiagong.txt	5000	-1	-1	-1	-1	118	CommonLiveSkill2_1	-1	SØ døng kÛ nång này có th¬ gia công thành nhæng nguyên li®u mà kÛ nång s¯ng may vá, ðúc, công ngh® c¥n.	1	Gia công nguyên li®u	0	252	1	-1	-1
+50	Chi vi®n tri«u ðình	-1	12	assistant.txt	120000	-1	-1	2	-1	118	Food_1	-1	Chi vi®n tri«u ðình	-1	Chi vi®n tri«u ðình	0	-1	0	-1	-1
+51	Bang hµi tuyên chiªn ðào khoáng	-1	12	assistant.txt	15000	-1	-1	2	-1	142	Food_1	-1	Bang hµi tuyên chiªn ðào khoáng	-1	Khai Khoáng	0	248	1	-1	-1
+52	Ma L® Thu§t	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	Medicine5_12	-1	Nhæng Binh Phù ngâm trong thäo dßþc này có th¬ duy trì nång lñc chiªn ð¤u, qua mµt th¶i gian các hÕ s¨ hi¬u ðßþc ði¬m tuy®t di®u cüa phù này.	1	Ma L® Thu§t	1	252	0	-1	-1
+53	Bói Toán	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	Medicine5_12	-1	B± trþ kÛ nång Ma L® Thu§t, giäm tiêu hao hoÕt lñc khi sØ døng Ma L® Thu§t, kÛ nång s¯ng ð£c bi®t chï Mµ Dung Thª Gia có.	-1	Bói Toán	0	-1	0	-1	-1
+54	Thu th§p Huy«n Tinh	-1	12	assistant.txt	10000	-1	-1	2	-1	717	CommonLiveSkill_3	-1	Nh§n cách thu th§p Th¤t Thái  Huy«n Tinh.#r Nh¤p trái chuµt lên Th¤t Thái  Huy«n Tinh ð¬ thu th§p, và sØ døng.	-1	Thu th§p Huy«n Tinh	0	2119	1	-1	-1
+55	Ðang v§n công	-1	12	assistant.txt	5000	-1	-1	2	-1	118	Food_1	-1	Trong thao tác, KÛ nång này không c¥n hi¬n th¸, ð¬ sØ døng cho nhi®m vø m· hàng hóa	-1	Ðang v§n công	0	-1	0	-1	-1
+56	Biên NÕp Thu§t	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill3_2	-1	KÛ Nång S¯ng Môn Phái cüa Ðß¶ng Môn, ð¬ mµt s¯ loài cö ðµc, cö thu¯c vào trong túi may lÕi, tÕo ra sän ph¦m khá hi®u quä.	1	Biên NÕp	2	252	0	-1	-1
+57	Phân Bi®t Bách Thäo	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill3_1	-1	KÛ nång Biên NÕp Thu§t Phø Trþ, giäm t¯n hoÕt lñc cüa Biên NÕp Thu§t, kÛ nång s¯ng cüa Ðß¶ng Môn.	-1	Phân Bi®t Bách Thäo	0	-1	0	-1	-1
+58	QuÖ C¯c Phù Løc	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill3_3	-1	QuÖ C¯c môn nhân chú tr÷ng tu thân dßÞng tánh, QuÖ C¯c môn nhân ðã ðßa sñ äo di®u ð¤t tr¶i vào Thu§t Phù Løc v¨ trên Linh Ng÷c, khi chiªn ð¤u kích hoÕt Phù Løc dùng r¤t hay	1	QuÖ C¯c Phù Løc	2	252	0	-1	-1
+59	Linh Ng÷c Thu§t	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill3_4	-1	QuÖ C¯c kª th×a thu§t dßÞng ng÷c ðã ngàn nåm. Nªu ðem Linh Ng÷c dßÞng ðßþc dùng chª tÕo Phù Løc s¨ tång uy lñc Phù Løc.	-1	Linh Ng÷c Thu§t	0	-1	0	-1	-1
+60	Thu§t Tìm Ngu°n G¯c	10	10	menpaishenghuo.txt	5000	-1	-1	-1	-1	118	MenpaiLiveSkill3_5	-1	Thu§t Tìm Ngu°n G¯c c¥n nghi«n ngçm nhi«u l¥n, ghi lÕi cäm nghî vào s± tay. Sau này ôn lÕi, ¡t có th¬ tång thêm công lñc.	1	Thu§t Tìm Ngu°n G¯c	2	252	0	-1	-1
+61	Thông cäm	10	100	shenghuofuzhu.txt	5000	-1	-1	-1	-1	-1	MenpaiLiveSkill3_6	-1	KÛ thu§t cäm nh§n, có th¬ tñ thân cäm nh§n sñ v§t và tß½ng thông lçn nhau. Nªu khi nghiên cÑu tìm ngu°n g¯c dùng kÛ thu§t này s¨ có hi®u quä cao h½n	-1	Thông cäm	0	-1	0	-1	-1

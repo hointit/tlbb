@@ -1,0 +1,25 @@
+INT	INT	INT	STRING
+index	isShow	mode	info$1$
+#<0>index	Ë÷Òý		
+#<1>isShow	ÊÇ·ñÏÔÊ¾		
+#<2>mode	·¢²¼Ä£Ê½£º0£¬ÆÕÍ¨Í¨¸æ£»1£¬ÐÇÆÚÍ¨¸æ¡¶NotifyWeek¡·£»2£¬ÈÕÆÚÍ¨¸æ¡¶NotifyDate¡·£»3£¬ÉúÈÕÍ¨¸æ£»4£¬µÇÂ¼Í¨¸æ£¨¸ñÊ½¹Ì¶¨£©		
+#<3>info	ÏûÏ¢ÄÚÈÝ		
+#			
+0	1	0	Chào m×ng bÕn vào thª gi¾i #cff0000(Túy Giang S½n)!
+1	1	4	#WTh¶i gian onine l¥n trß¾c là #cff0000 Nåm %d Tháng %d Ngày %d - %d gi¶#W.
+#2	0	0	Ðªn lúc thông báo.
+#3	0	1	
+#4	1	3	Hôm nay là sinh nh§t bÕn, chúc bÕn sinh nh§t vui vë!
+#5	1	0	Ngß¶i ch½i thân mªn, chào m×ng bÕn ðªn v¾i Túy Giang S½n. Sñ ki®n Bäo bäo song hß·ng pháo ðã kªt thúc. Quái v§t s¨ không r¾t nhân v§t næa, nhßng th¶i gian ð±i thß·ng s¨ b¸ lùi lÕi ðªn ngày 20 tháng 4. Xin ngß¶i ch½i ðã thu th§p ðü nhân v§t nhßng chßa thñc hi®n rút thåm càng s¾m càng t¯t, hãy ðªn Cung Thái Vân (170,122) · ÐÕi Lý ð¬ tham gia rút thåm. Sau ngày 20 tháng 4, Cung Thái Vân s¨ ðóng chÑc nång rút thåm và trao ð±i buff.
+#6	1	5	#W th¶i gian onine l¥n trß¾c là #cff0000Nåm %d Tháng %d Ngày %d - %d gi¶#W.
+#7	1	0	Chào m×ng bÕn vào thª gi¾i ( Túy Giang S½n ), Thành ph¯ chính m¾i Thành ph¯ c± Lâu Lan, nhi®m vø phiêu lßu m¾i, liên minh bang hµi,. ð«u n¢m trong bän m· rµng Sa MÕc Mê Thành, ðang ch¶ bÕn khám phá
+#8	1	0	Ban ði«u hành s¨ không chü ðµng yêu c¥u ngß¶i ch½i cung c¤p m§t kh¦u, m¶i các ngß¶i ch½i thích ðáng bäo quän tài khoän, ð×ng tiªt lµ m§t kh¦u cho ngß¶i khác!
+#9	1	0	ChÑc nång ràng buµc bäo m§t ði®n thoÕi là bi®n pháp bäo v® tài khoän an toàn và ti®n lþi nh¤t hi®n nay và hoàn toàn mi­n phí, không th¬ sØ døng ð°ng th¶i tính nång ràng buµc bäo m§t ði®n thoÕi và ràng buµc thë bäo m§t nhßng có th¬ ràng buµc v¾i máy tính, di ðµng và ip Phß½ng pháp ràng buµc c¯ ð¸nh ðßþc sØ døng cùng nhau. Chúng tôi ð£c bi®t khuyên bÕn nên ðång nh§p sde.game.sohu.com ð¬ kích hoÕt d¸ch vø ràng buµc bäo m§t m§t kh¦u ði®n thoÕi.
+#10	1	0	T× ngày 31 tháng 3 ðªn ngày 2 tháng 4, trong sñ ki®n Ngu Nhân ÐÕi Biªn Thân, ngß¶i ch½i trên c¤p 10 có th¬ ðªn Cung Thái Vân (170,122) · ÐÕi Lý ð¬ nh§n Ngu Nhân Bäo Châu, gi¾i hÕn mµt quä c¥u cho m²i ngß¶i m²i ngày. Có th¬ sØ døng cho ngß¶i khác trong thành ph¯, và mu¯n xem bÕn có th¬ biªn bÕn bè ho£c kë thù cüa mình thành gì? Hãy ðªn và tham gia sñ ki®n Ngu Nhân ÐÕi Biªn Thân.
+#11	1	0	S¡p ðªn Ngày Nhà giáo hàng nåm! T¤t cä các anh hùng trên c¤p 30 ð«u có th¬ ðªn ÐÕi Lý (140,132) Nhiªp Chính ð¬ nh§n gói quà sß ð° l­ bao. Ngoài ra, s¨ có nhæng ph¥n thß·ng b¤t ng¶ khi sØ døng Gói quà!
+#12	1	0	HoÕt ðµng thu th§p chæ ký ðang di­n ra, t¤t cä ngß¶i ch½i trên c¤p 10 ð«u có th¬ ðªn ÐÕi Lý (170,122) Gong Caiyun ð¬ ðång ký, chï c¥n thu th§p ðßþc 15 chæ ký cüa bÕn bè, bÕn có th¬ trñc tiªp nh§n ph¥n thß·ng kinh nghi®m phong phú và gói quà t£ng bÕn bè. Có th¬ có ðßþc th¶i trang m¾i nh¤t b¢ng cách sØ døng l­ bao!
+#13	1	0	HoÕt ðµng tin tÑc v« bång ðäng ðã b¡t ð¥u! Chï c¥n bÕn ðÕt ðªn c¤p 30, bÕn có th¬ ðªn g£p Võ ÐÕi Uy (133,50) trong thành th¸ bang hµi ð¬ nh§n nhi®m vø. L§p nhóm v¾i hai ho£c nhi«u thành viên trong cùng mµt bång ðäng ð¬ hoàn thành nhi®m vø. Có Ph¥n thß·ng kinh nghi®m phong phú ðang ch¶ bÕn!
+#14	1	2	
+#15	1	0	Ngß¶i ch½i thân mªn, v¸ trí hi¬n th¸ cüa ti«n vàng và giao tØ trong túi ð° cüa bÕn ðã ðßþc hoán ð±i. Giao tØ là mµt ð°ng ti«n vàng c¯ ð¸nh. b¸ tr× s¨ b¸ tr× Ti«n vàng. Ð¬ có hß¾ng dçn chi tiªt v« giao tØ, bÕn có th¬ tìm LÕc Dß½ng Dß½ng Hi Bình (80,152)
+#16	1	0	Trang ði¬m khuôn m£t luôn thay ð±i, thay ð±i và thay ð±i! Tô Châu (168,168) Vån NgÕn Bác ðang giúp nhà hát s¡p xªp các bµ phim truy«n hình m¾i. Vi®c trang ði¬m khuôn m£t cüa t×ng nhân v§t ðang ðßþc hoàn thi®n và tôi hy v÷ng s¨ t§n døng ðßþc khuôn m£t cüa m÷i ngß¶i. T¤t nhiên là không th¬ thiªu ph¥n thß·ng! M²i ngày ai cûng có th¬ nh§n ðßþc Tham gia mµt l¥n.
+#17	1	0	Chào m×ng bÕn vào thª gi¾i Túy Giang S½n! T× gi¶ tr· ði, phàm c¤p b§c #30 ngß¶i ch½i ð«u có th¬ ðªn ÐÕi Lí (174,145) Tôn Bát Gia lînh T¥n Hoàng chiªn th¥n buff, tång nµi ngoÕi công, còn ch¶ cái gì, nhanh ði lînh ði!

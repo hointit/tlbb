@@ -1,0 +1,22 @@
+;观山海NPC技能 少林
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(512)=1){AIS_ToSkill(512);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<40&AIS_IsCanSkill(1412)=1){AIS_ToSkill(1412);AIS_SetTimes(30);AIS_SetPRI(40);};在攻击状态50%的机率释放572号技能，次数3
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<50&AIS_IsCanSkill(1410)=1){AIS_ToSkill(1410);AIS_SetTimes(5);AIS_SetPRI(45);};在攻击状态50%的机率释放572号技能，次数3
+3:if(AIS_GetAIState()=SATTACK&AIS_Rand()<60&AIS_IsCanSkill(1413)=1){AIS_ToSkill(1413);AIS_SetTimes(30);AIS_SetPRI(46);};在攻击状态50%的机率释放572号技能，次数3
+
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

@@ -1,0 +1,235 @@
+INT	STRING	INT	INT	INT	INT	INT	INT	INT
+ÎïÆ·ID	Ãû³Æ$1$	µôÂä¸ÅÂÊ	ÊÇ·ñ·¢ËÍÏûÏ¢	Ô¤Áô	Ô¤Áô	Ô¤Áô	Ô¤Áô	Ô¤Áô
+30402012	Cao C¤p Tá Lñc Sách KÛ Nång	47	1	47	0	0	0	0
+30402014	Cao C¤p Di H°n Sách KÛ Nång	47	1	94	0	0	0	0
+30402016	Cao C¤p Gia T¯c Sách KÛ Nång	47	1	141	0	0	0	0
+30402018	Cao C¤p Cß¶ng Thân Sách KÛ Nång	47	1	188	0	0	0	0
+30402020	Cao C¤p Ngßng Th¥n Sách KÛ Nång	47	1	235	0	0	0	0
+30402026	Cao C¤p Huyªt BÕo Sách KÛ Nång	47	1	470	0	0	0	0
+30402030	Cao C¤p Bång BÕo Sách KÛ Nång	47	1	564	0	0	0	0
+30402034	Cao C¤p Trùng Sinh Sách KÛ Nång	47	1	658	0	0	0	0
+30402036	Cao C¤p Cµng Sinh Sách KÛ Nång	47	1	705	0	0	0	0
+30402038	Cao C¤p Tr¸ Li®u Sách KÛ Nång	47	1	752	0	0	0	0
+30402040	Cao C¤p Nhøc Tß¶ng Sách KÛ Nång	47	1	799	0	0	0	0
+30402042	Cao C¤p Th¥n Hñu Sách KÛ Nång	47	1	846	0	0	0	0
+30402044	Cao C¤p Th¸ Huyªt Sách KÛ Nång	47	1	893	0	0	0	0
+30402046	Cao C¤p Huyªt Tª Sách KÛ Nång	47	1	940	0	0	0	0
+30402048	Cao C¤p Ngøy Trang Sách KÛ Nång	47	1	987	0	0	0	0
+30402050	Cao C¤p Phø Th¬ Sách KÛ Nång	47	1	1034	0	0	0	0
+30402056	Cao C¤p Phän Kích Sách KÛ Nång	47	1	1081	0	0	0	0
+30402060	Cao C¤p Phän Ch¤n Sách KÛ Nång	47	1	1175	0	0	0	0
+30402062	Cao C¤p Linh Ðµng Sách KÛ Nång	47	1	1222	0	0	0	0
+30402064	Cao C¤p H¤p Khí Sách KÛ Nång	47	1	1269	0	0	0	0
+30402066	Cao C¤p Ðä Nµ Sách KÛ Nång	47	1	1316	0	0	0	0
+30402068	Cao C¤p Trung Tâm Sách KÛ Nång	47	1	1363	0	0	0	0
+30402070	Cao C¤p Nµi Lñc Sách KÛ Nång	47	1	1410	0	0	0	0
+30402072	Cao C¤p Mãnh Kích Sách KÛ Nång	47	1	1457	0	0	0	0
+30402074	Cao C¤p ThÑc Phá Sách KÛ Nång	47	1	1504	0	0	0	0
+10100002	Vân Ð¥u Ðao	57	0	1561	0	0	0	0
+10100003	Minh H°ng Ðao	57	0	1618	0	0	0	0
+10100004	Thanh Long Y¬n Nguy®t Ðao	46	0	1664	0	0	0	0
+10100005	Hµ Thü Lang Nha Ðao	34	0	1698	0	0	0	0
+10100006	Chiêu Nghi Linh Bäo	23	0	1721	0	0	0	0
+10100007	Bát Hoang Thi«n Dñc	11	0	1732	0	0	0	0
+10101002	NhÕn Linh Thß½ng	57	0	1789	0	0	0	0
+10101003	Trßþng Bát Xà Mâu	57	0	1846	0	0	0	0
+10101004	Phß½ng Thiên H÷a Kích	46	0	1892	0	0	0	0
+10101005	La Hán Phøc Ma XØ	34	0	1926	0	0	0	0
+10101006	Li®t Höa Chiªn Thß½ng	23	0	1949	0	0	0	0
+10101007	DÕ Xoa Th¥n Kích	11	0	1960	0	0	0	0
+10102002	Thanh Phong Kiªm	57	0	2017	0	0	0	0
+10102003	Bång Huy«n Kiªm	57	0	2074	0	0	0	0
+10102004	Huy«n Thiªt Kiªm	46	0	2120	0	0	0	0
+10102005	Xích Tiêu Kiªm	34	0	2154	0	0	0	0
+10102006	Kim Linh Kiªm	23	0	2177	0	0	0	0
+10102007	Träm Giao Bäo Ðao	11	0	2188	0	0	0	0
+10103002	Phøng Minh Kiªm	57	0	2245	0	0	0	0
+10103003	Phï Thúy Song Kiªm	57	0	2302	0	0	0	0
+10103004	TØ Mçu Kiªm	46	0	2348	0	0	0	0
+10103005	Long Phßþng Kiªm	34	0	2382	0	0	0	0
+10103006	Tuyên Hoa Hai LßÞi Búa	23	0	2405	0	0	0	0
+10103007	Ði®p Luyªn Hoa	11	0	2416	0	0	0	0
+10104002	Quyên Cung Phiªn	57	0	2473	0	0	0	0
+10104003	Tßþng Nha Phiªn	57	0	2530	0	0	0	0
+10104004	BÕch Ng÷c Phiªn	46	0	2576	0	0	0	0
+10104005	Höa Vân Phiªn	34	0	2610	0	0	0	0
+10104006	Phøc Ma Phiªn	23	0	2633	0	0	0	0
+10104007	Vô Hình Phiªn	11	0	2644	0	0	0	0
+10105002	TØ Ng÷c Hoàn	57	0	2701	0	0	0	0
+10105003	Lãnh Sß½ng Hoàn	57	0	2758	0	0	0	0
+10105004	Ph¤t Hß½ng Hoàn	46	0	2804	0	0	0	0
+10105005	Minh Nguy®t Hoàn	34	0	2838	0	0	0	0
+10105006	Ða Tình Hoàn	23	0	2861	0	0	0	0
+10105007	Tiêu Dao Quy¬n	11	0	2872	0	0	0	0
+10110005	Quyên Ti MÕo	57	0	2929	0	0	0	0
+10110008	Lång La MÕo	57	0	2986	0	0	0	0
+10110011	Lang Bì MÕo	46	0	3032	0	0	0	0
+10110014	H± Bì MÕo	34	0	3066	0	0	0	0
+10110017	Thß½ng Mãng MÕo	23	0	3089	0	0	0	0
+10110020	Thiên Tuy«n MÕo	11	0	3100	0	0	0	0
+10111005	Quyên Ti Hài	57	0	3157	0	0	0	0
+10111008	Lång La Hài	57	0	3214	0	0	0	0
+10111011	Lang Bì Hài	46	0	3260	0	0	0	0
+10111014	H± Bì Hài	34	0	3294	0	0	0	0
+10111017	Thß½ng Mãng Hài	23	0	3317	0	0	0	0
+10111020	Thiên Tuy«n Hài	11	0	3328	0	0	0	0
+10112005	Quyên Ti Hµ Uy¬n	57	0	3385	0	0	0	0
+10112008	Lång La Hµ Uy¬n	57	0	3442	0	0	0	0
+10112011	Lang Bì Hµ Uy¬n	46	0	3488	0	0	0	0
+10112014	H± Bì Hµ Uy¬n	34	0	3522	0	0	0	0
+10112017	Thß½ng Mãng Hµ Uy¬n	23	0	3545	0	0	0	0
+10112020	Thiên Tuy«n Hµ Uy¬n	11	0	3556	0	0	0	0
+10113005	Quyên Ti Y	57	0	3613	0	0	0	0
+10113008	Lång La Y	57	0	3670	0	0	0	0
+10113011	Lang Bì Y	46	0	3716	0	0	0	0
+10113014	H± Bì Y	34	0	3750	0	0	0	0
+10113017	Thß½ng Mãng Y	23	0	3773	0	0	0	0
+10113020	Thiên Tuy«n Y	11	0	3784	0	0	0	0
+10120002	Lam Bäo HÕng Liên	57	0	3841	0	0	0	0
+10120003	Thái Cñc Hµ Phù	57	0	3898	0	0	0	0
+10120004	Vân Häi Liên	46	0	3944	0	0	0	0
+10120005	H± Phách Hµ Phù	34	0	3978	0	0	0	0
+10120006	Th¤t Tình Thúc	23	0	4001	0	0	0	0
+10120007	Tình Nhân L®	11	0	4012	0	0	0	0
+10121002	Nhß Ý Yêu Ðai	57	0	4069	0	0	0	0
+10121003	Minh Giao Yêu Ðai	57	0	4126	0	0	0	0
+10121004	B¡c Ð¦u Cô Hoàn	46	0	4172	0	0	0	0
+10121005	Thiên Höa Hoàn Ðái	34	0	4206	0	0	0	0
+10121006	H²n Thiên Hoàn Ðái	23	0	4229	0	0	0	0
+10121007	Th¥n Tiêu Ðái	11	0	4240	0	0	0	0
+10122002	Ngân Trúc Gi¾i Chï	57	0	4297	0	0	0	0
+10122003	Bách Li®t Gi¾i Chï	57	0	4354	0	0	0	0
+10122004	Nhß Ý Gi¾i Chï	46	0	4400	0	0	0	0
+10122005	Lßu Änh	34	0	4434	0	0	0	0
+10122006	Linh V§n	23	0	4457	0	0	0	0
+10122007	CØu Cung	11	0	4468	0	0	0	0
+20308002	Ðao Phü Chª TÕo Ð° C¤p 2	28	0	4496	0	0	0	0
+20308003	Ðao Phü Chª TÕo Ð° C¤p 3	28	0	4524	0	0	0	0
+20308004	Ðao Phü Chª TÕo Ð° C¤p 4	23	0	4547	0	0	0	0
+20308005	Ðao Phü Chª TÕo Ð° C¤p 5	17	1	4564	0	0	0	0
+20308006	Ðao Phü Chª TÕo Ð° C¤p 6	11	1	4575	0	0	0	0
+20308007	Ðao Phü Chª TÕo Ð° C¤p 7	5	1	4580	0	0	0	0
+20308012	Thß½ng B±ng Chª TÕo Ð° C¤p 2	28	0	4608	0	0	0	0
+20308013	Thß½ng B±ng Chª TÕo Ð° C¤p 3	28	0	4636	0	0	0	0
+20308014	Thß½ng B±ng Chª TÕo Ð° C¤p 4	23	0	4659	0	0	0	0
+20308015	Thß½ng B±ng Chª TÕo Ð° C¤p 5	17	1	4676	0	0	0	0
+20308016	Thß½ng B±ng Chª TÕo Ð° C¤p 6	11	1	4687	0	0	0	0
+20308017	Thß½ng B±ng Chª TÕo Ð° C¤p 7	5	1	4692	0	0	0	0
+20308022	Ð½n Ðoän Chª TÕo Ð° C¤p 2	28	0	4720	0	0	0	0
+20308023	Ð½n Ðoän Chª TÕo Ð° C¤p 3	28	0	4748	0	0	0	0
+20308024	Ð½n Ðoän Chª TÕo Ð° C¤p 4	23	0	4771	0	0	0	0
+20308025	Ð½n Ðoän Chª TÕo Ð° C¤p 5	17	1	4788	0	0	0	0
+20308026	Ð½n Ðoän Chª TÕo Ð° C¤p 6	11	1	4799	0	0	0	0
+20308027	Ð½n Ðoän Chª TÕo Ð° C¤p 7	5	1	4804	0	0	0	0
+20308032	Song Ðoän Ðä TÕo Ð° C¤p 2	28	0	4832	0	0	0	0
+20308033	Song Ðoän Ðä TÕo Ð° C¤p 3	28	0	4860	0	0	0	0
+20308034	Song Ðoän Ðä TÕo Ð° C¤p 4	23	0	4883	0	0	0	0
+20308035	Song Ðoän Ðä TÕo Ð° C¤p 5	17	1	4900	0	0	0	0
+20308036	Song Ðoän Ðä TÕo Ð° C¤p 6	11	1	4911	0	0	0	0
+20308037	Song Ðoän Ðä TÕo Ð° C¤p 7	5	1	4916	0	0	0	0
+20308042	Phiªn Chª TÕo Ð° C¤p 2	28	0	4944	0	0	0	0
+20308043	Phiªn Chª TÕo Ð° C¤p 3	28	0	4972	0	0	0	0
+20308044	Phiªn Chª TÕo Ð° C¤p 4	23	0	4995	0	0	0	0
+20308045	Phiªn Chª TÕo Ð° C¤p 5	17	1	5012	0	0	0	0
+20308046	Phiªn Chª TÕo Ð° C¤p 6	11	1	5023	0	0	0	0
+20308047	Phiªn Chª TÕo Ð° C¤p 7	5	1	5028	0	0	0	0
+20308052	Hoàn Chª TÕo Ð° C¤p 2	28	0	5056	0	0	0	0
+20308053	Hoàn Chª TÕo Ð° C¤p 3	28	0	5084	0	0	0	0
+20308054	Hoàn Chª TÕo Ð° C¤p 4	23	0	5107	0	0	0	0
+20308055	Hoàn Chª TÕo Ð° C¤p 5	17	1	5124	0	0	0	0
+20308056	Hoàn Chª TÕo Ð° C¤p 6	11	1	5135	0	0	0	0
+20308057	Hoàn Chª TÕo Ð° C¤p 7	5	1	5140	0	0	0	0
+20308062	Mão Chª TÕo Ð° C¤p 2	28	0	5168	0	0	0	0
+20308063	Mão Chª TÕo Ð° C¤p 3	28	0	5196	0	0	0	0
+20308064	Mão Chª TÕo Ð° C¤p 4	23	0	5219	0	0	0	0
+20308065	Mão Chª TÕo Ð° C¤p 5	17	1	5236	0	0	0	0
+20308066	Mão Chª TÕo Ð° C¤p 6	11	1	5247	0	0	0	0
+20308067	Mão Chª TÕo Ð° C¤p 7	5	1	5252	0	0	0	0
+20308072	Y Phøc Chª TÕo Ð° C¤p 2	28	0	5280	0	0	0	0
+20308073	Y Phøc Chª TÕo Ð° C¤p 3	28	0	5308	0	0	0	0
+20308074	Y Phøc Chª TÕo Ð° C¤p 4	23	0	5331	0	0	0	0
+20308075	Y Phøc Chª TÕo Ð° C¤p 5	17	1	5348	0	0	0	0
+20308076	Y Phøc Chª TÕo Ð° C¤p 6	11	1	5359	0	0	0	0
+20308077	Y Phøc Chª TÕo Ð° C¤p 7	5	1	5364	0	0	0	0
+20308082	Hµ Uy¬n Chª TÕo Ð° C¤p 2	28	0	5392	0	0	0	0
+20308083	Hµ Uy¬n Chª TÕo Ð° C¤p 3	28	0	5420	0	0	0	0
+20308084	Hµ Uy¬n Chª TÕo Ð° C¤p 4	23	0	5443	0	0	0	0
+20308085	Hµ Uy¬n Chª TÕo Ð° C¤p 5	17	1	5460	0	0	0	0
+20308086	Hµ Uy¬n Chª TÕo Ð° C¤p 6	11	1	5471	0	0	0	0
+20308087	Hµ Uy¬n Chª TÕo Ð° C¤p 7	5	1	5476	0	0	0	0
+20308092	Hài Chª TÕo Ð° C¤p 2	28	0	5504	0	0	0	0
+20308093	Hài Chª TÕo Ð° C¤p 3	28	0	5532	0	0	0	0
+20308094	Hài Chª TÕo Ð° C¤p 4	23	0	5555	0	0	0	0
+20308095	Hài Chª TÕo Ð° C¤p 5	17	1	5572	0	0	0	0
+20308096	Hài Chª TÕo Ð° C¤p 6	11	1	5583	0	0	0	0
+20308097	Hài Chª TÕo Ð° C¤p 7	5	1	5588	0	0	0	0
+20308102	HÕng Liên Chª TÕo Ð° C¤p 2	28	0	5616	0	0	0	0
+20308103	HÕng Liên Chª TÕo Ð° C¤p 3	28	0	5644	0	0	0	0
+20308104	HÕng Liên Chª TÕo Ð° C¤p 4	23	0	5667	0	0	0	0
+20308105	HÕng Liên Chª TÕo Ð° C¤p 5	17	1	5684	0	0	0	0
+20308106	HÕng Liên Chª TÕo Ð° C¤p 6	11	1	5695	0	0	0	0
+20308107	HÕng Liên Chª TÕo Ð° C¤p 7	5	1	5700	0	0	0	0
+20308112	Gi¾i Chï Chª TÕo Ð° C¤p 2	28	0	5728	0	0	0	0
+20308113	Gi¾i Chï Chª TÕo Ð° C¤p 3	28	0	5756	0	0	0	0
+20308114	Gi¾i Chï Chª TÕo Ð° C¤p 4	23	0	5779	0	0	0	0
+20308115	Gi¾i Chï Chª TÕo Ð° C¤p 5	17	1	5796	0	0	0	0
+20308116	Gi¾i Chï Chª TÕo Ð° C¤p 6	11	1	5807	0	0	0	0
+20308117	Gi¾i Chï Chª TÕo Ð° C¤p 7	5	1	5812	0	0	0	0
+20308122	Yêu SÑc Chª TÕo Ð° C¤p 2	28	0	5840	0	0	0	0
+20308123	Yêu SÑc Chª TÕo Ð° C¤p 3	28	0	5868	0	0	0	0
+20308124	Yêu SÑc Chª TÕo Ð° C¤p 4	23	0	5891	0	0	0	0
+20308125	Yêu SÑc Chª TÕo Ð° C¤p 5	17	1	5908	0	0	0	0
+20308126	Yêu SÑc Chª TÕo Ð° C¤p 6	11	1	5919	0	0	0	0
+20308127	Yêu SÑc Chª TÕo Ð° C¤p 7	5	1	5924	0	0	0	0
+20109002	Trúc Ti­n	625	0	6549	0	0	0	0
+20109003	Li Ngßu Giác	625	0	7174	0	0	0	0
+20109004	TØ Trúc Ti­n	500	0	7674	0	0	0	0
+20109005	Ng÷c Tê Giác	375	1	8049	0	0	0	0
+20109006	Tß½ng Phi Ti­n	250	1	8299	0	0	0	0
+20109007	Tu¤n Vân Chi Giác	125	1	8424	0	0	0	0
+50101001	Miêu Nhãn ThÕch ( C¤p 1 )	75	0	8499	0	0	0	0
+50101002	H± Nhãn ThÕch ( C¤p 1 )	75	0	8574	0	0	0	0
+50102001	Hoàng Tinh ThÕch ( C¤p 1 )	75	0	8649	0	0	0	0
+50102002	Lam Tinh ThÕch ( C¤p 1 )	75	0	8724	0	0	0	0
+50102003	H°ng Tinh ThÕch ( C¤p 1 )	75	0	8799	0	0	0	0
+50102004	Løc Tinh ThÕch ( C¤p 1 )	75	0	8874	0	0	0	0
+50103001	TØ Ng÷c ( C¤p 1 )	75	0	8949	0	0	0	0
+50104002	Biªn ThÕch ( C¤p 1 )	75	1	9024	0	0	0	0
+50111001	ThÕch Lñu ( C¤p 1 )	75	0	9099	0	0	0	0
+50111002	Tiêm Tinh ThÕch ( C¤p 1 )	75	0	9174	0	0	0	0
+50112001	Hoàng Ng÷c ( C¤p 1 )	75	0	9249	0	0	0	0
+50112002	HÕo ThÕch ( C¤p 1 )	75	0	9324	0	0	0	0
+50112003	Nguy®t Quang ThÕch ( C¤p 1 )	75	0	9399	0	0	0	0
+50112004	Bích Tï ( C¤p 1 )	75	0	9474	0	0	0	0
+50113001	Hoàng Bäo ThÕch ( C¤p 1 )	75	0	9549	0	0	0	0
+50113002	Lam Bäo ThÕch ( C¤p 1 )	75	0	9624	0	0	0	0
+50113003	Løc Bäo ThÕch ( C¤p 1 )	75	0	9699	0	0	0	0
+50113004	H°ng Bäo ThÕch ( C¤p 1 )	75	0	9774	0	0	0	0
+50113005	H¡c Bäo ThÕch ( C¤p 1 )	75	0	9849	0	0	0	0
+50114001	T± Mçu Løc ( C¤p 1 )	75	0	9924	0	0	0	0
+30304045	Tß½ng Tß H°ng Ð§u Chúc Thñc Ph±	5	1	9929	0	0	0	0
+30304046	Thüy Áp Nhu§n Phª Thang Thñc Ph±	5	1	9934	0	0	0	0
+30304047	HÕch Ðào Kê Ðinh Thñc Ph±	5	1	9939	0	0	0	0
+30304048	Ngß Hß½ng Toái BÕch Nhøc Thñc Ph±	5	1	9944	0	0	0	0
+30304049	S½n Tiêu Túy Kê Sí Thñc Ph±	5	1	9949	0	0	0	0
+30304050	Hoàng Du Bát Ngß Thñc Ph±	5	1	9954	0	0	0	0
+30304051	Häi Ð¾i Ngßu Nhøc Thang Thñc Ph±	5	1	9959	0	0	0	0
+30304052	Ki«n TÕc Cá Trích Thñc Ph±	5	1	9964	0	0	0	0
+30304053	Mµc Nhî Trß Nhøc Phiªn Thñc Ph±	5	1	9969	0	0	0	0
+30304054	Th¸t Nß¾ng Cái PhÕn Thñc Ph±	2	1	9971	0	0	0	0
+30304055	‘i Khäo Khuê Ngß Thñc Ph±	2	1	9973	0	0	0	0
+30304056	Xuyên Nhøc Ti Thñc Ph±	2	1	9975	0	0	0	0
+30304057	Uy¬n TØ Sí Thñc Ph±	2	1	9977	0	0	0	0
+30304058	Diêm Tiên Nhøc Thñc Ph±	2	1	9979	0	0	0	0
+30304059	Ma LÕt Áp Truân Thñc Ph±	2	1	9981	0	0	0	0
+30304060	N¤m Hß½ng HoÕt Kê Thñc Ph±	2	1	9983	0	0	0	0
+30304061	Phï Thúy Song Ðông Ð« Bàng Thñc Ph±	2	1	9985	0	0	0	0
+30304062	S½n Tiêu Chßng Cán Ngß Thñc Ph±	2	1	9987	0	0	0	0
+30303055	Bång Long Ðan Dßþc Phß½ng	5	1	9992	0	0	0	0
+30303056	Quy Giáp Tán Dßþc Phß½ng	5	1	9997	0	0	0	0
+30303057	Kim Lôi Hoàn Dßþc Phß½ng	5	1	10002	0	0	0	0
+30303058	Ngû Ðµc Tán Dßþc Phß½ng	5	1	10007	0	0	0	0
+30303059	Tiên Ðan Bång Lan Dßþc Phß½ng	2	1	10009	0	0	0	0
+30303060	Tiên Ðan T¸ Tà Dßþc Phß½ng	2	1	10011	0	0	0	0
+30303061	Tiên Ðan Huy«n Viêm Dßþc Phß½ng	2	1	10013	0	0	0	0
+30303062	Tiên Ðan Phßþng Châu Dßþc Phß½ng	2	1	10015	0	0	0	0

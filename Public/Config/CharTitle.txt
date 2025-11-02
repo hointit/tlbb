@@ -1,0 +1,970 @@
+INT	INT	STRING	STRING	INT	INT	INT	STRING
+ID	ÀàÐÍ(²ß»®·ÖÀàÓÃ)	Ãû³Æ$1$	ÃèÊö$1$	Âß¼­ÀàÐÍ(³ÌÐòÓÃ)	µÈ¼¶	Ê±¼ä	×¢ÊÍ
+0	1	H® Th¯ng Chiªm Døng	Thiªt L§p C¤p Danh Hi®u Thành 0, TÑc Thanh Tr× C¤p Danh Hi®u	1	1	-1	Thiªt l§p c¤p danh hi®u thành 0, tÑc thanh tr× c¤p danh hi®u
+1	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+2	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+3	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+4	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+5	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+6	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+7	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+8	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+9	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+10	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+11	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+12	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+13	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+14	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+15	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+16	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+17	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+18	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+19	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+20	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+21	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+22	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+23	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+24	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+25	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+26	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+27	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+28	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+29	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+30	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+31	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+32	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+33	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+34	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+35	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+36	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+37	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+38	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+39	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+40	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+41	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+42	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+43	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+44	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+45	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+46	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+47	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+48	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+49	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+50	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+51	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+52	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+53	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+54	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+55	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+56	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+57	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+58	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+59	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+60	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+61	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+62	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+63	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+64	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+65	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+66	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+67	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+68	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+69	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+70	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+71	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+72	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+73	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+74	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+75	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+76	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+77	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+78	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+79	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+80	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+81	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+82	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+83	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+84	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+85	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+86	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+87	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+88	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+89	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+90	1	L²i Th¶i	L²i Th¶i	0	0	-1	
+91	2	$N Phu Quân	TÕi Thiên Nguy®n Làm Bï Dñc Ði¬u, V¸ Trí Nguy®n Làm Tình Vþ Ch°ng.	2	1	-1	·òÆÞ
+92	2	$N Nß½ng TØ	TÕi Thiên Nguy®n Làm Bï Dñc Ði¬u, V¸ Trí Nguy®n Làm Tình Vþ Ch°ng.	2	1	-1	·òÆÞ
+93	8	#YTào V§n Thß½ng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+94	8	#YTào V§n Sai D¸ch	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+95	8	#YTào V§n Áp Giäi Quan	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+96	8	#YTào V§n Th¯ng Lînh	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+97	8	#YTào V§n Quän Lý Phó SÑ	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+98	8	#YTào V§n Quän Lý Làm	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+99	8	#YTào V§n T±ng Chï Huy Ði«u Hành	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+100	9	#YBình T£c Binh Lính	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+101	9	#YBình T£c Ðµi Trß·ng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+102	9	#YBình T£c Th¯ng Lînh	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+103	9	#YÐãng Kh¤u Tß¾ng Quân	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+104	9	#YÐãng Kh¤u Nguyên Soái	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+105	10	#gff0f5eTï Võ TrÕng Nguyên	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+106	10	#gff0f5eTï Võ Bäng Nhãn	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+107	10	#gff0f5eTï Võ Thám Hoa	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+108	11	#gff0f5eKhoa CØ TrÕng Nguyên	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+109	11	#gff0f5eKhoa CØ Bäng Nhãn	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+110	11	#gff0f5eKhoa CØ Thám Hoa	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+111	12	#YThiªu Lâm Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+112	12	#YHôi Y Hµ Pháp	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+113	12	#YKim Thân La Hán	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+114	12	#YÐ¸a Tàng B° Tát	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+115	12	#YThiªu Lâm Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+116	12	#YBÕch Y Th¸ Giä	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+117	12	#YÐµ Thª Quan Âm	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+118	12	#YGià Lam B° Tát	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+119	12	#YMinh Giáo Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+120	12	#YTh¸ Höa Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+121	12	#YHµ Giáo Pháp Vß½ng	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+122	12	#YQuang Minh Th¥n Làm	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+123	12	#YMinh Giáo Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+124	12	#YTh¸ Höa Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+125	12	#YHµ Giáo Tán Nhân	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+126	12	#YQuang Minh Thánh Næ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+127	12	#YCái Bang Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+128	12	#YThanh Liên Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+129	12	#YHuy«n Vû Trß·ng Lão	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+130	12	#YChß·ng B±ng Long Ð¥u	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+131	12	#YCái Bang Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+132	12	#YBÕch Liên Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+133	12	#YChu Tß¾c Trß·ng Lão	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+134	12	#YChß·ng Bát Long Næ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+135	12	#YVõ Ðang Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+136	12	#YThanh Minh Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+137	12	#YVô Vi Chân Nhân	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+138	12	#YVõ Ðang Thiên Tôn	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+139	12	#YVõ Ðang Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+140	12	#YBÕch Vân Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+141	12	#YThanh Tînh Tán Nhân	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+142	12	#YVõ Ðang Tiên TØ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+143	12	#YNga Mi Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+144	12	#YThanh Phong Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+145	12	#YNg÷c Long Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+146	12	#YNga Mi Tiên Nhân	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+147	12	#YNga Mi Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+148	12	#YMinh Nguy®t Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+149	12	#YKim Phßþng Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+150	12	#YNga Mi Tiên TØ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+151	12	#YTinh Túc Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+152	12	#YHành Ôn Lang Quân	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+153	12	#YThôi M®nh Phán Quan	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+154	12	#YÐµc Thü Y Tiên	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+155	12	#YTinh Túc Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+156	12	#YHành Ôn Nß½ng TØ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+157	12	#YÐoÕt M®nh DÕ Xoa	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+158	12	#YÐµc Thü Dßþc Vß½ng	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+159	12	#YThiên Long Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+160	12	#YTàng Kinh Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+161	12	#YSùng Thánh Thiên Sß	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+162	12	#YThiên Nam Long Vß½ng	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+163	12	#YThiên Long Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+164	12	#YTàng Kinh Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+165	12	#YSùng Thánh Thiên Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+166	12	#YThiên Nam Long Næ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+167	12	#YThiên S½n Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+168	12	#YDß½ng Thiên Bµ Chúng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+169	12	#YThiên S½n Thß½ng ¿ng	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+170	12	#YH²n Nguyên S½n Th¥n	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+171	12	#YThiên S½n Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+172	12	#YHÕo Thiên Bµ Chúng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+173	12	#YThiên S½n Tuyªt Ðiêu	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+174	12	#YH²n Nguyên Hoa Th¥n	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+175	12	#YTiêu Dao Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+176	12	#YPhü C¥m Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+177	12	#YLÕc Th¥n Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+178	12	#YTiêu Dao Th¥n Long	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+179	12	#YTiêu Dao Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+180	12	#YThì Hoa Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+181	12	#YLång Ba Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+182	12	#YTiêu Dao Thánh Næ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+183	13	#c00FF00Sß Phø S½ C¤p	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+184	13	#c00FF00Sß Phø Trung C¤p	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+185	13	#c00FF00Sß Phø Cao C¤p	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+186	13	#c00FF00Nh¤t ÐÕi Danh Sß	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+187	14	#gFF00FF_JIEBAI_	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+188	15	#c00A8EB$NBang Chúng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+189	15	#c00A8EB$NTinh Anh	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+190	15	#c00A8EB$NThß½ng Nhân	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+191	15	#c00A8EB$NNµi Vø SÑ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+192	15	#c00A8EB$NCông Vø SÑ	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+193	15	#c00A8EB$NHo¢ng Hóa SÑ	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+194	15	#c00A8EB$NPhó Bang Chü	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+195	15	#c00A8EB$NBang Chü	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+196	16	#gf0f0ffTình Thánh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+197	16	#gf0f0ffHoa H°ng Tiên TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+198	17	#YDi®t Phï Nghîa Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+199	17	#YPhá Phï Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+200	17	#YTr¤n Phï Anh Hi®p	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+201	17	#YThiên HÕ Phï Kiªn S¥u	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+202	18	#YHành Giä Vô Song	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+203	18	#YCô Ðµc Cao Thü	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+204	18	#YVô Ð¸ch Hi®p Khách	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+205	18	#YCái Thª Anh Hùng	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+206	19	#YDi®t Phï Du Kích Tß¾ng Quân	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+207	19	#YDi®t Phï Phá L² Tß¾ng Quân	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+208	19	#YDi®t Phï Xa KÜ Tß¾ng Quân	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+209	19	#YDi®t Phï ÐÕi Tß¾ng Quân	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+210	20	#YCñc Ph¦m Phi Mao Th¯i	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+211	21	#Y$U#Quan Nµi H¥u	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+212	21	#Y$U#Ðình H¥u	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+213	21	#Y$U#Hß½ng H¥u	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+214	21	#Y$U#Huy«n H¥u	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+215	21	#Y$U#Qu§n H¥u	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+216	21	#Y$U#Huy«n Công	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+217	21	#Y$U#Qu§n Công	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+218	21	#Y$U#Qu¯c Công	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+219	21	#Y$U#Qu§n Vß½ng	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+220	21	#Y$U#Thân Vß½ng	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+221	22	#gff0f5eLiên Träm Cu°ng Khách	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+222	22	#gff0f5eSiêu C¤p Kì Thü	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+223	22	#gff0f5eSßu Bäo Chuyên Gia	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+224	23	#gff0f5eLÕc Dß½ng Thành Chü	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+225	24	#708#YPhiêu Mi­u Phong Mang S½ Hi®n #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+226	24	#708#YPhiêu Mi­u Phong Hào Tình Vô Song #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+227	24	#708#YPhiêu Mi­u Phong Bách Chiªn Bách Th¡ng #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+228	24	#708#YPhiêu Mi­u Phong Ngã Ý Tung Hoành #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+229	25	#YQuäng Møc Thiên Vß½ng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+230	25	#YÐa Vån Thiên Vß½ng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+231	25	#YTång Trß·ng Thiên Vß½ng	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+232	25	#YTrì Qu¯c Thiên Vß½ng	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+233	26	#gff0f5ePhøng Hoàng C± Thành Bá Chü	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+234	27	#YÐång Ðß¶ng Nh§p Th¤t	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+235	27	#YHÕc L§p Kê Qu¥n	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+236	27	#YGiá Khinh Tñu Thøc	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+237	27	#YPhi Bï T¥m Thß¶ng	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+238	27	#YÐång Phong TÕo Cñc	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+239	27	#YKî Quan Qu¥n Hùng	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+240	27	#YNh¤t ÐÕi Tông Sß	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+241	27	#YCh¤n C± Thß¾c Kim	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+242	27	#YSiêu Phàm Nh§p Thánh	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+243	27	#YSiêu Phàm Nh§p Thánh - Ngû Hành Cß¶ng Giä	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+244	27	#YSiêu Phàm Nh§p Thánh - Vô Nhai Cß Sî	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+245	27	#YThiên Nhân Hþp Nh¤t	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+246	28	#YGiang Nam Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+247	28	#YPhøc Qu¯c Dûng Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+248	28	#YPhø Qu¯c Mßu Sî	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+249	28	#YYªn Hoàng Di MÕch	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+250	28	#YGiang Nam Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+251	28	#YMính Hß½ng Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+252	28	#YHuy«n V§n Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+253	28	#YSi Tình H°ng Nhan	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+254	29	#gff0f5eNh¤t Kiªm Khuynh Thiên HÕ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+255	30	#gff0f5eThiªu Lâm ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+256	30	#gff0f5eMinh Giáo ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+257	30	#gff0f5eCái Bang ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+258	30	#gff0f5eVõ Ðang ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+259	30	#gff0f5eNga Mi ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+260	30	#gff0f5eTinh Túc ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+261	30	#gff0f5eThiên Long ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+262	30	#gff0f5eThiên S½n ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+263	30	#gff0f5eTiêu Dao ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+264	30	#gff0f5eMµ Dung ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+265	31	#Y$NC¥u Mê	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+266	32	#YNhi®t Tâm C¥u Mê	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+267	32	#YCao Ðoan C¥u Mê	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+268	32	#YTß Thâm C¥u Ðª	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+269	32	#YHoàng Kim C¥u Th¥n	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+270	33	#gFF00FF$N Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+271	34	#gfff70f$N ÐÕi Chß·ng Qu¥y	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+272	35	#gf0f0ffNhß Hoa Nhß Ng÷c	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+273	35	#gf0f0ffKhí Vû B¤t Phàm	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+274	36	#gf0f0ffQu¯c S¡c Thiên Hß½ng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+275	36	#gf0f0ffPhong Lßu Phóng Khoáng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+276	37	#gf0f0ffKhuynh Qu¯c Khuynh Thành	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+277	37	#gf0f0ffNg÷c Thø Lâm Phong	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+278	38	#gf0f0ffQuan Tuy®t Nh¤t Th¶i	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+279	38	#gf0f0ffHà Quang Th§p S¡c	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+280	38	#gf0f0ffLång La Bách NÕp	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+281	38	#gf0f0ffC¦m Hüy Thiên Ba	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+282	39	#gff0f5eQuá Hà T¯t	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+283	39	#gff0f5eQuäi Cß¾c Mã	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+284	39	#gff0f5eCách S½n Pháo	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+285	39	#gff0f5eTung Hoành Xa	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+286	39	#gff0f5eQu¯c Sî Vô Song	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+287	40	#gf0f0ffTi¬u Hæu Danh Khí	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+288	40	#gf0f0ffThanh Danh Vi­n Dß½ng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+289	40	#gf0f0ffDanh Th×a Thiên HÕ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+290	40	#gf0f0ffHäi Nµi Hào Hi«n	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+291	41	#YTÕo Hình Thiªt Kª Sß	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+292	42	#YKÜ Thu§t ÐÕi Sß	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+293	43	#YBác H÷c Giä	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+294	44	#YThám Hi¬m Gia	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+295	45	#YÐµc Cô C¥u BÕi	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+296	46	#YPhøng Hoàng C± Thành Ða Tài	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+297	47	#YTrác Lµc Ða Tài	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+298	48	#YÐan Thiêu Vß½ng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+299	49	#YHoa S½n Lu§n Kiªm Ða Tài	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+300	50	#YVõ Lâm Minh Chü	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+301	51	#YLao Ðµng T¯i Quang Vinh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+302	52	#YÐÕi Vån Hào	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+303	53	#YNgû Thái Tân Phân	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+304	53	#YS£c SÞ Loá M¡t	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+305	53	#YHuy­n Trang M¸ Änh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+306	54	#YBách Biªn Tinh Linh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+307	54	#YHuyªn L® Ða Thái	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+308	54	#YThiên Biªn VÕn Hóa	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+309	55	#Yamd Phøng Hoàng Säi Cánh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+310	56	#YThiên Xäo Tinh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+311	56	#YThiên Kh¯c Tinh	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+312	56	#YThiên BÕo Tinh	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+313	56	#YThiên Tu® Tinh	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+314	56	#YThiên Lao Tinh	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+315	56	#YThiên BÕi Tinh	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+316	56	#YThiên T±n Tinh	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+317	56	#YThiên Tµi Tinh	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+318	56	#YThiên Bình Tinh	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+319	56	#YThiên Kiªm Tinh	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+320	56	#YThiên Th÷ Tinh	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+321	56	#YThiên Thoái Tinh	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+322	56	#YThiên CÑu Tinh	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+323	56	#YThiên Vi Tinh	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+324	56	#YThiên Sát Tinh	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+325	56	#YThiên D¸ Tinh	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+326	56	#YThiên T¯c Tinh	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+327	56	#YThiên Không Tinh	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+328	56	#YThiên Hæu Tinh	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+329	56	#YThiên Âm Tinh	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+330	56	#YThiên Ti®p Tinh	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+331	56	#YThiên L§p Tinh	Tân Danh Hi®u H® Th¯ng	43	22	-1	
+332	56	#YThiên Thß½ng Tinh	Tân Danh Hi®u H® Th¯ng	43	23	-1	
+333	56	#YThiên Cô Tinh	Tân Danh Hi®u H® Th¯ng	43	24	-1	
+334	56	#YThiên Mãn Tinh	Tân Danh Hi®u H® Th¯ng	43	25	-1	
+335	56	#YThiên Phú Tinh	Tân Danh Hi®u H® Th¯ng	43	26	-1	
+336	56	#YThiên Quý Tinh	Tân Danh Hi®u H® Th¯ng	43	27	-1	
+337	56	#YThiên Anh Tinh	Tân Danh Hi®u H® Th¯ng	43	28	-1	
+338	56	#YThiên Uy Tinh	Tân Danh Hi®u H® Th¯ng	43	29	-1	
+339	56	#YThiên Mãn Tinh	Tân Danh Hi®u H® Th¯ng	43	30	-1	
+340	56	#YThiên Hùng Tinh	Tân Danh Hi®u H® Th¯ng	43	31	-1	
+341	56	#YThiên Dûng Tinh	Tân Danh Hi®u H® Th¯ng	43	32	-1	
+342	56	#YThiên Nhàn Tinh	Tân Danh Hi®u H® Th¯ng	43	33	-1	
+343	56	#YThiên C½ Tinh	Tân Danh Hi®u H® Th¯ng	43	34	-1	
+344	56	#YThiên Cß½ng Tinh	Tân Danh Hi®u H® Th¯ng	43	35	-1	
+345	56	#YThiên Khôi Tinh	Tân Danh Hi®u H® Th¯ng	43	36	-1	
+346	57	#gff0f5eCh¤n Bát Phß½ng NhÕn Môn Vô Song	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+347	24	#708#YPhiêu Mi­u Phong Duy Ngã Ðµc Tôn #707	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+348	27	#YSiêu Phàm Nh§p Thánh - HÕo Thiên Tôn Giä	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+349	12	#YÐß¶ng Môn Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+350	12	#YXuyên Dß½ng Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+351	12	#YLßu Tinh Tôn Giä	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+352	12	#YLÕc Nh§t Nö Th¥n	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+353	12	#YÐß¶ng Môn Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+354	12	#YLê Hoa Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+355	12	#YCän Nguy®t Thiên Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+356	12	#YLi®t Thiên Nö Thánh	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+357	30	#gff0f5eÐß¶ng Môn ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+358	13	#c00FF00Dçn Ðß¶ng Sß Phø	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+359	13	#c00FF00Lß½ng Sß Ích Hæu	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+360	13	#c00FF00Thø Nghi®p Ân Sß	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+361	13	#c00FF00Sß Giä Bi¬u Su¤t	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+362	30	#gff0f5eQuÖ C¯c ÐÕi Ð® TØ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+363	12	#YQuÖ C¯c Hi®p Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+364	12	#YTung Hoành Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+365	12	#YHuy«n C½ Tôn Giä	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+366	12	#YVÕn Thánh Thiên Sß	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+367	12	#YQuÖ C¯c Hi®p Næ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+368	12	#YLinh Lung Cß Sî	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+369	12	#YHuy«n C½ Thiên Næ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+370	12	#YVÕn Di®u Tiên TØ	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+371	24	#708#YPhiêu Mi­u Phong Ðµc Bµ Thiên HÕ #707	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+372	34	#gfff70f$N ÐÕi Chß·ng Qu¥y	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+373	1000	#736#YNgß¶i Theo Ðu±i Câu Ð¯ #735	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+374	1000	#738#YNgß¶i Nhß Câu Ð¯ #737	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+375	1000	#740#YNgß¶i Siêu Giäi Ð¯ #739	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+376	1001	#742#gf0f0ffÐ¤u TØu H÷c Sî #741	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+377	1001	#744#gff0f5eThiên Bôi Không Say #743	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+378	1001	#744#YThiên HÕ Ð® Nh¤t ÐÕi TØu Hào #743	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+379	1002	#726#YKích Tình TÑ XÕ #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+380	1002	#726#YNgây Ngô Bäo B¯i #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+381	1002	#726#gf0f0ffLãng MÕn N· Rµ #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+382	1002	#726#gf0f0ffÐa DÕng Niên Hoa #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+383	1002	#726#gf0f0ffH°n Nhiên Yêu Say Ð¡m #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+384	1002	#726#gf0f0ffNgß¶i Khiêm T¯n #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+385	1002	#726#gf0f0ffLam S¡c Yêu C½ #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+386	1002	#726#gf0f0ffHoa H°ng KÜ Sî #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+387	1003	#YGiáng Sinh HÕnh V§n #45	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+388	1004	#YLong Môn Thü V® Giä	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+389	1005	#YNgây Th½ Xu¤t Nhà Tranh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+390	1005	#YKiªm Khí Lµ Mûi Nh÷n	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+391	1005	#YHào Hùng Tung Hoành Thiên HÕ	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+392	1005	#YTiêu Sái Nhâm Ta Hành	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+393	1006	#YT¥m Tìm Kiªm M¸ch T§p Ð° Giám	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+394	1006	#YHào Hùng VÕn Trßþng Tr× Yêu Ma	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+395	1006	#YLàm BÕn Lâu Dài Duy Trân Thú	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+396	1006	#YT¥m KÜ Thiên Lý Gi¯ng Nhß Bá NhÕc	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+397	1006	#YC¦m Y Ng÷c SÑc Trên Ngß¶i Phçn	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+398	1006	#YDuyªn Ð¸nh Thiên Long Nhâm Ta Du	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+399	1007	#YCö Cây Thành Binh	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+400	1007	#YL§p Lu§n S¡c Säo	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+401	1007	#YNiêm Hoa Mµc Nhân Hi®p	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+402	1008	#YHàn Mµc Xuân Hoa	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+403	1008	#YKhô Mµc Sinh Hoa	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+404	1009	#YChï C¥n Công Phu Thâm	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+405	1010	#YG¯m SÑ Giám Thß·ng Gia	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+406	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+407	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+408	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+409	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+410	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+411	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+412	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+413	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+414	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+415	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+416	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+417	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+418	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+419	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+420	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+421	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+422	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+423	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+424	1011	#710#gff0f5e$N Ð¯i Thü #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+425	1011	#710#gff0f5e$N Kh¡c Tinh #709	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+426	1012	#774#gff0f5eKiªm Khiªu Nh¤t Phß½ng - Lång Nhân Tài Tu¤n #773	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+427	1012	#774#gff0f5eUy Ch¤n Qu¥n Hùng - Thß¶ng Th¡ng Anh Hào #773	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+428	1012	#774#gff0f5eDûng Mãnh Tuy®t Nhân - Siêu Phàm Võ Tông #773	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+429	1012	#774#gff0f5eÐµc Bµ Giang H° - Kinh Thª Võ Tôn #773	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+430	1012	#774#gff0f5eThiên HÕ Ð® Nh¤t - Vô Song Võ Thánh #773	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+431	1013	#752#gf0f0ffTuy®t Thª Giai Nhân #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+432	1013	#752#gf0f0ffLong Chß½ng Phßþng Tß #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+433	1014	#774#gff0f5eLµ Mûi Nh÷n - Hào Hùng Hi®p Khách #773	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+434	1014	#774#gff0f5eUy Danh L¾n Lao - NgÕo Chí Ngß¶i Tài #773	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+435	1014	#774#gff0f5eVõ Lßþc Siêu Phàm - Ðß½ng Thª Hùng Ki®t #773	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+436	1015	#YGiang H° Quái Sî	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+437	1015	#YXem Xét Thiên C½	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+438	1015	#708#YÐß½ng ÐÕi Tính Toán Tài Tình #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+439	1015	#708#YThông Phán C± Kim #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+440	1016	#762#YHi®p Giä Nhân Tâm #761	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+441	1016	#764#YSát Tr§n Hành Giä #763	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+442	1016	#766#YHùng Tài Vî Lßþc #765	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+443	1016	#768#YTiên Thánh Di Phong #767	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+444	1016	#770#gff0f5eQuÖ C¯c Vô Song #769	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+445	1017	#708#YÐÕt Ma Ðß¶ng La Hán #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+446	1017	#708#YVõ Tông Ð® TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+447	1017	#708#YThánh Höa Hµ Pháp #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+448	1017	#708#YTÑ ÐÕi Ð® TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+449	1017	#708#YCh¤p Kiªm Ð® TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+450	1017	#708#YTiêu Dao Tán Nhân #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+451	1017	#708#YCØu Thiên [Ðô/Ð«u] Ð® TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+452	1017	#708#YKh± Thi®n Ð® TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+453	1017	#708#YYªn Vß½ng H§u Du® Quý Tµc #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+454	1017	#708#YNgû Ðµc Hành Giä #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+455	1018	#754#c00A8EB$NTán Nhân #753	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+456	1018	#756#c00A8EB$NHào Ki®t #755	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+457	1018	#758#c00A8EB$NTrß·ng Lão #757	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+458	1018	#760#c00A8EB$NTµc Vß½ng #759	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+459	1019	#YCó Mµt Không Hai Tung Mê	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+460	1020	#708#YDanh Ch¤n Thi¬u Th¤t Giang H° Tình #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+461	1021	#YLong Chinh Ngû Tái Hành Thiên HÕ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+462	1021	#772#YLong Chinh Ngû Tái Chiªn Giang H° #771	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+463	1022	#YDÕo Ch½i Bách Sñ Thông	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+464	1023	#710#c00A8EB$NChiªn Ðµi Ðµi Trß·ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+465	1023	#710#c00A8EB$NChiªn Ðµi Phó Ðµi Trß·ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+466	1023	#710#c00A8EB$NChiªn Ðµi Thành Viên #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+467	1024	#677	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+468	1024	#676	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+469	1024	#774#gff0f5eKiêu Dûng Tuy®t Nhân-Siêu Phàm Chiªn Læ #773	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+470	1024	#774#gff0f5eÐµc Bß¾c Giang H°-Cái Thª Hùng Sß #773	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+471	1024	#774#gff0f5eThiên HÕ Ð® Nh¤t-Vô Song Thiên Ðoàn #773	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+472	1025	#708#YBách Sñ Có Th¬ NhÕc NhÕc Du Giang H° #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+473	1026	#708#YH° Tiêu Ph¤n #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+474	1026	#708#YTi¬u Sß TØ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+475	1027	#776#YChïnh C± Chi Vß½ng #775	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+476	1028	#726#gf0f0ffKhï La VÕn Hoa #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+477	1028	#726#gf0f0ffVân Nhung Xäo NÕp #725	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+478	1028	#726#gf0f0ffTinh ÐoÕn C¦m Tú #725	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+479	1028	#726#gf0f0ffNguy®t Hoàn Hoa T¯ #725	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+480	1028	#726#gf0f0ffKim Lû Lßu Quang #725	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+481	1028	#726#gf0f0ffTiên M® Ng÷c C×u #725	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+482	1029	#708#YHß Không TÑ Tuy®t Trang Chi Tuy®t Sát #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+483	1029	#708#YHß Không Sát Tinh Chi Tuy®t Sát #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+484	1029	#708#YHß Không Yªn TØ ‘ Chi Tuy®t Sát #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+485	1029	#708#YHß Không Phiêu Mi­u Phong Chi Tuy®t Sát #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+486	1030	#708#YLßþc Hæu Ti¬u Thành #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+487	1030	#708#YLi­u Nhiên Vu Hung #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+488	1030	#708#YKhoát Nhiên Quán Thông #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+489	1030	#708#YThâm B¤t Khä Tr¡c #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+490	1030	#708#YPhän Phác Quy Chân #707	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+491	1031	#726#YGiang H° Ða Mßu #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+492	1032	#708#YThiªt Hµ Hành Giä #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+493	1032	#708#YÐ°ng Lâu Cß Sî #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+494	1032	#708#YNgân HÕ Quý Nhân #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+495	1032	#708#YKim Loan Hào Hi®p #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+496	1032	#708#YÐi®n Ng÷c Thiên Quan #707	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+497	1033	#778#gff0f5eThiên Long Bát Bµ GM#777	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+498	1034	#708#YThiên Long Bát Bµ Wechat Ngß¶i Phóng Khoáng LÕc Quan #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+499	1035	#780#gf0f0ffThiên Long Ð® Nh¤t Tình Nhân #779	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+500	1035	#780#gf0f0ffThiên Long Ð® Nh¤t Tình Thánh #779	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+501	1017	#708#YQuÖ Änh Hi®p Giä #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+502	1036	#708#YT¤n Du Giang H° #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+503	1037	#708#YTân Thiên Long Bát Bµ Ki¬m Tra Tinh Anh #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+504	1038	#708#YChung Ái Cä Ð¶i #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+505	1039	#708#YChÑc Vi Bµt #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+506	1040	#708#YKi«u Phong Truy«n Nhân #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+507	1041	#708#YNhân Sinh Ngß¶i Th¡ng #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+508	1042	#708#YVõ Lâm Hào Hi®p #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+509	1043	#708#YHi®p Nghîa Bµ Khoái #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+510	1043	#708#YThiªt Di®n Bµ Ð¥u #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+511	1043	#708#YQuan Trung Danh Bµ #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+512	1043	#708#YNh¤t ÐÕi Bµ Vß½ng #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+513	1043	#708#YTruy«n KÏ Bµ Th¥n #707	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+514	1044	#708#YKính H° Bá Chü #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+515	1045	#708#YDÕo Ch½i + Ngß¶i Phóng Khoáng LÕc Quan #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+516	1046	#710#gff0f5eKim Ph¤n Thª Gia #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+517	1047	#710#gff0f5eGiang H° Bách Hi¬u Sanh #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+518	1048	#710#gff0f5eTh¥n Khanh Ba So V¾i Ca #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+519	1048	#710#gff0f5eLñc C¥m Ðao Ba Giây #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+520	1048	#710#gff0f5eNg¯c Manh Ti¬u Ö LÕi #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+521	1049	#782#gf49f10MÛ Nhân Nhß Ng÷c #781	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+522	1049	#784#gf49f10Chân - Næ Th¥n #783	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+523	1050	#710#c00A8EB$NChiªn Ðoàn Ðoàn Trß¶ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+524	1050	#710#c00A8EB$NChiªn Ðoàn Th¯ng Soái #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+525	1050	#710#c00A8EB$NChiªn Ðoàn Thành Viên #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+526	1051	#710#YThú Linh Th¯ng Ngñ #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+527	1052	#710#YThiªu Lâm Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+528	1052	#710#YMinh Giáo Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+529	1052	#710#YCái Bang Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+530	1052	#710#YVõ Ðang Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+531	1052	#710#YNga Mi Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+532	1052	#710#YTinh Túc Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+533	1052	#710#YThiên Long Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+534	1052	#710#YThiên S½n Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+535	1052	#710#YTiêu Dao Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+536	1052	#710#YMµ Dung Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+537	1052	#710#YÐß¶ng Môn Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+538	1052	#772#YVõ Lâm Chí Tôn #771	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+539	1053	#710#gf0f0ffQuanh Thân Ngß¶i Thu Th§p #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+540	1054	#786#YCØu Ph¦m Trung Dûng ÐÕi Hi®p #785	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+541	1054	#788#YCØu Ph¦m Nhân Dûng Hào Hi®p #787	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+542	1054	#790#YBát Ph¦m Tuyên Ðµ ÐÕi Hi®p #789	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+543	1054	#792#YBát Ph¦m Tuyên Tiªt Hào Hi®p #791	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+544	1054	#794#YTh¤t Ph¦m Dñc Huy ÐÕi Hi®p #793	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+545	1054	#796#YTh¤t Ph¦m Dñc Chiªn Hào Hi®p #795	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+546	1054	#798#YLøc Ph¦m Chiêu Võ ÐÕi Hi®p #797	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+547	1054	#800#YLøc Ph¦m Tuy®t Võ Hào Hi®p #799	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+548	1054	#802#YNgû Ph¦m Ninh Rµng L¾n Hi®p #801	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+549	1054	#804#YNgû Ph¦m Ð¸nh Vi­n Hào Hi®p #803	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+550	1054	#882#YTÑ Ph¦m Minh Uy ÐÕi Hi®p #881	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+551	1054	#884#YTÑ Ph¦m Tuyên Uy Hào Hi®p #883	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+552	1054	#878#YTam Ph¦m Vân Huy Hào Hi®p #877	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+553	1054	#880#YTam Ph¦m Hoài Hóa Hi®p Công #879	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+554	1054	#874#YNh¸ Ph¦m Tr¤n Qu¯c Hi®p Tông #873	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+555	1054	#876#YNh¸ Ph¦m Phø Qu¯c Hi®p Tôn #875	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+556	1054	#872#YNh¤t Ph¦m Thu§n Thiên Hi®p Thánh #871	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+557	1055	#810#gf0f0ffLong Du Phßþng Vû Tiêu Dao Tiên #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+558	1055	#808#gf0f0ffThiên Thu Tao Nhã H°ng Tr¥n Sî #807	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+559	1055	#806#gf0f0ffThi TØu Phi Hoa Phong Lßu Khách #805	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+560	1055	#810#gf0f0ffLång Tiêu Døc Tú Dao Ðài Tiên #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+561	1055	#808#gf0f0ffKinh H°ng Cß¶i Yªu •t Tu¤n Giai L® #807	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+562	1055	#806#gf0f0ffNhìn Quanh Th¥n Phi Tñ Chï Có #805	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+563	1055	#810#gf0f0ffCu°ng DÕi Không Quên - Túy Tình Ð¶i Thánh #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+564	1055	#810#gf0f0ffCänh Xuân Tß½i Ð©p Kh·i Mµng - Hoa H°ng Tình Nhân #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+565	1056	#782#gf49f10Næ Th¥n #781	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+566	1057	#812#gf49f10Næ Th¥n Ngß¶i Phát Ngôn #811	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+567	1058	#710#gff0f5eNh¤t Kiªm Lång Vân Ðµ Khói LØa #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+568	1058	#710#gff0f5eNh¤t Ti­n Phá Không Chiªn CØu Tiêu #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+569	1058	#710#gff0f5eMµt Ðao Khuynh Thành Phøc Chúng Sinh #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+570	1059	#672	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+571	1059	#671	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+572	1059	#670	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+573	1059	#669	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+574	1059	#668	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+575	1059	#667	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+576	1060	#YDoanh Giä Thông C§t	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+577	1061	#YThiên Long Xã Ðoàn Vinh Dñ Hµi Trß·ng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+578	1061	#YThiên Long Xã Ðoàn Hµi Viên	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+579	1062	#814#gf0f0ff$N Phu Quân #813	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+580	1062	#816#gf0f0ff$N Phu Quân #815	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+581	1062	#818#gf0f0ff$N Phu Quân #817	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+582	1062	#820#gf0f0ff$N Phu Quân #819	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+583	1062	#822#gf0f0ff$N Phu Quân #821	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+584	1062	#824#gf0f0ff$N Phu Quân #823	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+585	1062	#826#gf0f0ff$N Phu Quân #825	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+586	1062	#828#gf0f0ff$N Phu Quân #827	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+587	1062	#830#gf0f0ff$N Phu Quân #829	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+588	1062	#814#gf0f0ff$N Nß½ng TØ #813	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+589	1062	#816#gf0f0ff$N Nß½ng TØ #815	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+590	1062	#818#gf0f0ff$N Nß½ng TØ #817	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+591	1062	#820#gf0f0ff$N Nß½ng TØ #819	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+592	1062	#822#gf0f0ff$N Nß½ng TØ #821	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+593	1062	#824#gf0f0ff$N Nß½ng TØ #823	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+594	1062	#826#gf0f0ff$N Nß½ng TØ #825	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+595	1062	#828#gf0f0ff$N Nß½ng TØ #827	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+596	1062	#830#gf0f0ff$N Nß½ng TØ #829	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+597	1063	#YQu¥n Anh Hµi Tân Quý	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+598	1064	#844 #gff3e96Phi Höa Lßu Kim #843	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+599	1065	#838#YTa Là Ca Sî #837	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+600	1066	#840#YÂm Thanh Cüa Tñ Nhiên #839	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+601	1067	#842#YThiên HÕ Ð® Nh¤t Ca Th¥n #841	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+602	1068	#832#gf0f0ffÐình Nguy®t Ði®n Ng÷c Ða Tình Khách #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+603	1068	#832#gf0f0ffQuÏnh Lâu Túy Vû Nguy®t Thßþng Tôn #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+604	1068	#832#gf0f0ffTß½ng Tß Nh§p Häi - Tam Sinh Tình Thánh #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+605	1068	#832#gf0f0ffThiên Hß½ng C¦m S¡t - Khuynh Tình Ð¶i Nhân #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+606	1068	#832#gf0f0ffKim Khuyªt Cu°ng Ca Tñ TÕi Quân #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+607	1068	#832#gf0f0ffTiên Vû Vân M® LÕc Hà Tiên #831	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+608	1069	#726#gf0f0ffH°ng Tr¥n Lãng TØ #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+609	1069	#726#gf0f0ffTu¤n Tú Anh Tài #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+610	1069	#726#gf0f0ffTình Thi Thánh Thü #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+611	1069	#752#gf0f0ffTiên Phàm Tình Si #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+612	1069	#726#gf0f0ffLinh Lung Ng÷c Bích #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+613	1069	#726#gf0f0ffKim Chi Ng÷c Di®p #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+614	1069	#726#gf0f0ffKhuynh Thª Phóng Hoa #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+615	1069	#752#gf0f0ffDao Trì Tiên Tß #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+616	1070	#846#gFF00FFNam Th¥n #845	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+617	1070	#848#gFF00FFNam Th¥n Thiên Ðoàn #847	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+618	1071	#678	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+619	1072	#750#gff3e96Nam Mµ Dung Chiªn Ðµi Ðµi Viên #749	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+620	1072	#750#gff3e96B¡c Ki«u Phong Chiªn Ðµi Ðµi Viên #749	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+621	1073	#850#c00A8EB#-08 Thiên Thu Ði®n - Minh Chü #849	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+622	1073	#850#c00A8EB#-08 Thiên Thu Ði®n - Phó Minh Chü #849	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+623	1073	#850#c00A8EB Thiên Thu Ði®n - Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+624	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên C½ Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+625	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên C½ Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+626	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên C½ Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+627	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên Uy Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+628	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên Uy Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+629	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên Uy Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+630	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên Sát Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+631	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên Sát Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+632	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên Sát Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+633	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên Hùng Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+634	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên Hùng Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+635	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên Hùng Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+636	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên Thß½ng Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+637	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên Thß½ng Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+638	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên Thß½ng Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+639	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Thiên Khôi Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+640	1073	#850#c00A8EB Thiên Thu Ði®n - Thiên Khôi Quân Nghi Trßþng #849	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+641	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Thiên Khôi Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+642	1073	#850#c00A8EB#-07 Thiên Thu Ði®n - Ð° Quân Nhu Quân Th¯ng Lînh #849	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+643	1073	#850#c00A8EB#-06 Thiên Thu Ði®n - Ð° Quân Nhu Quân Thành Viên #849	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+644	1073	#852#c00A8EB#-08 B¤t Quy Lâm - Minh Chü #851	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+645	1073	#852#c00A8EB#-08 B¤t Quy Lâm - Phó Minh Chü #851	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+646	1073	#852#c00A8EB B¤t Quy Lâm - Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+647	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên C½ Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+648	1073	#852#c00A8EB B¤t Quy Lâm - Thiên C½ Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+649	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên C½ Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+650	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên Uy Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+651	1073	#852#c00A8EB B¤t Quy Lâm - Thiên Uy Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+652	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên Uy Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+653	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên Sát Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+654	1073	#852#c00A8EB B¤t Quy Lâm - Thiên Sát Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+655	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên Sát Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+656	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên Hùng Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+657	1073	#852#c00A8EB B¤t Quy Lâm - Thiên Hùng Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+658	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên Hùng Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+659	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên Thß½ng Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+660	1073	#852#c00A8EB B¤t Quy Lâm - Thiên Thß½ng Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+661	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên Thß½ng Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+662	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Thiên Khôi Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+663	1073	#852#c00A8EB B¤t Quy Lâm - Thiên Khôi Quân Nghi Trßþng #851	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+664	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Thiên Khôi Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+665	1073	#852#c00A8EB#-07 B¤t Quy Lâm - Ð° Quân Nhu Quân Th¯ng Lînh #851	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+666	1073	#852#c00A8EB#-06 B¤t Quy Lâm - Ð° Quân Nhu Quân Thành Viên #851	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+667	1073	#854#c00A8EB#-08 Vô Nhai Häi - Minh Chü #853	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+668	1073	#854#c00A8EB#-08 Vô Nhai Häi - Phó Minh Chü #853	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+669	1073	#854#c00A8EB Vô Nhai Häi - Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+670	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên C½ Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+671	1073	#854#c00A8EB Vô Nhai Häi - Thiên C½ Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+672	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên C½ Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+673	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên Uy Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+674	1073	#854#c00A8EB Vô Nhai Häi - Thiên Uy Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+675	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên Uy Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+676	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên Sát Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+677	1073	#854#c00A8EB Vô Nhai Häi - Thiên Sát Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+678	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên Sát Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+679	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên Hùng Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+680	1073	#854#c00A8EB Vô Nhai Häi - Thiên Hùng Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+681	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên Hùng Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+682	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên Thß½ng Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+683	1073	#854#c00A8EB Vô Nhai Häi - Thiên Thß½ng Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+684	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên Thß½ng Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+685	1073	#854#c00A8EB#-07 Vô Nhai Häi - Thiên Khôi Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+686	1073	#854#c00A8EB Vô Nhai Häi - Thiên Khôi Quân Nghi Trßþng #853	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+687	1073	#854#c00A8EB#-06 Vô Nhai Häi - Thiên Khôi Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+688	1073	#854#c00A8EB#-07 Vô Nhai Häi - Ð° Quân Nhu Quân Th¯ng Lînh #853	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+689	1073	#854#c00A8EB#-06 Vô Nhai Häi - Ð° Quân Nhu Quân Thành Viên #853	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+690	1073	#856#c00A8EB#-08 Viêm La Thiên - Minh Chü #855	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+691	1073	#856#c00A8EB#-08 Viêm La Thiên - Phó Minh Chü #855	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+692	1073	#856#c00A8EB Viêm La Thiên - Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+693	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên C½ Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+694	1073	#856#c00A8EB Viêm La Thiên - Thiên C½ Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+695	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên C½ Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+696	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên Uy Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+697	1073	#856#c00A8EB Viêm La Thiên - Thiên Uy Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+698	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên Uy Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+699	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên Sát Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+700	1073	#856#c00A8EB Viêm La Thiên - Thiên Sát Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+701	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên Sát Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+702	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên Hùng Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+703	1073	#856#c00A8EB Viêm La Thiên - Thiên Hùng Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+704	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên Hùng Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+705	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên Thß½ng Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+706	1073	#856#c00A8EB Viêm La Thiên - Thiên Thß½ng Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+707	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên Thß½ng Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+708	1073	#856#c00A8EB#-07 Viêm La Thiên - Thiên Khôi Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+709	1073	#856#c00A8EB Viêm La Thiên - Thiên Khôi Quân Nghi Trßþng #855	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+710	1073	#856#c00A8EB#-06 Viêm La Thiên - Thiên Khôi Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+711	1073	#856#c00A8EB#-07 Viêm La Thiên - Ð° Quân Nhu Quân Th¯ng Lînh #855	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+712	1073	#856#c00A8EB#-06 Viêm La Thiên - Ð° Quân Nhu Quân Thành Viên #855	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+713	1073	#858#c00A8EB#-08 Ng÷c Hoàng S½n - Minh Chü #857	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+714	1073	#858#c00A8EB#-08 Ng÷c Hoàng S½n - Phó Minh Chü #857	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+715	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+716	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên C½ Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+717	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên C½ Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+718	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên C½ Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+719	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên Uy Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+720	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên Uy Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+721	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên Uy Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+722	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên Sát Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+723	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên Sát Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+724	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên Sát Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+725	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên Hùng Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+726	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên Hùng Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+727	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên Hùng Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+728	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên Thß½ng Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+729	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên Thß½ng Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+730	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên Thß½ng Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	16	-1	
+731	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Thiên Khôi Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	17	-1	
+732	1073	#858#c00A8EB Ng÷c Hoàng S½n - Thiên Khôi Quân Nghi Trßþng #857	Tân Danh Hi®u H® Th¯ng	43	18	-1	
+733	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Thiên Khôi Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	19	-1	
+734	1073	#858#c00A8EB#-07 Ng÷c Hoàng S½n - Ð° Quân Nhu Quân Th¯ng Lînh #857	Tân Danh Hi®u H® Th¯ng	43	20	-1	
+735	1073	#858#c00A8EB#-06 Ng÷c Hoàng S½n - Ð° Quân Nhu Quân Thành Viên #857	Tân Danh Hi®u H® Th¯ng	43	21	-1	
+736	1074	#750#gff3e96Nam Mµ Dung Chiªn Ðµi Ðµi Trß·ng #749	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+737	1074	#750#gff3e96B¡c Ki«u Phong Chiªn Ðµi Ðµi Trß·ng #749	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+738	1075	#679	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+739	1075	#680	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+740	1076	#710#gff0f5eVß½ng Giä Quy Lai #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+741	1077	#675	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+742	1077	#674	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+743	1077	#673	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+744	1078	#708#YThiên Thu Ði®n Tam Ti Ði¬n Sñ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+745	1078	#708#YThiên Thu Ði®n Thái Thß½ng Thñ Th×a #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+746	1078	#708#YThiên Thu Ði®n V® Úy Thi¬u Khanh #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+747	1078	#708#YThiên Thu Ði®n Công Bµ Thßþng Thß #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+748	1078	#708#YB¤t Quy Lâm Tam Ti Ði¬n Sñ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+749	1078	#708#YB¤t Quy Lâm Thái Thß½ng Thñ Th×a #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+750	1078	#708#YB¤t Quy Lâm V® Úy Thi¬u Khanh #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+751	1078	#708#YB¤t Quy Lâm Công Bµ Thßþng Thß #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+752	1078	#708#YVô Nhai Häi Tam Ti Ði¬n Sñ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+753	1078	#708#YVô Nhai Häi Thái Thß½ng Thñ Th×a #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+754	1078	#708#YVô Nhai Häi V® Úy Thi¬u Khanh #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+755	1078	#708#YVô Nhai Häi Công Bµ Thßþng Thß #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+756	1078	#708#YViêm La Thiên Tam Ti Ði¬n Sñ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+757	1078	#708#YViêm La Thiên Thái Thß½ng Thñ Th×a #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+758	1078	#708#YViêm La Thiên V® Úy Thi¬u Khanh #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+759	1078	#708#YViêm La Thiên Công Bµ Thßþng Thß #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+760	1078	#708#YNg÷c Hoàng S½n Tam Ti Ði¬n Sñ #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+761	1078	#708#YNg÷c Hoàng S½n Thái Thß½ng Thñ Th×a #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+762	1078	#708#YNg÷c Hoàng S½n V® Úy Thi¬u Khanh #707	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+763	1078	#708#YNg÷c Hoàng S½n Công Bµ Thßþng Thß #707	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+764	1079	#710#gf0f0ffNgñ Häi Thiên Hành #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+765	1080	#868#YHùng Vî Hãn Tß¾ng #867	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+766	1080	#860#YÐß½ng Thª Sát Th¥n #859	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+767	1080	#862#YKinh Nghi®m Sa Trß¶ng #861	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+768	1080	#870#YThân Kinh Bách Chiªn #869	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+769	1080	#864#YDûng Quan Tam Quân #863	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+770	1080	#866#YVÕn Phu MÕc Ð¸ch - B­ Ngh­ Chiªn Trß¶ng #865	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+771	1081	#810#gf0f0ffTh¥n Døc Lßu Änh Trích Tinh Thánh #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+772	1081	#808#gf0f0ffNg÷c Di®n Phiên Tß Linh Lung Quân #807	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+773	1081	#806#gf0f0ffC¥m Tâm Kiªm Ðäm Ng¡m Hoa Khách #805	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+774	1081	#810#gf0f0ffB¥u Tr¶i Nghê Thß¶ng Bách Hoa Tôn #809	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+775	1081	#808#gf0f0ffLÕc Thüy Tr¥m Hß½ng Ðµc Di Thª #807	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+776	1081	#806#gf0f0ffLúm Ð°ng Ti«n Du Mµng MÕn Di®u Nhân #805	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+777	1082	#900#YS½ Lâm Tú Các Manh Ngß¶i M¾i #899	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+778	1082	#902#YDÕo Ch½i Tú Các Cao Chót Vót Sî #901	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+779	1082	#904#YDanh Dß½ng Tú Các Lång Vân Hi®p #903	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+780	1082	#906#YNgÕo Th¸ Tú Các Tiêu Dao Chü #905	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+781	1082	#908#YUy Ch¤n Tú Các Võ An H¥u #907	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+782	1083	#YLong Chinh CØu Tái Du Thiên HÕ	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+783	1083	#772#YLong Chinh CØu Tái Ngñ Giang H° #771	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+784	1084	#YVõ Hi®p Tông Sß	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+785	1085	#892#YVô Lßþng Ðµng Thiên Mûi Nh÷n Hi®n #891	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+786	1085	#894#YTiêu Dao Tiên Phü Võ Lång Vân #893	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+787	1085	#898#YLang Hoàn Ði®n Ng÷c Túng Càn Khôn #897	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+788	1085	#896#YNgÕo Lång Thiên S½n Ch¤n CØu Châu #895	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+789	1086	#886#YThiên Long C¯ Giao - Trß¶ng Kiªm Nh¤t Tái #885	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+790	1086	#886#YThiên Long C¯ Giao - Trß¶ng Kiªm Nh¸ Tái #885	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+791	1086	#886#YThiên Long C¯ Giao - Trß¶ng Kiªm Tam Tái #885	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+792	1086	#888#YThiên Long C¯ Giao - Trß¶ng Kiªm TÑ Tái #887	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+793	1086	#888#YThiên Long C¯ Giao - Trß¶ng Kiªm Ngû Tái #887	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+794	1086	#888#YThiên Long C¯ Giao - Trß¶ng Kiªm Løc Tái #887	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+795	1086	#890#YThiên Long C¯ Giao - Trß¶ng Kiªm Th¤t Tái #889	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+796	1086	#890#YThiên Long C¯ Giao - Trß¶ng Kiªm Bát Tái #889	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+797	1086	#890#YThiên Long C¯ Giao - Trß¶ng Kiªm CØu Tái #889	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+798	1087	#YKinh Ðông Phóng Khoáng LÕc Quan	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+799	1086	#YThiên Long C¯ Giao - Trß¶ng Kiªm * Tái	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+800	1088	#726#gf0f0ffBa Thøc Hào Ki®t #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+801	1088	#726#gf0f0ffÐ©p Nh¤t Yêu Muµi #725	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+802	1089	#YMûi Nh÷n T¤t Hi®n	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+803	1089	#YNgÕo Th¸ Qu¥n Hùng	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+804	1082	#910#gff3e96Quy«n Khuynh Tú Các Vô Song Ðª #909	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+805	1082	#682	Tân Danh Hi®u H® Th¯ng	43	7	-1	
+806	1082	#683	Tân Danh Hi®u H® Th¯ng	43	8	-1	
+807	1052	#710#YQuÖ C¯c Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+808	1017	#708#YTrích Tinh D§t Sî #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+809	1090	#712#gf0f0ff$N V¸ Hôn Phu #711	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+810	1090	#712#gf0f0ff$N V¸ Hôn Thê #711	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+811	1091	#YGiang H° Không Xa - Hæu Duyên TÕm Bi®t	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+812	1092	#916#gFF00FFC¥m Tay Tình Duyên - Làm BÕn Thiên Nhai #915	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+813	1093	#708#YL¤y Ta Nhi®t Huyªt - Cho Ngß½i Biên Gi¾i #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+814	1094	#918#gff3e96Qu¥n Hùng Trøc Lµc #917	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+815	1095	#926#YNão Ðµng Phi Thß¶ng L¾n #925	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+816	1095	#928#YÐây Là Mµt Thiên Tài #927	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+817	1095	#930#YDi­n Viên Mình Tu DßÞng #929	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+818	1095	#932#YVui Lòng Bäo Ta Änh Ðª #931	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+819	1096	#920#gff3e96Thiên Long Hiªn Thøy Phúc Cä Sänh Ðß¶ng #919	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+820	1097	#922#gf49f10B¡c Mî Ð°ng Thành Hµi Hµi Trß·ng #921	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+821	1098	#812#gf49f10Chân Næ Th¥n Mî Nhan Vô Song #811	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+822	1098	#784#gf49f10Tuy®t ÐÕi Giai Nhân #783	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+823	1098	#782#gf49f10Xu S¡c Khuynh Thành #781	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+824	1099	#924#YNhân Khí Chi Vß½ng Fan Ðoàn #923	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+825	1100	#675	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+826	1100	#674	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+827	1100	#673	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+828	1100	#675	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+829	1100	#674	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+830	1100	#673	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+831	1111	#728#YThiên Long Tài TØ - Di®u Thü Ðan Thanh #727	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+832	1111	#728#YThiên Long Tài TØ - C¦m Tú Th½ Vån Hoa MÛ #727	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+833	1111	#728#YThiên Long Tài TØ - Quang Änh Nghê Thß¶ng #727	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+834	1111	#708#YTình Kham Sâu S¡c Di®n MÕo Y #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+835	1112	#708#YQu¥n Hùng T« Tø Chiªn Giang H° #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+836	1113	#708#YYêu Khí S½n QuÖ C¯c Tiên Phong #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+837	1100	#681	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+838	1099	#936#YTranh Bá Thi Ð¤u Nhân Khí Chi Vß½ng #935	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+839	1114	#938#gf0f0ffNgh« Làm Vß¶n Tông Sß - Xäo ÐoÕt Thiên Công #937	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+840	1114	#708#gf49f10Ngh« Làm Vß¶n ÐÕi Sß - Tu® Tâm Xäo Tß #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+841	1114	#708#YNgh« Làm Vß¶n KÛ Sß - N±i Tiªng #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+842	1115	#752#gf0f0ffChï Có Tr÷c Thª Giai Công TØ #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+843	1116	#886#YSách Mã Thiên S½n Hào Hùng Khách #885	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+844	1116	#886#YTùy Ý TÑ Häi Phú Quý Nhân #885	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+845	1116	#888#YHi®p Túng Giang H° Thiên Kim Chü #887	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+846	1116	#890#YTiêu Dao Thiên HÕ Ðào Chu Tiên #889	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+847	1117	#752#gf0f0ffChï Có Tr÷c Thª Giai Công TØ #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+848	1118	#752#gf0f0ffChï Có Tr÷c Thª Giai Công TØ #751	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+849	1000	#940#YNø Cß¶i Mê Ho£c #939	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+850	1083	#960#YLong Chinh Th§p Tái NgÕo Càn Khôn #959	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+851	1095	#932#YVui Lòng Bäo Ta Änh Ðª #931	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+852	1119	#YAn Cß LÕc Nghi®p Ði«m Tînh Nhân	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+853	1119	#944#YRß¶ng Cµt ChÕm Tr± Phú Quý Khách #943	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+854	1119	#946#gFF00FFSân Kh¤u Ca Ðài Tiêu Dao Sî #945	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+855	1119	#948#gFF00FFTráng L® Xa Hoa Hi®p #947	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+856	1119	#950#gDC4C18Kim Bích Huy Hoàng Ma Thiên Chü #949	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+857	1120	#952#YNão Ðµng Phi Thß¶ng L¾n #951	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+858	1120	#958#YÐây Là Mµt Thiên Tài #957	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+859	1120	#956#YDi­n Viên Mình Tu DßÞng #955	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+860	1120	#954#YVui Lòng Bäo Ta Änh Ðª #953	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+861	1119	#942#YXa Hoa La Khï Giä #941	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+862	1086	#962#YThiên Long C¯ Giao - Trß¶ng Kiªm Th§p Tái #961	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+863	1121	#964#gff3e96C¦m Tú Ban Công - Hoa Phü Tôn Chü #963	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+864	1122	#681	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+865	1122	#675	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+866	1122	#674	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+867	1122	#673	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+868	1122	#681	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+869	1122	#675	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+870	1122	#674	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+871	1122	#673	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+872	1123	#966#gf0f0ffManh Th¥n Bång Ti¬u Thu¥n #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+873	1123	#966#gf0f0ffTô Dß½ng Nam Th¥n #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+874	1123	#966#gf0f0ffQuä Cam Næ Th¥n #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+875	1123	#966#gf0f0ffNam Th¥n Túy Mµ #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+876	1124	#968#YTÑ Xuyên Hùng Kh·i #967	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+877	1125	#970#gf0f0ffTh¥n Tiên Quyªn Læ #969	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+878	1126	#972#YBút LÕc Kinh Phong Ba #971	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+879	1126	#YMinh Kinh Nhân Tài Xu¤t Chúng	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+880	1127	#YThiên Long Thü V® Giä	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+881	1128	#YTúy Mµng Giang Nam Khách	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+882	1129	#YCung Chü ÐÕi Nhân	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+883	1130	#974#YVô HÕn Ðan Thanh Thü #973	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+884	1131	#YBút Pháp Th¥n KÏ Sinh Hoa	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+885	1132	#976#YTài Nguyên Cu°n Cuµn #975	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+886	1132	#978#YPhúc Khí Nhi«u H½n #977	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+887	1133	#960#YÐ°ng Chï Núi Sông Mß¶i Mµt Tái #959	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+888	1134	#710#c00A8EB$NChiªn Ðµi Ðµi Trß·ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+889	1134	#710#c00A8EB$NChiªn Ðµi Phó Ðµi Trß·ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+890	1134	#710#c00A8EB$NChiªn Ðµi Thành Viên #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+891	1135	#980#YTØu Phùng Tri KÖ Thiên Bôi Thi¬u #979	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+892	1135	#980#YHß Trúc BÕn Rßþu #979	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+893	1135	#980#YÐoàn Dñ BÕn Rßþu #979	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+894	1136	#966#YCÕnh Kî Næ Th¥n #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+895	1136	#966#YNh¤t ÐÕi Võ Thánh #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+896	1136	#966#YÐãi Vàng Thánh Thü #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+897	1136	#966#YÂu Hoàng Giáng Lâm #965	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+898	1137	#981#YTính Toán Tài Tình Vô Song #-1	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+899	1086	#962#YThiên Long C¯ Giao - Trß¶ng Kiªm Mß¶i Mµt Tái #961	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+900	1138	#983#gf49f10Xinh Ð©p #982	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+901	1138	#985#gf49f10Bª Nguy®t Tu Hoa #984	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+902	1138	#987#gf49f10Chí Tôn Bäo B¯i - Tuy®t Thª Vô Song #986	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+903	1141	#710#YNh¤t Chï Phong Th¥n #709	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+904	1139	#708#YLão Lái Xe #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+905	1139	#708#YThü HÕ Sinh Phong #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+906	1140	#689	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+907	1140	#688	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+908	1140	#687	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+909	1140	#686	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+910	1140	#685	Tân Danh Hi®u H® Th¯ng	43	5	-1	
+911	1140	#684	Tân Danh Hi®u H® Th¯ng	43	6	-1	
+912	1142	#989#YTung Hß½ng C± Minh #988	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+913	1082	#690	Tân Danh Hi®u H® Th¯ng	43	9	-1	
+914	1082	0	Tân Danh Hi®u H® Th¯ng	43	10	-1	
+915	1082	0	Tân Danh Hi®u H® Th¯ng	43	11	-1	
+916	1082	0	Tân Danh Hi®u H® Th¯ng	43	12	-1	
+917	1082	0	Tân Danh Hi®u H® Th¯ng	43	13	-1	
+918	1082	0	Tân Danh Hi®u H® Th¯ng	43	14	-1	
+919	1082	0	Tân Danh Hi®u H® Th¯ng	43	15	-1	
+920	1143	#991#YC§t Qua Qu¥n Chúng #990	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+921	1143	#991#YC§t Qua Qu¥n Chúng #990	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+922	1143	#991#YNhß Thª Nào C§t Cûng Không Bàn #990	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+923	1143	#991#YC§t Biªn TÑ Häi Thao Thiªt Khách #990	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+924	1144	#970#gf0f0ffÐµc Thân Có Th¬ Liêu #969	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+925	1144	#970#gf0f0ffUyên ¿½ng Song Phi #969	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+926	1145	#681	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+927	1145	#675	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+928	1145	#674	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+929	1145	#673	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+930	1145	#681	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+931	1145	#675	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+932	1145	#674	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+933	1145	#673	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+934	1146	#993#YT¤t Là Ninh Nhân #992	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+935	1147	#710#c00A8EB$NChiªn Ðµi Ðµi Trß·ng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+936	1147	#710#c00A8EB$NChiªn Ðµi Ðµi Viên #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+937	1148	#995#YTi­n TÖ Trß¶ng Không Kiêu Dß½ng S¡t #994	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+938	1149	#708#YTu® Nhãn Hí Tam Tiên #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+939	1149	#708#YNhãn Tinh Ð°ng Linh #707	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+940	1150	#691	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+941	1150	#692	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+942	1150	#693	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+943	1150	#694	Tân Danh Hi®u H® Th¯ng	43	2	-1	
+944	1150	#695	Tân Danh Hi®u H® Th¯ng	43	3	-1	
+945	1150	#696	Tân Danh Hi®u H® Th¯ng	43	4	-1	
+946	1151	#997#YThiên Long Tài TØ - Di®u Thü Ðan Thanh #996	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+947	1151	#997#YThiên Long Tài TØ - C¦m Tú Th½ Vån Hoa MÛ #996	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+948	1151	#997#YThiên Long Tài TØ - Quang Änh Nghê Thß¶ng #996	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+949	1152	#999#gff0f5eGiang H° Bách Hi¬u Sanh #998	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+950	1153	#960 Trßþng Kiªm Tranh Phong #959	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+951	1086	#962 Thiên Long C¯ Giao - Trß¶ng Kiªm Th§p Nh¸ Tái #961	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+952	1156	#662 ChÑc Mµng Giä #661	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+953	1157	#664 Khuynh Thành Ðµc L§p Thª S· Hi #663	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+954	1158	#665 Äo Häi Khinh Châu Thiên S½n Quá	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+955	1159	#691	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+956	1159	#692	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+957	1159	#693	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+958	1159	#694	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+959	1159	#695	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+960	1159	#696	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+961	1017	#708 Thß½ng Minh ÐÑng Ð¥u #707	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+962	1161	#981 Tính Toán Tài Tình Vô Song	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+963	1052	#710 Ðào Hoa Ðäo Ngôi Sao Sáng #709	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+964	1162	#660 Bái Nguy®t Âu Hoàng #659	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+965	1163	#658 Thanh Xuân Chï Hß¾ng Ðªn Ngß¶i #657	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+966	1164	Thi Ð¤u Theo L¶i M¶i Ð£c Yêu Khách Quý	Tân Danh Hi®u H® Th¯ng	43	1	-1	
+967	1165	#656 Kinh H°ng Võ ¿¾c Hành Hi®p Khách #655	Tân Danh Hi®u H® Th¯ng	43	1	-1	

@@ -1,0 +1,234 @@
+INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	STRING	INT	INT	STRING	INT	INT	STRING	INT	INT	STRING	INT	INT	STRING	INT	INT	STRING	INT
+id	opt_type	time_type	time_start	sceneid	scriptid	time_slice	reserve1	reserve2	reserve3	reserve4	reserve5	¹ã²¥ÀàÐÍ	Âý±¨¼ä¸ô	Âý±¨ÄÚÈÝ$1$	Âý±¨½áÊøÊ±¼äµã	¿ì±¨¼ä¸ô	¿ì±¨ÄÚÈÝ$1$	¿ì±¨½áÊøÊ±¼äµã	¸Õ¿ª±¨¼ä¸ô	¸Õ¿ª±¨ÄÚÈÝ$1$	¸Õ¿ª±¨½áÊøÊ±¼äµã	½øÐÐÖÐ±¨¼ä¸ô	½øÐÐÖÐ±¨ÄÚÈÝ$1$	½øÐÐÖÐ±¨½áÊøÊ±¼äµã	¿ì½áÊø±¨¼ä¸ô	¿ì½áÊø±¨ÄÚÈÝ$1$	½áÊøÊ±¼äµã	ruler	»î¶¯Ãû³Æ$1$	Ê§Ð§Ê±¼ä
+#<00>id	»î¶¯±àºÅ																													
+#<01>opt_type	»î¶¯Ö´ÐÐÀàÐÍ£º0±íÊ¾½öÖ´ÐÐÒ»´Î£¬1±íÊ¾ÔÚÓÐÐ§Ê±¼ä¶ÎÄÚÃ¿´Î·þÎñÆ÷Æô¶¯¶¼»áÖ´ÐÐÒ»´Î																													
+#<02>time_type	Ê±¼ä¿ØÖÆÀàÐÍ£º0±íÊ¾½öÖ´ÐÐÒ»´Î£¬1±íÊ¾Ã¿ÌìÖ´ÐÐÒ»´Î£¬2±íÊ¾Ã¿ÖÜÖ´ÐÐÒ»´Î£¬3±íÊ¾Ã¿ÔÂÖ´ÐÐÒ»´Î																													
+#<03>time_start	¿ªÊ¼Ê±¼ä																													
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½0Ê±£º(Ç°ÈýÎ»±íÊ¾Ò»ÄêÖÐµÄÌìÊý1¡«365£¬ºóÁ½Î»±íÊ¾Ò»ÌìÊ±¼äµÄ¿ÌÊý0¡«95)																												
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½1Ê±£º(Ç°ÈýÎ»ÎÞÒâÒå£¬ºóÁ½Î»±íÊ¾Ò»ÌìÊ±¼äµÄ¿ÌÊý0¡«95)																												
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½2Ê±£º(Ç°¶þÎ»ÎÞÒâÒå£¬µÚÈýÎ»±íÊ¾ÐÇÆÚÊý0=ÐÇÆÚÌì;1=ÐÇÆÚÒ»£¬ºóÁ½Î»±íÊ¾Ò»ÌìÊ±¼äµÄ¿ÌÊý0¡«95)																												
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½3Ê±£º(Ç°¶þÎ»±íÊ¾±¾ÔÂµÄÌìÊý(01-31)£¬ºóÁ½Î»±íÊ¾Ò»ÌìÊ±¼äµÄ¿ÌÊý0¡«95)																												
+#<04>sceneid	³¡¾°±àºÅ£º-1±íÊ¾ËùÓÐ³¡¾°¶¼Òª¼¤»î																													
+#<05>scriptid	»î¶¯Ö´ÐÐµÄ½Å±¾£¬È±Ê¡µ÷ÓÃOnDefaultEvent																													
+#<06>time_slice	Æô¶¯Ê±¼ä¶Î£¬µ¥Î»£ºÊ±¿Ì																													
+#<07>reserve1																														
+#<08>reserve2																														
+#<09>reserve3																														
+#<10>reserve4																														
+#<11>reserve5																														
+#<28>ruler	nRuler£½-1£¬²»Ê¹ÓÃActivityRuler£»nRuler£½0£¬ÓÉActivityRuler¼¤»îËùÓÐ×ÓÏî£»nRuler¡Ý1£¬¼¤»înRuler¸ö×ÓÏî																													
+#<30>time_invalid	Ê§Ð§Ê±¼ä£¬ÅäÖÃ¸ñÊ½²Î¿¼ÓÚ¿ªÊ¼Ê±¼ä																													
+#																														
+0	0	1	66	0	808000	0	0	0	0	0	0	4	30	#{QJ_20080317_01}	230	3	#{QJ_20080317_02}	240	10	#{QJ_20080317_03}	320	3	#{QJ_20080317_04}	329	1	#{QJ_20080317_05}	330	0	KÏ Cuµc	-1
+1	0	1	54	2	808000	4	-1	-1	-1	-1	-1	4	30	#{KJ_20080317_01}	230	3	#{KJ_20080317_02}	240	170	#{KJ_20080317_03}	410	3	#{KJ_20080317_04}	420	-1	-1	-1	-1	0	-1
+2	0	1	70	2	801016	0	-1	-1	-1	-1	1000	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	-1
+3	0	1	82	2	801019	0	-1	-1	-1	-1	-1	4	10	#{KJ_20080317_05}	20	3	#{KJ_20080317_06}	30	30	#{KJ_20080317_07}	50	3	#{KJ_20080317_08}	60	-1	-1	-1	-1	0	-1
+4	0	1	84	2	801020	0	-1	-1	-1	-1	-1	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1		-1
+5	0	1	86	2	801021	0	-1	-1	-1	-1	-1	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1		-1
+6	0	1	0	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+7	0	1	32	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+8	0	1	64	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+9	0	1	10	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+10	0	1	42	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+11	0	1	74	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+12	0	1	20	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+13	0	1	52	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+14	0	1	84	0	808001	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Boss Môn Phái	-1
+15	0	1	52	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£c Binh Xâm Lßþc	95
+16	0	1	60	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£c Binh Xâm Lßþc	95
+17	0	1	68	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£c Binh Xâm Lßþc	95
+18	0	1	76	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£c Binh Xâm Lßþc	95
+19	0	1	84	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£c Binh Xâm Lßþc	95
+20	0	1	40	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+21	0	1	48	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+22	0	2	658	1	808003	0	0	0	0	0	0	4	10	#{BWDH_20080317_01}	25	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	CUµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 40	-1
+23	0	2	358	1	808003	0	0	0	0	0	0	4	10	#{BWDH_20080317_01}	25	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	CUµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 40	-1
+24	0	2	59	1	808000	0	0	0	0	0	0	4	5	#{HSLJ_20080317_01}	15	1	#{HSLJ_20080317_02}	18	65	-1	65	3	#{HSLJ_20080317_03}	75	-1	-1	-1	-1	HOa S½N Lu§N Kiªm Chü Nh§T Hàng Tu¥n	-1
+25	0	2	475	1	808000	0	0	0	0	0	0	4	5	#{XHSLJ_20080317_01}	15	1	#{HSLJ_20080317_02}	18	65	-1	65	3	#{XHSLJ_20080317_02}	75	-1	-1	-1	-1	HOa S½N Lu§N Kiªm Thñ 4 Hàng Tu¥n	-1
+26	0	1	64	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+27	0	1	80	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+28	0	1	88	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+29	0	1	0	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+30	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 50	-1
+31	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 50	-1
+32	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 60	-1
+33	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 60	-1
+34	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 70	-1
+35	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 70	-1
+#36	0	1	74	5	808037	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Hoõt Ðµng Linh Dßþc	-1
+#37	0	1	54	5	808037	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Hoõt Ðµng Linh Dßþc	-1
+#38	0	1	34	5	808037	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Hoõt Ðµng Linh Dßþc	-1
+39	1	2	1	0	808000	88	0	0	0	0	0	4	30	#{CYR_20080317_01}	1440	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tào V§N Chü Nh§T	95
+40	1	2	600	0	808000	88	0	0	0	0	0	4	30	#{SRR_20080317_01}	1440	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thß½Ng Nhân Chü Nh§T	694
+41	0	1	8	3	50016	0	0	0	0	0	0	4	4	#{FZ_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	0	T£C Binh Xâm Lßþc	95
+42	0	1	16	9	808015	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	Ðánh Lén Môn Phái	-1
+43	0	1	40	0	808000	0	0	0	0	0	0	4	30	#{XQJ_20080317_01}	80	3	#{QJ_20080317_02}	90	30	#{QJ_20080317_03}	200	3	#{XQJ_20080317_02}	209	1	#{QJ_20080317_05}	210	0	Kï Cuµc	-1
+44	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 80	-1
+45	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 80	-1
+46	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 90	-1
+47	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 90	-1
+48	0	2	275	1	808000	0	0	0	0	0	0	4	5	#{XHSLJ_20080317_01}	15	1	#{HSLJ_20080317_02}	18	65	-1	65	3	#{XHSLJ_20080317_02}	75	-1	-1	-1	-1	Hoa S½N Lu§N Kiªm Thñ 2 Hàng Tu¥N	-1
+49	0	2	628	1	808000	0	0	0	0	0	0	4	30	#{JHJF_20080317_01}	350	3	#{JHJF_20080317_02}	360	5	#{JHJF_20080317_03}	370	120	#{JHJF_20080317_04}	899	1	#{JHJF_20080317_05}	900	-1	Di®T Phï Kính H°	-1
+50	1	2	36	0	808000	59	0	0	0	0	0	4	30	#{BGZ_20080317_01}	1440	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Bang Phái Lînh Ti«N Lß½Ng	95
+#51	0	1	14	5	808037	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Hoõt Ðµng Linh Dßþc	-1
+#52	0	1	94	5	808037	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Hoõt Ðµng Linh Dßþc	-1
+53	0	1	56	158	402100	0	0	0	0	0	0	4	4	#{YZW_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Hoõt Ðµng B¡T Ð¥U	95
+54	0	1	86	158	402100	0	0	0	0	0	0	4	4	#{YZW_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Hoõt Ðµng Kªt Thúc	95
+55	0	1	59	158	402103	0	0	0	0	0	0	4	4	#{YZW_20080317_02}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Dã Trß Bõo Loõn B¡T Ð¥U	95
+56	0	1	89	158	402103	0	0	0	0	0	0	4	4	#{YZW_20080317_02}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Dã Trß Bõo Loõn Kªt Thúc	95
+57	1	2	676	0	402042	88	0	0	0	0	0	4	60	#{MDW_20080317_01}	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thñ 6 Hàng Tu¥N Túc C¥U Hoõt Ðµng Báo Trß¾C	695
+58	1	2	12	0	402043	75	0	0	0	0	0	4	120	#Pquét ngang mçu ð½n oän giäi thi ð¤u túc c¥u tháng này tr§n ð¤u quan tr÷ng nh¤t di­n ra #Yhôm nay bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n b¸ x2, chu¦n b¸ dñ thi!	840	60	#Ptúc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t di­n ra #y19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n b¸ x2, chu¦n b¸ dñ thi!	960	30	#Ptúc c¥u ðÕi tái quét ngang mçu ð½n c± tay hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#Ptìm ðßþc #YÐ°ng Quán #PðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #p,#GTô Châu (187,147)#YVu Thiªn thiªn #Ptham gia tr§n ð¤u!	1140	30	#Ptúc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #Pkªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian !	1200	5	#Ptúc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng tháng sau lÕi ðªn tham gia tr§n ð¤u, cám ½n!	1205	-1	Chü Nh§T Hàng Tu¥N Túc C¥U Hoõt Ðµng Thông Cáo	95
+59	0	1	2	32	810002	0	0	0	0	0	0	4	11	#{XJJG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Môn Phái Nga Mi	95
+60	0	1	42	32	810002	0	0	0	0	0	0	4	11	#{XJJG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Môn Phái Nga Mi	95
+61	0	1	62	32	810002	0	0	0	0	0	0	4	11	#{XJJG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Môn Phái Nga Mi	95
+62	0	1	79	32	810002	0	0	0	0	0	0	4	11	#{XJJG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Môn Phái Nga Mi	95
+63	0	1	6	20	810003	0	0	0	0	0	0	4	11	#{BQM_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Thäo Nguyên	95
+64	0	1	54	20	810003	0	0	0	0	0	0	4	11	#{BQM_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Thäo Nguyên	95
+65	0	1	74	20	810003	0	0	0	0	0	0	4	11	#{BQM_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Thäo Nguyên	95
+66	0	1	90	20	810003	0	0	0	0	0	0	4	11	#{BQM_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Thäo Nguyên	95
+67	0	1	10	25	810001	0	0	0	0	0	0	4	11	#{BY_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Huy«N Thích Kim Cang	95
+68	0	1	46	25	810001	0	0	0	0	0	0	4	11	#{BY_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Huy«N Thích Kim Cang	95
+69	0	1	72	25	810001	0	0	0	0	0	0	4	11	#{BY_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Huy«N Thích Kim Cang	95
+70	0	1	94	25	810001	0	0	0	0	0	0	4	11	#{BY_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Huy«N Thích Kim Cang	95
+71	0	1	14	39	810000	0	0	0	0	0	0	4	11	#{DHW_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Ðµc C± Cáp Vß½Ng	95
+72	0	1	50	39	810000	0	0	0	0	0	0	4	11	#{DHW_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Ðµc C± Cáp Vß½Ng	95
+73	0	1	78	39	810000	0	0	0	0	0	0	4	11	#{DHW_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Ðµc C± Cáp Vß½Ng	95
+74	0	1	86	39	810000	0	0	0	0	0	0	4	11	#{DHW_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Ðµc C± Cáp Vß½Ng	95
+75	0	1	13	158	808066	0	0	0	0	0	0	4	11	#{DBX_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Bäo Rß½Ng Xu¤T Hi®N	95
+76	0	1	41	158	808066	0	0	0	0	0	0	4	11	#{DBX_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Bäo Rß½Ng Xu¤T Hi®N	95
+77	0	1	53	158	808066	0	0	0	0	0	0	4	11	#{DBX_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Bäo Rß½Ng Xu¤T Hi®N	95
+78	0	1	73	158	808066	0	0	0	0	0	0	4	11	#{DBX_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Bäo Rß½Ng Xu¤T Hi®N	95
+79	0	1	94	158	808066	0	0	0	0	0	0	4	11	#{DBX_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Thú S½N Bäo Rß½Ng Xu¤T Hi®N	95
+80	1	1	0	39	808068	95	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Quái V§T Tu¥N Tra	95
+81	0	1	41	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+82	0	1	49	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+83	0	1	65	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+84	0	1	77	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+85	0	1	85	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+86	0	1	93	0	808000	0	0	0	0	0	0	4	4	#{GMBB_20080317_01}	3	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	C± Mµ Trân Thú	95
+87	1	1	0	0	50024	95	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	8 Giáng Sinh Gác Ðêm Hoõt Ðµng _ Ðông Tuyªt Th¤T Lõc	95
+88	1	0	35848	0	50023	56	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	8 Giáng Sinh Gác Ðêm Hoõt Ðµng _ Ð¡P Ngß¶I Tuyªt	35910
+89	1	0	35900	0	808000	88	0	0	0	0	0	4	20	#{SDJ_20080317_01}	120	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	8 Giáng Sinh Gác Ðêm Hoõt Ðµng _ Lînh Gác Ðêm L­ V§T	35909
+90	0	1	3	1	808000	0	0	0	0	0	0	4	240	#{KHS_20080317_01}	1425	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	May M¡N Khoái Hoõt Tam	95
+91	0	1	44	158	810110	0	0	0	0	0	0	4	11	#{LG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Long Quy	95
+92	0	1	63	158	810110	0	0	0	0	0	0	4	11	#{LG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Long Quy	95
+93	0	1	78	158	810110	0	0	0	0	0	0	4	11	#{LG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Long Quy	95
+94	0	1	92	158	810110	0	0	0	0	0	0	4	11	#{LG_20080317_01}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Long Quy	95
+#95	1	0	4300	0	808000	88	0	0	0	0	0	4	120	#{QRJ_20080317_01}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	L­ Tình Nhân Giäm Giá	4490
+#96	1	0	4400	0	808000	88	0	0	0	0	0	4	120	#{QRJ_20080317_01}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	L­ Tình Nhân Giäm Giá	4590
+#97	1	1	80	6	808000	88	0	0	0	0	0	4	60	#{NS_20080317_01}	65	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Niên Thú	87
+#98	1	1	88	6	50050	88	0	0	0	0	0	4	60	#{NS_20080317_02}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Boss Niên Thú	89
+#99	1	0	3641	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_01}	599	80	#{BCW_20080317_01}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	3688
+#100	1	0	3741	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	3788
+#101	1	0	3841	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	3888
+#102	1	0	3941	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	3988
+#103	1	0	4041	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	4088
+#104	1	0	4141	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_03}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	4188
+#105	1	0	4241	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	599	80	#{BCW_20080317_05}	660	60	#{BCW_20080317_02}	685	60	#{BCW_20080317_06}	690	-1	-1	-1	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	4288
+#106	0	1	85	0	50030	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	7 Boss Tiªt Møc Cu¯I Nåm	-1
+#107	1	1	36	0	808076	88	0	0	0	0	0	4	180	#{BBSX_20080317_01}	845	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Bäo Bäo Pháo Song Hß·Ng Hoõt Ðµng	93
+#108	1	1	28	0	808076	88	0	0	0	0	0	4	180	#{BBSX_20080317_02}	845	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Bäo Bäo Pháo Song Hß·Ng Hoõt Ðµng	88
+#109	1	1	36	0	808076	88	0	0	0	0	0	4	180	#{BBSX_20080317_03}	845	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Bäo Bäo Pháo Song Hß·Ng Hoõt Ðµng	93
+110	1	1	32	0	808076	88	0	0	0	0	0	4	180	#{YRJ_90219_8}	960	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Ngu Nhân Ðõi Biªn Thân Hoõt Ðµng	92
+#111	1	1	50	-1	808083	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	-1
+#112	1	1	78	-1	808083	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	-1
+#113	1	1	86	-1	808083	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	-1
+#114	1	1	48	0	808000	80	0	0	0	0	0	4	10	#{SHCD_20080317_01}	21	2	#{SHCD_20080317_02}	31	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	94
+#115	1	1	76	0	808000	90	0	0	0	0	0	4	10	#{SHCD_20080317_01}	21	2	#{SHCD_20080317_02}	31	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	94
+#116	1	1	84	0	808000	70	0	0	0	0	0	4	10	#{SHCD_20080317_01}	21	2	#{SHCD_20080317_02}	31	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thánh Höa Thông Báo Hoõt Ðµng	94
+#117	1	0	12136	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12295
+#118	1	0	12236	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12395
+#119	1	0	12336	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12495
+#120	1	0	12436	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12595
+#121	1	0	12536	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12695
+#122	1	0	12636	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12795
+#123	1	0	12736	0	808076	88	0	0	0	0	0	4	180	#{LZP_20080416_01}	900	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	M÷I Ngß¶I Cùng Nhau Ðªn Bày Qu¥Y Bán Hàng Hoõt Ðµng	12895
+124	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 100	-1
+125	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 100	-1
+126	0	2	658	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 6 Hàng Tu¥N T± Ðµi C¤P 110	-1
+127	0	2	358	1	808003	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cuµc Chiªn Hoàng Tµc Thñ 3 Hàng Tu¥N T± Ðµi C¤P 110	-1
+#128	1	0	11800	0	808076	88	0	0	0	0	0	4	240	#{SL_20080416_03}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	11895
+#129	1	0	11900	0	808076	88	0	0	0	0	0	4	240	#{SL_20080416_03}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	11995
+#130	1	0	12000	0	808076	88	0	0	0	0	0	4	240	#{SL_20080416_03}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	12095
+#131	1	0	12100	0	808076	88	0	0	0	0	0	4	180	#{SL_20080416_04}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	12195
+#132	1	0	12200	0	808076	88	0	0	0	0	0	4	180	#{SL_20080416_04}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	12295
+#133	1	0	12300	0	808076	88	0	0	0	0	0	4	180	#{SL_20080416_04}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	T£Ng Quà Ngày Nhà Giáo Vi®T Nam Hoõt Ðµng	12395
+#134	1	0	11801	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	11895
+#135	1	0	11901	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	11995
+#136	1	0	12001	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12095
+#137	1	0	12101	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12195
+#138	1	0	12201	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12295
+#139	1	0	12301	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_002}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12395
+#140	1	0	12401	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12495
+#141	1	0	12501	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12595
+#142	1	0	12601	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12695
+#143	1	0	12701	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12795
+#144	1	0	12801	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12895
+#145	1	0	12901	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12995
+#146	1	0	13001	0	808076	88	0	0	0	0	0	4	240	#{XSHCD_20080418_003}	1439	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	13095
+#147	1	0	12479	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12495
+#148	1	0	12579	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12595
+#149	1	0	12679	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12695
+#150	1	0	12779	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12795
+#151	1	0	12879	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12895
+#152	1	0	12979	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12995
+#153	1	0	13079	0	808076	88	0	0	0	0	0	4	120	#{XSHCD_20080418_005}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	13095
+#154	1	0	12479	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12495
+#155	1	0	12579	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12595
+#156	1	0	12679	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12695
+#157	1	0	12779	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12795
+#158	1	0	12879	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12895
+#159	1	0	12979	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	12995
+#160	1	0	13079	0	808076	88	0	0	0	0	0	4	60	#{XSHCD_20080418_006}	180	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tân Thánh Höa Thông Báo	13095
+161	0	1	77	0	805041	88	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-2	Bäo V® Bang Hµi	95
+162	0	1	77	0	805041	88	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-2	Bäo V® Bang Hµi	95
+163	1	1	1	0	808076	75	0	0	0	0	0	4	480	#{STZDY_20080513_01}	1438	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Ðoõt Bäo Sß Ð° Luyªn	95
+164	1	1	5	0	808076	75	0	0	0	0	0	4	480	#{STZDY_20080513_02}	1438	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Ðoõt Bäo Sß Ð° Luyªn	95
+165	1	1	1	0	808076	75	0	0	0	0	0	4	480	#{STZDY_20080513_03}	1438	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Ðoõt Bäo Sß Ð° Luyªn	95
+166	1	1	0	420	808040	95	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Cñc Ph¦M Trang B¸	-1
+167	0	1	2	420	820001	88	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1		-1
+#168	1	1	76	0	808076	88	0	0	0	0	0	4	60	#Pquét ngang mçu ð½n oän giäi thi ð¤u túc c¥u tháng này tr§n ð¤u quan tr÷ng nh¤t s¡p di­n ra #Yngày mai bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	TÚc C¥U Hoõt Ðµng Báo Trß¾C	95
+#169	1	1	12	0	808076	75	0	0	0	0	0	4	120	#cff99cc quét ngang mçu ð½n oän giäi thi ð¤u túc c¥u tháng này tr§n ð¤u quan tr÷ng nh¤t tái s¡p tÕi #Yhôm nay bu±i chi«u 19 gi¶ #cff99cc b¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	840	60	#cff99cc túc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t tái ðem tÕi #y19 gi¶ #cff99cc b¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	960	60	#cff99cc túc c¥u ðÕi tái quét ngang mçu ð½n oän hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#cff99cc tìm ðßþc #YÐ°ng Quán #cff99cc ðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #cff99cc,#GTô Châu (187,147)#YVu Thiªn thiªn #cff99cc tham gia tr§n ð¤u!	1140	30	#cff99cc túc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #cff99cc kªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian !	1200	5	#cff99cc túc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng chú ý sau ðó  tái sñ, cám ½n!	1205	-1	TÚc C¥U Hoõt Ðµng Thông Cáo	95
+170	0	1	66	0	808000	0	0	0	0	0	0	4	30	#Ptân mµt vòng  #GLâu Lan t¥m bäo hoÕt ðµng #Pvào lúc #G19:30#Pb¡t ð¥u, m¶i các v¸ ngß¶i ch½i chu¦n b¸ sÇn sàng. S· hæu c¤p b§c ðÕt t¾i #G75 c¤p #p, tâm pháp c¤p b§c ðÕt t¾i #G40 c¤p #P ngß¶i ch½i, chï c¥n tÕo thành #G3 ngß¶i tr· lên #P ðµi ngû, tìm ðßþc #GLâu Lan (162,75) kim cØu linh #Plà có th¬ tham gia.	170	5	#GLâu Lan t¥m bäo hoÕt ðµng #Pvào lúc #G19:30#Pb¡t ð¥u, m¶i ðªn #GLâu Lan (162,75)#Ptìm ðßþc #Gkim cØu linh #Pbáo danh có th¬ tham gia. S· hæu c¤p b§c ðÕt t¾i #G75 c¤p #p, tâm pháp c¤p b§c ðÕt t¾i #G40 c¤p #P ngß¶i ch½i, chï c¥n tÕo thành #G3 ngß¶i tr· lên #P ðµi ngû là có th¬ tham gia.	180	20	#GLâu Lan t¥m bäo hoÕt ðµng #Pðã b¡t ð¥u, m¶i ðªn #GLâu Lan (162,75)#Ptìm ðßþc #Gkim lâu linh #Pbáo danh có th¬ tham gia.	320	5	#Phôm nay  #GLâu Lan t¥m bäo hoÕt ðµng #Pðem cho #G22:00#Pkªt thúc, m¶i các v¸ ngß¶i ch½i n¡m ch£t th¶i gian.	329	1	#Phôm nay  #GLâu Lan t¥m bäo hoÕt ðµng #Pðã kªt thúc, cäm tÕ các v¸  tham dñ. Hoan nghênh bÕn ngày mai lÕi ðªn!	330	-1	Lâu Lan T¥M Bäo	95
+#171	0	1	85	186	808120	0	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phßþng	-1
+172	0	1	87	186	808120	0	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	-1
+#173	0	1	85	186	808000	0	0	0	0	0	0	4	30	#{XXWD_8815_06}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	87
+174	0	1	87	186	808000	0	0	0	0	0	0	4	30	#{XXWD_8815_06}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	89
+#175	0	0	26376	0	808000	88	0	0	0	0	0	4	60	#{MDW_20080317_01}	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thñ 6 Hàng Tu¥N Túc C¥U Hoõt Ðµng Báo Trß¾C	26395
+#176	0	0	26412	0	808000	75	0	0	0	0	0	4	120	#Pquét ngang mçu ð½n oän giäi thi ð¤u Túc C¥u tháng này tr§n ð¤u quan tr÷ng nh¤t s¡p di­n ra #Yhôm nay bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	840	60	#Ptúc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t vào lúc #y19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	960	30	#Ptúc c¥u ðÕi tái quét ngang mçu ð½n oän hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#Ptìm ðßþc #YÐ°ng Quán #PðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #p,#GTô Châu (187,147)#YVu Thiªn thiªn #Ptham gia tr§n ð¤u!	1140	30	#Ptúc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #Pkªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian tham gia !	1200	5	#Ptúc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng tháng sau lÕi ðªn chú ý tr§n ð¤u, cám ½n!	1205	-1	Chü Nh§T Hàng Tu¥N Túc C¥U Hoõt Ðµng Thông Cáo	26495
+#177	0	0	29176	0	808000	88	0	0	0	0	0	4	60	#{MDW_20080317_01}	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thñ 6 Hàng Tu¥N Túc C¥U Hoõt Ðµng Báo Trß¾C	29195
+#178	0	0	29212	0	808000	75	0	0	0	0	0	4	120	#Pquét ngang mçu ð½n oän giäi thi ð¤u Túc C¥u tháng này tr§n ð¤u quan tr÷ng nh¤t s¡p di­n ra #Yhôm nay bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	840	60	#Ptúc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t vào lúc #y19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	960	30	#Ptúc c¥u ðÕi tái quét ngang mçu ð½n oän hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#Ptìm ðßþc #YÐ°ng Quán #PðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #p,#GTô Châu (187,147)#YVu Thiªn thiªn #Ptham gia tr§n ð¤u!	1140	30	#Ptúc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #Pkªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian tham gia !	1200	5	#Ptúc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng tháng sau lÕi ðªn chú ý tr§n ð¤u, cám ½n!	1205	-1	Chü Nh§T Hàng Tu¥N Túc C¥U Hoõt Ðµng Thông Cáo	29295
+#179	0	0	31976	0	808000	88	0	0	0	0	0	4	60	#{MDW_20080317_01}	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thñ 6 Hàng Tu¥N Túc C¥U Hoõt Ðµng Báo Trß¾C	31995
+#180	0	0	32012	0	808000	75	0	0	0	0	0	4	120	#Pquét ngang mçu ð½n oän giäi thi ð¤u Túc C¥u tháng này tr§n ð¤u quan tr÷ng nh¤t s¡p di­n ra #Yhôm nay bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	840	60	#Ptúc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t vào lúc #y19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	960	30	#Ptúc c¥u ðÕi tái quét ngang mçu ð½n oän hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#Ptìm ðßþc #YÐ°ng Quán #PðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #p,#GTô Châu (187,147)#YVu Thiªn thiªn #Ptham gia tr§n ð¤u!	1140	30	#Ptúc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #Pkªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian tham gia !	1200	5	#Ptúc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng tháng sau lÕi ðªn chú ý tr§n ð¤u, cám ½n!	1205	-1	Chü Nh§T Hàng Tu¥N Túc C¥U Hoõt Ðµng Thông Cáo	32095
+#181	0	0	35476	0	808000	88	0	0	0	0	0	4	60	#{MDW_20080317_01}	240	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Thñ 6 Hàng Tu¥N Túc C¥U Hoõt Ðµng Báo Trß¾C	35495
+#182	0	0	35512	0	808000	75	0	0	0	0	0	4	120	#Pquét ngang mçu ð½n oän giäi thi ð¤u Túc C¥u tháng này tr§n ð¤u quan tr÷ng nh¤t s¡p di­n ra #Yhôm nay bu±i chi«u 19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	840	60	#Ptúc c¥u giäi thi ð¤u tháng này tr§n ð¤u quan tr÷ng nh¤t vào lúc #y19 gi¶ #Pb¡t ð¥u! M¶i các lµ anh hùng t± chÑc ðµi ngû, sÇn sàng ra tr§n, lînh song chu¦n x2, chu¦n b¸ dñ thi!	960	30	#Ptúc c¥u ðÕi tái quét ngang mçu ð½n oän hoÕt ðµng ðã mu¯n b¡t ð¥u! M¶i m÷i ngß¶i ðªn #Gthành LÕc Dß½ng ðoan vß½ng phü (204,57)#Ptìm ðßþc #YÐ°ng Quán #PðÕi nhân,#GÐÕi Lý (282,94)#YHÕ Thanh Thanh #p,#GTô Châu (187,147)#YVu Thiªn thiªn #Ptham gia tr§n ð¤u!	1140	30	#Ptúc c¥u ðÕi tái s¡p tÕi hôm nay bu±i t¯i #y23 gi¶ #Pkªt thúc bän chü nh§t  tr§n ð¤u, m¶i các lµ anh hùng n¡m ch£t th¶i gian tham gia !	1200	5	#Ptúc c¥u ðÕi tái bän chü nh§t tr§n ð¤u ðªn v§y kªt thúc, m¶i các lµ anh hùng tháng sau lÕi ðªn chú ý tr§n ð¤u, cám ½n!	1205	-1	Chü Nh§T Hàng Tu¥N Túc C¥U Hoõt Ðµng Thông Cáo	35595
+#183	1	0	25700	39	50058	1440	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Trung Thu Thö Ng÷C Hõ Phàm	27300
+184	0	1	54	186	808120	0	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	-1
+185	0	1	54	186	808000	0	0	0	0	0	0	4	30	#{XXWD_8815_06}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	56
+186	0	1	34	0	808000	0	0	0	0	0	0	4	30	#Ptân mµt vòng  #GLâu Lan t¥m bäo hoÕt ðµng #Pvào lúc #G11:30#Pb¡t ð¥u, m¶i các v¸ ngß¶i ch½i chu¦n b¸ sÇn sàng. S· hæu c¤p b§c ðÕt t¾i #G75 c¤p #p, tâm pháp c¤p b§c ðÕt t¾i #G40 c¤p #P ngß¶i ch½i, chï c¥n tÕo thành #G3 nhân ho£c tr· lên #P ðµi ngû, tìm ðßþc #GLâu Lan (162,75) kim lâu linh #Plà có th¬ tham gia.	170	5	#GLâu Lan t¥m bäo hoÕt ðµng #Pvào lúc #G11:30#Pb¡t ð¥u, m¶i ðªn #GLâu Lan (162,75)#Ptìm ðßþc #Gkim lâu linh #Pbáo danh có th¬ tham gia. S· hæu c¤p b§c ðÕt t¾i #G75 c¤p #p, tâm pháp c¤p b§c ðÕt t¾i #G40 c¤p #P ngß¶i ch½i, chï c¥n tÕo thành #G3 nhân ho£c tr· lên #P ðµi ngû là có th¬ tham gia.	180	20	#GLâu Lan t¥m bäo hoÕt ðµng #Pðã mu¯n b¡t ð¥u, m¶i ðªn #GLâu Lan (162,75)#Ptìm ðßþc #Gkim lâu linh #Pbáo danh có th¬ tham gia.	350	5	#Phôm nay  #GLâu Lan t¥m bäo hoÕt ðµng #Pðem cho #G14:30#Pkªt thúc, m¶i các v¸ ngß¶i ch½i n¡m ch£t th¶i gian.	359	1	#Phôm nay  #GLâu Lan t¥m bäo hoÕt ðµng #Pðã mu¯n kªt thúc, cäm tÕ các v¸  tham dñ. Hoan nghênh bÕn ngày mai lÕi ðªn!	360	-1	Lâu Lan T¥M Bäo	95
+187	0	1	74	186	808120	0	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	-1
+188	0	1	76	186	808120	0	0	0	0	0	0	4	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	-1
+189	0	1	74	186	808000	0	0	0	0	0	0	4	30	#{XXWD_8815_06}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	76
+190	0	1	76	186	808000	0	0	0	0	0	0	4	30	#{XXWD_8815_06}	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Huy«N Vû Ðäo Lôi Lân S° Phß½Ng	78
+#191	0	2	76	0	808041	0	0	0	0	0	0	4	30	#{BHSJ_081014_01}	50	15	#{BHSJ_081014_30}	60	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Bang Hµi Qu¥N Th¬ Thu Th§P	95
+192	1	0	2441	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_01}	649	6	#{BCW_20080317_01}	660	60	#{BCW_20080317_02}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2488
+193	1	0	2541	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2588
+194	1	0	2641	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2688
+195	1	0	2741	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2788
+196	1	0	2841	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2888
+197	1	0	2941	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_03}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	2988
+198	1	0	3041	0	808000	46	0	0	0	0	0	4	60	#{BCW_20080317_04}	649	6	#{BCW_20080317_04}	660	60	#{BCW_20080317_05}	670	60	-1	675	5	#{BCW_20080317_06}	679	-1	Tªt Âm L¸Ch Liên Hoan Ti®C T¯I	3088
+#199	0	1	85	0	50030	0	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	1	-1	8 Boss Tiªt Møc Cu¯I Nåm	95
+200	1	1	45	-1	808123	50	0	0	0	0	0	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Kï Cuµc Phòng Nghï Chi Trân Long Chi Quang	94
+201	1	0	35937	0	808000	40	0	0	0	0	0	4	120	#{SDYD_081007_001}	840	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Môn Phái Hõ Thiªp	35995
+202	1	0	36037	0	808000	40	0	0	0	0	0	4	120	#{SDYD_081007_001}	840	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Môn Phái Hõ Thiªp	36095
+203	1	0	36137	0	808000	40	0	0	0	0	0	4	120	#{SDYD_081007_001}	840	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Môn Phái Hõ Thiªp	36195
+204	1	0	36237	0	808000	40	0	0	0	0	0	4	120	#{SDYD_081007_001}	840	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Môn Phái Hõ Thiªp	36295
+205	1	1	0	2	900033	95	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Ðõi Lý Ðiêu Tßþng	1
+206	1	1	0	580	900035	95	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Vk Ðõi Thª Gi¾I Ðiêu Tßþng	1
+207	1	1	64	544	261004	66	0	0	0	0	0	-1	0	-1	0	0	-1	0	0	-1	0	0	-1	0	0	-1	40	-1	Huyªt Chiªn Cøu Lê	95
+208	1	1	80	544	261004	82	0	0	0	0	0	-1	0	-1	0	0	-1	0	0	-1	0	0	-1	0	0	-1	40	-1	Huyªt Chiªn Cøu Lê	95
+231	0	1	43	18	810112	0	0	0	0	0	0	4	11	#Pmµt ðám #Gác tång #Pthèm mu¯n Thiªu Lâm tuy®t h÷c, nhân lúc Thiªu Lâm tñ trong tång chúng dÕo ch½i lúc, lÕi c¤u kªt ngøy quan quân døc xâm nh§p Thiªu Lâm c¤m ð¸a Tàng Kinh Các cß¾p l¤y võ công bí kíp. Nghe nói các Thiªu Lâm dÕo ch½i võ tång, ðang · #GnhÕn nam #Pt§p kªt, chu¦n b¸ tr· v« Thiªu Lâm g¤p rút tiªp vi®n sß môn. Nguy®n giang h° chính nghîa chi sî tiªn ðªn cùng các n½i ð® tØ g£p gÞ, giúp Thiªu Lâm vßþt qua m¯i nguy.(c¤p 40 tr· lên cá nhân l§p nhóm có th¬ tham gia )	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tàng Kinh Các	0
+232	0	1	66	18	810112	0	0	0	0	0	0	4	11	#Pmµt ðám #Gác tång #Pthèm mu¯n Thiªu Lâm tuy®t h÷c, nhân lúc Thiªu Lâm tñ trong tång chúng dÕo ch½i lúc, lÕi c¤u kªt ngøy quan quân døc xâm nh§p Thiªu Lâm c¤m ð¸a Tàng Kinh Các cß¾p l¤y võ công bí kíp. Nghe nói các Thiªu Lâm dÕo ch½i võ tång, ðang · #GnhÕn nam #Pt§p kªt, chu¦n b¸ tr· v« Thiªu Lâm g¤p rút tiªp vi®n sß môn. Nguy®n giang h° chính nghîa chi sî tiªn ðªn cùng các n½i ð® tØ g£p gÞ, giúp Thiªu Lâm vßþt qua m¯i nguy.(c¤p 40 tr· lên cá nhân l§p nhóm có th¬ tham gia )	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tàng Kinh Các	0
+233	0	1	86	18	810112	0	0	0	0	0	0	4	11	#Pmµt ðám #Gác tång #Pthèm mu¯n Thiªu Lâm tuy®t h÷c, nhân lúc Thiªu Lâm tñ trong tång chúng dÕo ch½i lúc, lÕi c¤u kªt ngøy quan quân døc xâm nh§p Thiªu Lâm c¤m ð¸a Tàng Kinh Các cß¾p l¤y võ công bí kíp. Nghe nói các Thiªu Lâm dÕo ch½i võ tång, ðang · #GnhÕn nam #Pt§p kªt, chu¦n b¸ tr· v« Thiªu Lâm g¤p rút tiªp vi®n sß môn. Nguy®n giang h° chính nghîa chi sî tiªn ðªn cùng các n½i ð® tØ g£p gÞ, giúp Thiªu Lâm vßþt qua m¯i nguy.(c¤p 40 tr· lên cá nhân l§p nhóm có th¬ tham gia )	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tàng Kinh Các	0
+234	0	1	92	18	810112	0	0	0	0	0	0	4	11	#Pmµt ðám #Gác tång #Pthèm mu¯n Thiªu Lâm tuy®t h÷c, nhân lúc Thiªu Lâm tñ trong tång chúng dÕo ch½i lúc, lÕi c¤u kªt ngøy quan quân døc xâm nh§p Thiªu Lâm c¤m ð¸a Tàng Kinh Các cß¾p l¤y võ công bí kíp. Nghe nói các Thiªu Lâm dÕo ch½i võ tång, ðang · #GnhÕn nam #Pt§p kªt, chu¦n b¸ tr· v« Thiªu Lâm g¤p rút tiªp vi®n sß môn. Nguy®n giang h° chính nghîa chi sî tiªn ðªn cùng các n½i ð® tØ g£p gÞ, giúp Thiªu Lâm vßþt qua m¯i nguy.(c¤p 40 tr· lên cá nhân l§p nhóm có th¬ tham gia )	10	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	Tàng Kinh Các	0

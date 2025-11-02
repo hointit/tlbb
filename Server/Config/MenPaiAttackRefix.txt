@@ -1,0 +1,11 @@
+INT	STRING	INT	INT	INT	INT	INT	INT	INT	INT	INT	INT	STRING
+├┼┼╔ID	├┼┼╔├√│╞	╔┘┴╓(0)	├ў╜╠(1)	╪д░я(2)	╬ф╡▒(3)	╢ыс╥(4)	╨╟╦▐(5)	┤є└э(6)	╠ь╔╜(7)	х╨╥г(8)	╬▐├┼┼╔(9)	├ш╩Ў╨┼╧в
+0	Thiкu Lтm	10	12	14	4	6	8	16	18	20	10	Thiкu Lтm yкu quyкt
+1	Minh Giсo	14	10	12	8	4	6	20	16	18	10	Minh Giсo yкu quyкt
+2	Cсi Bang	12	14	10	6	8	4	18	20	16	10	Cсi Bang yкu quyкt
+3	Vї ╨ang	16	18	20	10	12	14	4	6	8	10	Vї ╨ang yкu quyкt
+4	Nga Mi	20	16	18	14	10	12	8	4	6	10	Nga Mi yкu quyкt
+5	Tinh T·c	18	20	16	12	14	10	6	8	4	10	Tinh T·c yкu quyкt
+6	Thiъn Long	4	6	8	16	18	20	10	12	14	10	Thiъn Long yкu quyкt
+7	Thiъn S╜n	8	4	6	20	16	18	14	10	12	10	Thiъn S╜n yкu quyкt
+8	Tiъu Dao	6	8	4	18	20	16	12	14	10	10	Tiъu Dao yкu quyкt

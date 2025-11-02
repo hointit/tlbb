@@ -1,0 +1,537 @@
+INT	INT	STRING	STRING	INT	INT	STRING	STRING	STRING	STRING
+ID	time_type	time_start	time_end	time_slice	time_invalid	campaignName$1$	desc$1$	additionDesc$1$	icon
+#<00>id	±íË÷Òý£¬´Ó0¿ªÊ¼ÌîÐ´								
+#<01>time_type	Ê±¼ä¿ØÖÆÀàÐÍ£º0±íÊ¾½öÖ´ÐÐÒ»´Î£¬1±íÊ¾Ã¿ÌìÖ´ÐÐÒ»´Î£¬2±íÊ¾Ã¿ÖÜÖ´ÐÐÒ»´Î£¬3±íÊ¾Ã¿ÔÂÖ´ÐÐÒ»´Î								
+#<02>time_start	¿ªÊ¼Ê±¼ä								
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½0Ê±£º(Ç°ËÄÎ»±íÊ¾ÔÂÈÕ£¬Èç3ÔÂ1ÈÕ¾ÍÊÇ0301£¬ºóËÄÎ»±íÊ¾Ò»Ìì¾ßÌåÊ±¼ä£¬±ÈÈç19£º30¾ÍÐ´1930)							
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½1Ê±£º(Ç°ËÄÎ»ÎÞÒâÒå£¬ºóËÄÎ»±íÊ¾Ò»Ìì¾ßÌåÊ±¼ä)							
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½2Ê±£º(Ç°ÈýÎ»ÎÞÒâÒå£¬µÚËÄÎ»±íÊ¾ÐÇÆÚÊý0=ÐÇÆÚÌì;1=ÐÇÆÚÒ»£¬ºóÁ½Î»±íÊ¾Ò»Ìì¾ßÌåÊ±¼ä)							
+#		Ê±¼ä¿ØÖÆÀàÐÍ£½3Ê±£º(Ç°Á½Î»±íÊ¾±¾ÔÂµÄÌìÊý(01-31)£¬ºóËÄ±íÊ¾Ò»Ìì¾ßÌåÊ±¼ä)							
+#		Èç¹ûÊÇÃ¿ÔÂµÄÄ³Ò»Ìì¾ÍÓÃÇ°×ºD£¬±ÈÈçD01´ú±íÃ¿ÔÂµÄµÚÒ»Ìì£¬Ã¿ÔÂµÄÄ³¸öÐÇÆÚ¼¸¾ÍÓÃÇ°×ºW,ÈçW11´ú±íÃ¿ÔÂµÚÒ»ÖÜµÄÐÇÆÚÒ»							
+#									
+#									
+#<03>time_slice	»î¶¯µÄÆô¶¯Ê±¼ä£¬Èç¹ûÊÇ11ÔÂ3ÈÕÆô¶¯£¬ÄÇ¾ÍÐ´³É1103£¬Èç¹û²»Ìî£¬±íÊ¾ÓÀÔ¶ÓÐÐ§								
+#<04>time_invalid	»î¶¯µÄ½áÊøÊ±¼ä£¬Èç¹ûÊÇ11ÔÂ3ÈÕ½áÊø£¬ÄÇ¾ÍÐ´³É1103£¬Èç¹û²»Ìî£¬±íÊ¾ÓÀÔ¶ÓÐÐ§								
+#<05>campaignName	»î¶¯Ãû×Ö								
+#<06>desc	»î¶¯Ïà¹ØÐÅÏ¢								
+#<07>additionDesc	»î¶¯¸½¼ÓÐÅÏ¢								
+0	0	0104-1900	0104-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+1	0	0201-1900	0201-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+2	0	0301-1900	0301-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+3	0	0405-1900	0405-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+4	0	0503-1900	0503-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+5	0	0607-1900	0607-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+6	0	0705-1900	0705-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+7	0	0802-1900	0802-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+8	0	0906-1900	0906-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+9	0	1004-1900	1004-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+10	0	1101-1900	1101-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+11	0	1206-1900	1206-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+12	0	0118-1900	0118-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+13	0	0215-1900	0215-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+14	0	0315-1900	0315-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+15	0	0329-1900	0329-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+16	0	0419-1900	0419-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+17	0	0517-1900	0517-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#18	0	0131-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#19	0	0201-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#20	0	0202-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#21	0	0203-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#22	0	0204-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#23	0	0205-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#24	0	0206-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#25	0	0207-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#26	0	0208-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#27	0	0209-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#28	0	0210-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#29	0	0211-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#30	0	0212-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#31	0	0213-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#32	0	0214-2200				Niên Thú	Vô Lßþng S½n (154,53)		Huodong_9
+#33	0	0206-0000	0206-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#34	0	0207-0000	0207-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#35	0	0208-0000	0208-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#36	0	0209-0000	0209-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#37	0	0210-0000	0210-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#38	0	0211-0000	0211-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#39	0	0212-0000	0212-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#40	0	0213-0000	0213-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng		Huodong_10
+#41	0	0125-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#42	0	0126-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#43	0	0127-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#44	0	0128-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#45	0	0129-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#46	0	0130-2115				Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#47	0	0131-2115	 			Tân Xuân Boss Liên Hoan Hµi	LÕc Dß½ng Trß¾c Phü Quäng Trß¶ng		Huodong_2_12
+#48	0	0221-0000	0221-2359			Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý: Phong Hoa Tuyªt Nguy®t Ðèn L°ng, LÕc Dß½ng: LÕc Th¥n Mçu Ð½n Ðèn L°ng, Tô Châu: Khúc Vi®n Phong Hà Ðèn L°ng		Huodong_12
+#49	0	0222-0000	0222-2359			Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý: Phong Hoa Tuyªt Nguy®t Ðèn L°ng, LÕc Dß½ng: LÕc Th¥n Mçu Ð½n Ðèn L°ng, Tô Châu: Khúc Vi®n Phong Hà Ðèn L°ng		Huodong_12
+#50	0	0223-0000	0223-2359			Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý: Phong Hoa Tuyªt Nguy®t Ðèn L°ng, LÕc Dß½ng: LÕc Th¥n Mçu Ð½n Ðèn L°ng, Tô Châu: Khúc Vi®n Phong Hà Ðèn L°ng		Huodong_12
+#51	0	0224-0000	0224-2359			Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý: Phong Hoa Tuyªt Nguy®t Ðèn L°ng, LÕc Dß½ng: LÕc Th¥n Mçu Ð½n Ðèn L°ng, Tô Châu: Khúc Vi®n Phong Hà Ðèn L°ng		Huodong_12
+#52	0	0225-0000	0225-2359			Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý: Phong Hoa Tuyªt Nguy®t Ðèn L°ng, LÕc Dß½ng: LÕc Th¥n Mçu Ð½n Ðèn L°ng, Tô Châu: Khúc Vi®n Phong Hà Ðèn L°ng		Huodong_12
+#53	0	0116-0000	0116-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#54	0	0117-0000	0117-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#55	0	0118-0000	0118-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#56	0	0119-0000	0119-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#57	0	0120-0000	0120-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#58	0	0121-0000	0121-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#59	0	0122-0000	0122-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#60	0	0123-0000	0123-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#61	0	0124-0000	0124-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#62	0	0125-0000	0125-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#63	0	0126-0000	0126-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+#64	0	0127-0000	0127-2359			HÕ Tuª Bän Báo Ðáp HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_8
+65	0	0331-0000	0331-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+66	0	0401-0000	0401-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+67	0	0402-0000	0402-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+#68	0	0501-0000	0501-2359			T£ng Quà Ngày Nhà Giáo Vi®t Nam HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		Huodong_16
+#69	0	0502-0000	0502-2359			T£ng Quà Ngày Nhà Giáo Vi®t Nam HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		Huodong_16
+#70	0	0503-0000	0503-2359			T£ng Quà Ngày Nhà Giáo Vi®t Nam HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		Huodong_16
+#71	0	0501-0000	0501-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#72	0	0502-0000	0502-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#73	0	0503-0000	0503-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#74	0	0504-0000	0504-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#75	0	0505-0000	0505-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#76	0	0506-0000	0506-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+#77	0	0507-0000	0507-2359			Cùng Nhau Ðªn Bày Qu¥y Bán Hàng HoÕt Ðµng	ÐÕi Lý Vân Phiêu Phiêu (265,127)		CommonLiveSkill2_8
+78	2	2-1900	2-2000			Hoa S½n Lu§n Kiªm	Tô Châu Tô Kiªm Lînh		Huodong_4
+79	2	3-1500	3-1600			Tï Võ ÐÕi Hµi	Tô Châu Tùy Báo Minh		Huodong_3
+80	2	4-1900	4-2000			Hoa S½n Lu§n Kiªm	Tô Châu Tô Kiªm Lînh		Huodong_4
+81	2	6-0000	6-2359			ChÕy Thß½ng Nhân	Bang Phái Thành Th¸ Ti«n Vi Nh¤t		Huodong_2
+82	2	6-1300	6-2200			Bang Phái Hi®u Su¤t Phó Bän	Kính H°		Huodong_5
+83	2	6-1500	6-1600			Tï Võ ÐÕi Hµi	Tô Châu Tùy Báo Minh		Huodong_3
+84	2	0-0000	0-2359			Ngày Tào V§n	Hôm Nay Cüa Tào V§n Ích Lþi Tång G¤p Ðôi		Huodong_1
+85	2	5-0000	5-2359			Thiên T¥m HoÕt Ðµng	Tô Châu Tä Ð°ng (129,212)		Huodong_15
+86	2	0-1500	0-1600			Hoa S½n Lu§n Kiªm	Tô Châu Tô Kiªm Lînh		Huodong_4
+87	1	0-1000	0-1030			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+88	1	0-1045				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+89	1	0-1030				Tiêu Di®t Thiên Niên Bång Phách	Tiêu Di®t Võ Di S½n Cüa Thiên Niên Bång Phách Cùng V¾i Chín Bång Yêu		
+90	1	0-1015				Bäo Rß½ng Tranh ÐoÕt	Xác Ð¸nh Ð¸a Ði¬m TÕi Thánh Thú S½n Xu¤t Hi®n		
+91	1	0-1100	0-1545			Trân Thú Long Quy	Thánh Thú S½n (172,34) Long Quy		
+92	1	0-1130				Tiêu Di®t Huy«n Kích Kim Cang	Tiêu Di®t Thß½ng S½n Cüa Huy«n Kích Kim Cang Cùng V¾i Chín Huy«n Kích Th¥n Tß¾ng		
+93	1	0-1130	0-1430			KÏ Cuµc	Tô Châu Trß½ng D¸ch Qu¯c, LÕc Dß½ng Vß½ng Tích Tân, ÐÕi Lý Lßu Tr÷ng Phü		
+94	1	0-1200	0-1230			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+95	1	0-1230				Tiêu Di®t Mãng C± Ðµc Cáp Vß½ng	Tiêu Di®t Huy«n Vû Ðäo Cüa Mãng C± Ðµc Cáp Vß½ng Cùng V¾i 9 Con Mãng C± Ðµc Cáp		
+96	1	0-1245				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+97	1	0-1300	0-1400			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+98	1	0-1315				Bäo Rß½ng Tranh ÐoÕt	Xác Ð¸nh Ð¸a Ði¬m TÕi Thánh Thú S½n Xu¤t Hi®n		
+99	1	0-1330				Tiêu Di®t BÕch Minh Kh·i	Tiêu Di®t Thäo Nguyên BÕch Minh Kh·i Cùng V¾i Chín Minh Hß Nô		
+100	1	0-1400	0-1650			Dã Trß BÕo LoÕn	Thánh Thú S½n		
+101	1	0-1445				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+102	1	0-1500	0-1600			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+103	1	0-1530				Tiêu Di®t Thiên Niên Bång Phách	Tiêu Di®t Võ Di S½n Cüa Thiên Niên Bång Phách Cùng V¾i Chín Bång Yêu		
+104	1	0-1545	0-1930			Trân Thú Long Quy	Thánh Thú S½n (172,34) Long Quy		
+105	1	0-1600	0-1630			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+106	1	0-1645				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+107	1	0-1700	0-1800			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+108	1	0-1730	0-2030			Khoa CØ S½ Thí	ÐÕi Lý Chü Khäo Quan		
+109	1	0-2100	0-2130			Khoa CØ Thi Vòng Hai	ÐÕi Lý Chü Khäo Quan		
+110	1	0-1800				Tiêu Di®t Huy«n Kích Kim Cang	Tiêu Di®t Thß½ng S½n Cüa Huy«n Kích Kim Cang Cùng V¾i Chín Huy«n Kích Th¥n Tß¾ng		
+111	1	0-1815				Bäo Rß½ng Tranh ÐoÕt	Xác Ð¸nh Ð¸a Ði¬m TÕi Thánh Thú S½n Xu¤t Hi®n		
+112	1	0-1830	0-2200			Tiên Thäo Tranh ÐoÕt	Kính H°		
+113	1	0-1830				Tiêu Di®t BÕch Minh Kh·i	Tiêu Di®t Thäo Nguyên Cüa BÕch Minh Kh·i Cùng V¾i Chín Minh Hß Nô		
+114	1	0-1845				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+115	1	0-1900	0-2000			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+116	1	0-1930	0-2300			Trân Thú Long Quy	Thánh Thú S½n (172,34) Long Quy		
+117	1	0-1930				Tiêu Di®t Mãng C± Ðµc Cáp Vß½ng	Tiêu Di®t Huy«n Vû Ðäo Cüa Mãng C± Ðµc Cáp Vß½ng Cùng V¾i CØu (Con/Cái) Mãng C± Ðµc Cáp		
+118	1	0-1945				Tiêu Di®t Thiên Niên Bång Phách	Tiêu Di®t Võ Di S½n Cüa Thiên Niên Bång Phách Cùng V¾i Chín Bång Yêu		
+119	1	0-2000	0-2030			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+120	1	0-2030	0-2200			KÏ Cuµc	Tô Châu Trß½ng D¸ch Qu¯c, LÕc Dß½ng Vß½ng Tích Tân, ÐÕi Lý Lßu Tr÷ng Phü		
+121	1	0-2045				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+122	1	0-2100	0-2200			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+123	1	0-2130				Tiêu Di®t Mãng C± Ðµc Cáp Vß½ng	Tiêu Di®t Huy«n Vû Ðäo Cüa Mãng C± Ðµc Cáp Vß½ng Cùng V¾i CØu (Con/Cái) Mãng C± Ðµc Cáp		
+124	1	0-2130	0-2359			Dã Trß BÕo LoÕn	Thánh Thú S½n		
+125	1	0-2200	0-2230			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+126	1	0-2230				Tiêu Di®t BÕch Minh Kh·i	Tiêu Di®t Thäo Nguyên Cüa BÕch Minh Kh·i Cùng V¾i Chín Minh Hß Nô		
+127	1	0-2245				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+128	1	0-2300	0-2359			Trân Thú Long Quy	Thánh Thú S½n (172,34) Long Quy		
+129	1	0-2330				Bäo Rß½ng Tranh ÐoÕt	Xác Ð¸nh Ð¸a Ði¬m TÕi Thánh Thú S½n Xu¤t Hi®n		
+130	1	0-2330				Tiêu Di®t Huy«n Kích Kim Cang	Tiêu Di®t Thß½ng S½n Cüa Huy«n Kích Kim Cang Cùng V¾i Chín Huy«n Kích Th¥n Tß¾ng		
+131	1	0-0000	0-0030			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+132	1	0-0030				Tiêu Di®t Thiên Niên Bång Phách	Tiêu Di®t Võ Di S½n Cüa Thiên Niên Bång Phách Cùng V¾i Chín Bång Yêu		
+133	1	0-0045				CÕnh Kî Trß¶ng Bäo Rß½ng	LÕc Dß½ng HÕ H¥u Nhân, ÐÕi Lý BÕch Sùng Nghîa, Tô Châu HÕ ToÕi Lß½ng		
+134	1	0-0130				Tiêu Di®t BÕch Minh Kh·i	Tiêu Di®t Thäo Nguyên Cüa BÕch Minh Kh·i Cùng V¾i Chín Minh Hß Nô		
+135	1	0-0200	0-0300			T£c Binh Xâm Lßþc	Thái H°, Tung S½n, Kính H°, Vô Lßþng S½n, Kiªm Các, Ðôn Hoàng		
+136	1	0-0230				Tiêu Di®t Huy«n Kích Kim Cang	Tiêu Di®t Thß½ng S½n Cüa Huy«n Kích Kim Cang Cùng V¾i Chín Huy«n Kích Th¥n Tß¾ng		
+137	1	0-0315				Bäo Rß½ng Tranh ÐoÕt	Xác Ð¸nh Ð¸a Ði¬m TÕi Thánh Thú S½n Xu¤t Hi®n		
+138	1	0-0330				Tiêu Di®t Mãng C± Ðµc Cáp Vß½ng	Tiêu Di®t Huy«n Vû Ðäo Cüa Mãng C± Ðµc Cáp Vß½ng Cùng V¾i CØu (Con/Cái) Mãng C± Ðµc Cáp		
+139	1	0-0400	0-0430			Ðánh Lén Môn Phái	Ngçu Nhiên Phát Sinh TÕi CØu ÐÕi Môn Phái		
+140	1	0-0000	0-2359			ÐoÕt Bäo Sß Ð° Luy®n	ÐÕi Lý Vân Phiêu Phiêu (266,127)		Huodong_2_3
+141	1	0-1915	0-2000			Bäo V® Bang Hµi Lãnh Ð¸a	Ngçu Nhiên Phát Sinh TÕi Các Bang Hµi Thành Th¸		
+142	1	0-2145	0-2215			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		
+#143	0	0914-0000	0914-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#144	0	0915-0000	0915-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#145	0	0916-0000	0916-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#146	0	0917-0000	0917-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#147	0	0918-0000	0918-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#148	0	0919-0000	0919-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#149	0	0920-0000	0920-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#150	0	0921-0000	0921-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#151	0	0922-0000	0922-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#152	0	0923-0000	0923-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#153	0	0924-0000	0924-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#154	0	0925-0000	0925-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#155	0	0926-0000	0926-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#156	0	0927-0000	0927-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#157	0	0928-0000	0928-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#158	0	0929-0000	0929-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#159	0	0930-0000	0930-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#160	0	1001-0000	1001-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#161	0	1002-0000	1002-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#162	0	1003-0000	1003-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#163	0	1004-0000	1004-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#164	0	1005-0000	1005-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#165	0	1006-0000	1006-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#166	0	1007-0000	1007-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#167	0	1008-0000	1008-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#168	0	1009-0000	1009-2359			Biªn Thân Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_6
+#169	0	0914-1200	0914-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#170	0	0915-1200	0915-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#171	0	0916-1200	0916-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#172	0	0917-1200	0917-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#173	0	0918-1200	0918-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#174	0	0919-1200	0919-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#175	0	0920-1200	0920-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#176	0	0921-1200	0921-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#177	0	0922-1200	0922-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#178	0	0923-1200	0923-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#179	0	0924-1200	0924-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#180	0	0925-1200	0925-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#181	0	0926-1200	0926-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#182	0	0927-1200	0927-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#183	0	0928-1200	0928-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#184	0	0929-1200	0929-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#185	0	0930-1200	0930-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#186	0	1001-1200	1001-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#187	0	1002-1200	1002-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#188	0	1003-1200	1003-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#189	0	1004-1200	1004-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#190	0	1005-1200	1005-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#191	0	1006-1200	1006-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#192	0	1007-1200	1007-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#193	0	1008-1200	1008-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#194	0	1009-1200	1009-1300			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#195	0	0914-1800	0914-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#196	0	0915-1800	0915-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#197	0	0916-1800	0916-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#198	0	0917-1800	0917-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#199	0	0918-1800	0918-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#200	0	0919-1800	0919-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#201	0	0920-1800	0920-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#202	0	0921-1800	0921-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#203	0	0922-1800	0922-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#204	0	0923-1800	0923-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#205	0	0924-1800	0924-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#206	0	0925-1800	0925-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#207	0	0926-1800	0926-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#208	0	0927-1800	0927-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#209	0	0928-1800	0928-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#210	0	0929-1800	0929-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#211	0	0930-1800	0930-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#212	0	1001-1800	1001-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#213	0	1002-1800	1002-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#214	0	1003-1800	1003-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#215	0	1004-1800	1004-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#216	0	1005-1800	1005-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#217	0	1006-1800	1006-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#218	0	1007-1800	1007-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#219	0	1008-1800	1008-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#220	0	1009-1800	1009-1900			Ng¡m Trång B¡n Pháo Hoa	DÕ Tây H° Lång Ch¤n (79,45)		Huodong_2_5
+#221	0	0914-0000	0914-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#222	0	0915-0000	0915-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#223	0	0916-0000	0916-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#224	0	0917-0000	0917-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#225	0	0918-0000	0918-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#226	0	0919-0000	0919-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#227	0	0920-0000	0920-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#228	0	0921-0000	0921-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#229	0	0922-0000	0922-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#230	0	0923-0000	0923-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#231	0	0924-0000	0924-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#232	0	0925-0000	0925-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#233	0	0926-0000	0926-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#234	0	0927-0000	0927-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#235	0	0928-0000	0928-2359			Thö Ng÷c HÕ Phàm	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_4
+#236	0	0914-0000	0914-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#237	0	0915-0000	0915-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#238	0	0916-0000	0916-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#239	0	0917-0000	0917-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#240	0	0918-0000	0918-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#241	0	0919-0000	0919-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#242	0	0920-0000	0920-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#243	0	0921-0000	0921-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#244	0	0922-0000	0922-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#245	0	0923-0000	0923-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#246	0	0924-0000	0924-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#247	0	0925-0000	0925-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#248	0	0926-0000	0926-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#249	0	0927-0000	0927-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#250	0	0928-0000	0928-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#251	0	0929-0000	0929-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#252	0	0930-0000	0930-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#253	0	1001-0000	1001-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#254	0	1002-0000	1002-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#255	0	1003-0000	1003-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#256	0	1004-0000	1004-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#257	0	1005-0000	1005-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#258	0	1006-0000	1006-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#259	0	1007-0000	1007-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#260	0	1008-0000	1008-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#261	0	1009-0000	1009-2359			Ðoàn Viên Chúc M×ng Bánh Trung Thu	Tô Châu NhÕc Thß¶ng Viên (192,148)		Huodong_2_7
+#262	0	0917-0000	0917-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#263	0	0918-0000	0918-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#264	0	0919-0000	0919-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#265	0	0920-0000	0920-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#266	0	0921-0000	0921-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#267	0	0922-0000	0922-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#268	0	0923-0000	0923-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#269	0	0924-0000	0924-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#270	0	0925-0000	0925-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#271	0	0926-0000	0926-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#272	0	0927-0000	0927-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+#273	0	0928-0000	0928-2359			M²i Ngày Hß¾ng V« Phía Trß¾c	ÐÕi Lý Tôn Bát Gia (173,146)		CommonLiveSkill2_10
+274	1	0-0000	0-2359			Hàn Ng÷c C¯c	Tô Châu Lâm Triêu Hùng (178,129)		
+275	1	0-0000	0-2359			HÕnh V§n Khoái HoÕt Tam	Tô Châu Li­u Nguy®t H°ng (130,230)		
+276	1	0-1130	0-1430			Lâu Lan T¥m Bäo	Lâu Lan Kim CØu Linh (162,75)		
+277	1	0-1930	0-2200			Lâu Lan T¥m Bäo	Lâu Lan Kim CØu Linh (162,75)		
+278	1	0-0000	0-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,125)		
+279	1	0-1330	0-1400			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		
+#280	1	0-0000	0-2359			Thåm Dò Tin TÑc	Võ Sñ Quan Viên Võ ÐÕi Uy (133,50)		
+281	1	0-0000	0-2359			Vô Ð¸ch Phi Thiên Miêu	Huy«n Vû Ðäo Tu¥n Tra Boss		
+#282	1	0-1830	0-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		
+#283	0	0125-0000	0125-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#284	0	0126-0000	0126-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#285	0	0127-0000	0127-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#286	0	0128-0000	0128-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#287	0	0129-0000	0129-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#288	0	0130-0000	0130-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#289	0	0131-0000	0131-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#290	0	0201-0000	0201-2359			Thiên Chi Giáo TØ	Tô Châu Tä Ð°ng (129,213)		Huodong_2_8
+#291	0	1224-1200	1224-2359			Ðôi Tuyªt Nhân	LÕc Dß½ng (160,114)		Huodong_2_9
+#292	0	0125-0000	0125-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#293	0	0126-0000	0126-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#294	0	0127-0000	0127-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#295	0	0128-0000	0128-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#296	0	0129-0000	0129-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#297	0	0130-0000	0130-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#298	0	0131-0000	0131-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#299	0	0201-0000	0201-2359			Sß Môn Thu Th§p Ð° Tªt	Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_13
+#300	0	1225-0000	1225-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#301	0	1226-0000	1226-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#302	0	1227-0000	1227-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#303	0	1228-0000	1228-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#304	0	1229-0000	1229-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#305	0	1230-0000	1230-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#306	0	1231-0000	1231-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#307	0	0101-0000	0101-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#308	0	0102-0000	0102-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#309	0	0103-0000	0103-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#310	0	0104-0000	0104-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#311	0	0105-0000	0105-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#312	0	0106-0000	0106-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#313	0	0107-0000	0107-2359			Môn Phái Ngày Hµi HÕ Thiªp Hoán Quà T£ng	Các Môn Phái Ngß¶i Công B¯ Nhi®m Vø		Huodong_2_10
+#314	0	0209-0000	0209-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#315	0	0210-0000	0210-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#316	0	0211-0000	0211-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#317	0	0212-0000	0212-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#318	0	0213-0000	0213-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#319	0	0214-0000	0214-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#320	0	0215-0000	0215-2359			Tªt Nguyên Tiêu Ð¯ Ðèn	ÐÕi Lý Phong Hoa Tuyªt Nguy®t, LÕc Dß½ng LÕc Th¥n Mçu Ð½n, Tô Châu Khúc Vi®n Phong Hà		Huodong_2_11
+#321	0	0210-0000	0210-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#322	0	0211-0000	0211-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#323	0	0212-0000	0212-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#324	0	0213-0000	0213-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#325	0	0214-0000	0214-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#326	0	0215-0000	0215-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#327	0	0216-0000	0216-2359			L­ Tình Nhân HoÕt Ðµng	LÕc Dß½ng Khâu Bích Ð£c (177,102)		Banner1_7
+#328	2	0-1900	0-2000			Trþ Giúp Tri«u Ðình	Bang Hµi Thành Th¸ Giáo Trß¶ng Quan Viên Ðông Phù Dung (147,96)		Huodong_2_14
+#329	0	0621-1900	0621-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#330	0	0719-1900	0719-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#331	0	0816-1900	0816-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#332	0	0920-1900	0920-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#333	0	1018-1900	1018-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#334	0	1115-1900	1115-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#335	0	1220-1900	1220-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+#336	0	0226-0000	0226-2400			Hài Hòa Quang Hoàn	ÐÕi Lý Tôn Bát Gia		Huodong_2_15
+337	1	0-0000	0-2359			Thi¬m Ði®n C¦u	Thánh Thú S½n Tu¥n Tra Boss		
+338	0	0326-0000	0326-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+339	0	0327-0000	0327-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+340	0	0328-0000	0328-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+341	0	0329-0000	0329-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+342	0	0330-0000	0330-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+343	0	0403-0000	0403-2359			Ngu Nhân ÐÕi Biªn Thân HoÕt Ðµng	ÐÕi Lý Cung Thái Vân (170,123)		Huodong_14
+344	2	0-0000	0-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+345	2	1-0000	1-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+346	2	2-0000	2-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+347	2	3-0000	3-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+348	2	4-0000	4-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+349	2	5-0000	5-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+350	2	6-0000	6-2359			Hàn Ng÷c C¯c	#GTô Châu (178,129)#RLâm Triêu Hùng#W		CommonLiveSkill2_5
+#351	2	0-0000	0-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#352	2	1-0000	1-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#353	2	2-0000	2-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#354	2	3-0000	3-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#355	2	4-0000	4-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#356	2	5-0000	5-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+#357	2	6-0000	6-2359			T¥n Hoàng Chiªn Th¥n	#GÐÕi Lý (174,145)#RTôn Bát Gia#W		FightSkillGaiBang_4
+358	2	0-0000	0-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+359	2	1-0000	1-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+360	2	2-0000	2-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+361	2	3-0000	3-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+362	2	4-0000	4-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+363	2	5-0000	5-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+364	2	6-0000	6-2359			Niên Thú Xâm Lßþc	LÕc Dß½ng Hµ T¯ng C± Uy Tín (81,117)		FightSkillGaiBang_2
+365	2	0-1830	0-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+366	2	1-1830	1-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+367	2	2-1830	2-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+368	2	3-1830	3-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+369	2	4-1830	4-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+370	2	5-1830	5-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+371	2	6-1830	6-1930			Thiên Giáng KÏ Thú	Lâu Lan Ngçu Nhiên Ð±i M¾i		PetSkill8_12
+372	2	0-0000	0-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+373	2	1-0000	1-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+374	2	2-0000	2-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+375	2	3-0000	3-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+376	2	4-0000	4-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+377	2	5-0000	5-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+378	2	6-0000	6-2359			Thu Th§p Chæ Ký	ÐÕi Lý Cung Thái Vân (170,122)		CircularTaskTool7_10
+379	0	0709-0000	0709-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+380	0	0710-0000	0710-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+381	0	0711-0000	0711-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+382	0	0712-0000	0712-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+383	0	0713-0000	0713-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+384	0	0714-0000	0714-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+385	0	0715-0000	0715-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+386	0	0716-0000	0716-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+387	0	0717-0000	0717-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+388	0	0718-0000	0718-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+389	0	0719-0000	0719-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+390	0	0720-0000	0720-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+391	0	0721-0000	0721-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+392	0	0722-0000	0722-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+393	0	0723-0000	0723-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+394	0	0724-0000	0724-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+395	0	0725-0000	0725-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+396	0	0726-0000	0726-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+397	0	0727-0000	0727-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+398	0	0728-0000	0728-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+399	0	0729-0000	0729-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+400	0	0730-0000	0730-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+401	0	0731-0000	0731-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+402	0	0801-0000	0801-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+403	0	0802-0000	0802-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+404	0	0803-0000	0803-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+405	0	0804-0000	0804-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+406	0	0805-0000	0805-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+407	0	0806-0000	0806-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+408	0	0807-0000	0807-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+409	0	0808-0000	0808-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+410	0	0809-0000	0809-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+411	0	0810-0000	0810-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+412	0	0811-0000	0811-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+413	0	0812-0000	0812-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+414	0	0813-0000	0813-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+415	0	0814-0000	0814-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+416	0	0815-0000	0815-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+417	0	0816-0000	0816-2359			Thiên Long Hß¾ng Ti«n Trùng	ÐÕi Lý Cung Thái Vân, LÕc Dß½ng Tri®u Bán Thüy, Tô Châu Tr¥n Quý Thß¶ng		taiwanzhuanyong2_10
+418	2	0-0000	0-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+419	2	1-0000	1-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+420	2	2-0000	2-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+421	2	3-0000	3-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+422	2	4-0000	4-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+423	2	5-0000	5-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+424	2	6-0000	6-2359			Ái Tâm CÑu Trþ HoÕt Ðµng	ÐÕi Lý (175,147) Tôn Bát Gia		taiwanzhuanyong5_16
+425	0	0812-0000	0812-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+426	0	0813-0000	0813-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+427	0	0814-0000	0814-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+428	0	0815-0000	0815-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+429	0	0816-0000	0816-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+430	0	0817-0000	0817-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+431	0	0818-0000	0818-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+432	0	0819-0000	0819-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+433	0	0820-0000	0820-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+434	0	0821-0000	0821-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+435	0	0822-0000	0822-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+436	0	0823-0000	0823-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+437	0	0824-0000	0824-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+438	0	0825-0000	0825-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+439	0	0826-0000	0826-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+440	0	0827-0000	0827-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+441	0	0828-0000	0828-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+442	0	0829-0000	0829-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+443	0	0830-0000	0830-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+444	0	0831-0000	0831-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+445	0	0901-0000	0901-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+446	0	0902-0000	0902-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+447	0	0903-0000	0903-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+448	0	0904-0000	0904-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+449	0	0905-0000	0905-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+450	0	0906-0000	0906-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+451	0	0907-0000	0907-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+452	0	0908-0000	0908-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+453	0	0909-0000	0909-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+454	0	0910-0000	0910-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+455	0	0911-0000	0911-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+456	0	0912-0000	0912-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+457	0	0913-0000	0913-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+458	0	0914-0000	0914-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+459	0	0915-0000	0915-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+460	0	0916-0000	0916-2359			Quyªt Chiªn S¡p Ðªn	ÐÕi Lý (175,147) Tôn Bát Gia		Huodong_2_15
+461	0	0820-0000	0820-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+462	0	0821-0000	0821-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+463	0	0822-0000	0822-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+464	0	0823-0000	0823-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+465	0	0824-0000	0824-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+466	0	0825-0000	0825-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+467	0	0826-0000	0826-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+468	0	0827-0000	0827-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+469	0	0828-0000	0828-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+470	0	0829-0000	0829-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+471	0	0830-0000	0830-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+472	0	0831-0000	0831-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+473	0	0901-0000	0901-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+474	0	0902-0000	0902-2359			Th¤t T¸ch L­ Tình Nhân	Tô Châu Tä Ð°ng (129,212)		taiwanzhuanyong6_15
+475	0	0823-1900	0823-2300			Hoành Täo Mçu Ð½n Uy¬n	LÕc Dß½ng Ð°ng Quán, ÐÕi Lý HÕ Thanh Thanh, Tô Châu Vu Thiªn Thiªn		Huodong_6
+476	1	0-0000				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+477	1	0-0200				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+478	1	0-0400				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+479	1	0-0600				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+480	1	0-0800				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+481	1	0-1000				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+482	1	0-1200				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+483	1	0-1400				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+484	1	0-1600				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+485	1	0-1800				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+486	1	0-2000				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+487	1	0-2200				Huyªt Chiªn TÑ Tuy®t Trang	Huyªt Chiªn TÑ Tuy®t Trang NPC		
+#488	1	0-1945				Sinh TØ Môn ÐoÕt Bäo	Sinh TØ ÐoÕt Bäo NPC		
+489	1	0-0000				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+490	1	0-0100				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+491	1	0-0200				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+492	1	0-0300				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+493	1	0-0400				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+494	1	0-0500				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+495	1	0-0600				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+496	1	0-0700				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+497	1	0-0800				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+498	1	0-0900				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+499	1	0-1000				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+500	1	0-1100				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+501	1	0-1200				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+502	1	0-1300				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+503	1	0-1400				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+504	1	0-1500				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+505	1	0-1600				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+506	1	0-1700				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+507	1	0-1800				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+508	1	0-1900				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+509	1	0-2000				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+510	1	0-2100				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+511	1	0-2200				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+512	1	0-2300				TÑ ÐÕi Th¥n Thú	Quân Thiên Vß½ng Lång		
+513	1	0-0000				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+514	1	0-1200				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+515	1	0-1400				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+516	1	0-1600				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+517	1	0-1800				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+518	1	0-2000				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		
+519	1	0-2200				Phøng Hoàng Lång Mµ	Phøng Hoàng C± Thành		

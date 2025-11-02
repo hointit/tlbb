@@ -1,0 +1,1641 @@
+INT	INT	INT	STRING	INT	INT	INT
+Index	ÓÐÐ§ÆÚ(Ð¡Ê±)	´«ÊäÑÕÉ«	¸½¼ÓÊôÐÔÃèÊö$1$	ÊÇ·ñÏÔÊ¾	Ôª±¦½»Ò×ÀàÐÍ:0¿ÉÔª±¦½»Ò×£¬1²»¿ÉÔª±¦½»Ò×£¬2¼´¿ÉÔª±¦½»Ò×Ò²¿É½ð±Ò½»Ò×	ÂôµêÊÇ·ñ»ñµÃ½»×Ó£¬1»ñµÃ½»×Ó£¬0»ñµÃ½ð±Ò
+#±¾ÎÄ¼þÓÉäìÏæ½âÃÜQQ1400003003 						
+#°µÆ÷						
+10155008	-1	-1	DarkEquip=10155008	0	2	0
+10155100	-1	-1	DarkEquip=10155100	0	2	0
+10155101	-1	-1	DarkEquip=10155101	0	2	0
+10155102	-1	-1	DarkEquip=10155102	0	2	0
+10155103	-1	-1	DarkEquip=10155103	0	2	0
+#ÁúÎÆ						
+10157001	-1	-1	# WLemId=10157001	0	2	0
+10157002	-1	-1	# WLemId=10157002	0	2	0
+10157003	-1	-1	# WLemId=10157003	0	2	0
+10157004	-1	-1	# WLemId=10157004	0	2	0
+10157005	-1	-1	# WLemId=10157005	0	2	0
+10157006	-1	-1	# WLemId=10157006	0	2	0
+10157007	-1	-1	# WLemId=10157007	0	2	0
+10157008	-1	-1	# WLemId=10157008	0	2	0
+10157009	-1	-1	# WLemId=10157009	0	2	0
+10157010	-1	-1	# WLemId=10157010	0	2	0
+10157011	-1	-1	# WLemId=10157011	0	2	0
+10157012	-1	-1	# WLemId=10157012	0	2	0
+10157013	-1	-1	# WLemId=10157013	0	2	0
+10157014	-1	-1	# WLemId=10157014	0	2	0
+10157015	-1	-1	# WLemId=10157015	0	2	0
+10157016	-1	-1	# WLemId=10157016	0	2	0
+10157017	-1	-1	# WLemId=10157017	0	2	0
+10157018	-1	-1	# WLemId=10157018	0	2	0
+10157019	-1	-1	# WLemId=10157019	0	2	0
+10157020	-1	-1	# WLemId=10157020	0	2	0
+10157021	-1	-1	# WLemId=10157021	0	2	0
+10157022	-1	-1	# WLemId=10157022	0	2	0
+10157023	-1	-1	# WLemId=10157023	0	2	0
+10157024	-1	-1	# WLemId=10157024	0	2	0
+10157025	-1	-1	# WLemId=10157025	0	2	0
+10157026	-1	-1	# WLemId=10157026	0	2	0
+10157027	-1	-1	# WLemId=10157027	0	2	0
+10157028	-1	-1	# WLemId=10157028	0	2	0
+10157029	-1	-1	# WLemId=10157029	0	2	0
+10157030	-1	-1	# WLemId=10157030	0	2	0
+10157031	-1	-1	# WLemId=10157031	0	2	0
+10157032	-1	-1	# WLemId=10157032	0	2	0
+10157033	-1	-1	# WLemId=10157033	0	2	0
+10157034	-1	-1	# WLemId=10157034	0	2	0
+10157035	-1	-1	# WLemId=10157035	0	2	0
+10157036	-1	-1	# WLemId=10157036	0	2	0
+10157037	-1	-1	# WLemId=10157037	0	2	0
+10157038	-1	-1	# WLemId=10157038	0	2	0
+10157039	-1	-1	# WLemId=10157039	0	2	0
+10157040	-1	-1	# WLemId=10157040	0	2	0
+10157041	-1	-1	# WLemId=10157041	0	2	0
+10157042	-1	-1	# WLemId=10157042	0	2	0
+10157043	-1	-1	# WLemId=10157043	0	2	0
+10157044	-1	-1	# WLemId=10157044	0	2	0
+10157045	-1	-1	# WLemId=10157045	0	2	0
+10157046	-1	-1	# WLemId=10157046	0	2	0
+10157047	-1	-1	# WLemId=10157047	0	2	0
+10157048	-1	-1	# WLemId=10157048	0	2	0
+10157049	-1	-1	# WLemId=10157049	0	2	0
+10157050	-1	-1	# WLemId=10157050	0	2	0
+10157051	-1	-1	# WLemId=10157051	0	2	0
+10157052	-1	-1	# WLemId=10157052	0	2	0
+10157053	-1	-1	# WLemId=10157053	0	2	0
+10157054	-1	-1	# WLemId=10157054	0	2	0
+10157055	-1	-1	# WLemId=10157055	0	2	0
+10157056	-1	-1	# WLemId=10157056	0	2	0
+10157057	-1	-1	# WLemId=10157057	0	2	0
+10157058	-1	-1	# WLemId=10157058	0	2	0
+10157059	-1	-1	# WLemId=10157059	0	2	0
+10157060	-1	-1	# WLemId=10157060	0	2	0
+10157061	-1	-1	# WLemId=10157061	0	2	0
+10157062	-1	-1	# WLemId=10157062	0	2	0
+10157063	-1	-1	# WLemId=10157063	0	2	0
+10157064	-1	-1	# WLemId=10157064	0	2	0
+10157065	-1	-1	# WLemId=10157065	0	2	0
+10157066	-1	-1	# WLemId=10157066	0	2	0
+10157067	-1	-1	# WLemId=10157067	0	2	0
+10157068	-1	-1	# WLemId=10157068	0	2	0
+10157069	-1	-1	# WLemId=10157069	0	2	0
+10157070	-1	-1	# WLemId=10157070	0	2	0
+10157071	-1	-1	# WLemId=10157071	0	2	0
+10157072	-1	-1	# WLemId=10157072	0	2	0
+10157073	-1	-1	# WLemId=10157073	0	2	0
+10157074	-1	-1	# WLemId=10157074	0	2	0
+10157075	-1	-1	# WLemId=10157075	0	2	0
+10157076	-1	-1	# WLemId=10157076	0	2	0
+10157077	-1	-1	# WLemId=10157077	0	2	0
+10157078	-1	-1	# WLemId=10157078	0	2	0
+10157079	-1	-1	# WLemId=10157079	0	2	0
+10157080	-1	-1	# WLemId=10157080	0	2	0
+10157081	-1	-1	# WLemId=10157081	0	2	0
+10157082	-1	-1	# WLemId=10157082	0	2	0
+10157083	-1	-1	# WLemId=10157083	0	2	0
+10157084	-1	-1	# WLemId=10157084	0	2	0
+10157085	-1	-1	# WLemId=10157085	0	2	0
+10157086	-1	-1	# WLemId=10157086	0	2	0
+10157087	-1	-1	# WLemId=10157087	0	2	0
+10157088	-1	-1	# WLemId=10157088	0	2	0
+10157089	-1	-1	# WLemId=10157089	0	2	0
+10157090	-1	-1	# WLemId=10157090	0	2	0
+10157091	-1	-1	# WLemId=10157091	0	2	0
+10157092	-1	-1	# WLemId=10157092	0	2	0
+10157093	-1	-1	# WLemId=10157093	0	2	0
+10157094	-1	-1	# WLemId=10157094	0	2	0
+10157095	-1	-1	# WLemId=10157095	0	2	0
+10157096	-1	-1	# WLemId=10157096	0	2	0
+10157097	-1	-1	# WLemId=10157097	0	2	0
+10157098	-1	-1	# WLemId=10157098	0	2	0
+10157099	-1	-1	# WLemId=10157099	0	2	0
+10157100	-1	-1	# WLemId=10157100	0	2	0
+#ÁîÅÆ						
+10158001	-1	-1	# LP=10158001	0	2	0
+10158002	-1	-1	# LP=10158002	0	2	0
+10158003	-1	-1	# LP=10158003	0	2	0
+10158004	-1	-1	# LP=10158004	0	2	0
+10158005	-1	-1	# LP=10158005	0	2	0
+#ºÀÏÀÓ¡ 2019-11-9 16:50:43 åÐÒ£×Ó						
+10159001	-1	-1	#XY=10159001	0	2	0
+10159002	-1	-1	#XY=10159002	0	2	0
+10159003	-1	-1	#XY=10159003	0	2	0
+10159004	-1	-1	#XY=10159004	0	2	0
+10159005	-1	-1	#XY=10159005	0	2	0
+10159006	-1	-1	#XY=10159006	0	2	0
+10159007	-1	-1	#XY=10159007	0	2	0
+10159008	-1	-1	#XY=10159008	0	2	0
+10159009	-1	-1	#XY=10159009	0	2	0
+10159010	-1	-1	#XY=10159010	0	2	0
+10159011	-1	-1	#XY=10159011	0	2	0
+10159012	-1	-1	#XY=10159012	0	2	0
+10159013	-1	-1	#XY=10159013	0	2	0
+10159014	-1	-1	#XY=10159014	0	2	0
+10159015	-1	-1	#XY=10159015	0	2	0
+10159016	-1	-1	#XY=10159016	0	2	0
+10159017	-1	-1	#XY=10159017	0	2	0
+10159018	-1	-1	#XY=10159018	0	2	0
+10159019	-1	-1	#XY=10159019	0	2	0
+10159020	-1	-1	#XY=10159020	0	2	0
+10159021	-1	-1	#XY=10159021	0	2	0
+10159022	-1	-1	#XY=10159022	0	2	0
+10159023	-1	-1	#XY=10159023	0	2	0
+10159024	-1	-1	#XY=10159024	0	2	0
+10159025	-1	-1	#XY=10159025	0	2	0
+10159026	-1	-1	#XY=10159026	0	2	0
+10159027	-1	-1	#XY=10159027	0	2	0
+10159028	-1	-1	#XY=10159028	0	2	0
+10159029	-1	-1	#XY=10159029	0	2	0
+10159030	-1	-1	#XY=10159030	0	2	0
+10159031	-1	-1	#XY=10159031	0	2	0
+10159032	-1	-1	#XY=10159032	0	2	0
+10159101	-1	-1	#XY=10159101	0	2	0
+10159102	-1	-1	#XY=10159102	0	2	0
+10159103	-1	-1	#XY=10159103	0	2	0
+10159104	-1	-1	#XY=10159104	0	2	0
+10159105	-1	-1	#XY=10159105	0	2	0
+10159106	-1	-1	#XY=10159106	0	2	0
+10159107	-1	-1	#XY=10159107	0	2	0
+10159108	-1	-1	#XY=10159108	0	2	0
+10159109	-1	-1	#XY=10159109	0	2	0
+10159110	-1	-1	#XY=10159110	0	2	0
+10159111	-1	-1	#XY=10159111	0	2	0
+10159112	-1	-1	#XY=10159112	0	2	0
+10159113	-1	-1	#XY=10159113	0	2	0
+10159114	-1	-1	#XY=10159114	0	2	0
+10159115	-1	-1	#XY=10159115	0	2	0
+10159116	-1	-1	#XY=10159116	0	2	0
+10159117	-1	-1	#XY=10159117	0	2	0
+10159118	-1	-1	#XY=10159118	0	2	0
+10159119	-1	-1	#XY=10159119	0	2	0
+10159120	-1	-1	#XY=10159120	0	2	0
+10159121	-1	-1	#XY=10159121	0	2	0
+10159122	-1	-1	#XY=10159122	0	2	0
+10159123	-1	-1	#XY=10159123	0	2	0
+10159124	-1	-1	#XY=10159124	0	2	0
+10159125	-1	-1	#XY=10159125	0	2	0
+10159126	-1	-1	#XY=10159126	0	2	0
+10159127	-1	-1	#XY=10159127	0	2	0
+10159128	-1	-1	#XY=10159128	0	2	0
+10159129	-1	-1	#XY=10159129	0	2	0
+10159130	-1	-1	#XY=10159130	0	2	0
+10159131	-1	-1	#XY=10159131	0	2	0
+10159132	-1	-1	#XY=10159132	0	2	0
+10159133	-1	-1	#c00ff00Th¥n khí: Sau khi ðánh trúng có tï l® làm ð¯i thü Th¤t Minh#rJT=10159133		2	0
+10159134	-1	-1	#c00ff00Th¥n khí: Sau khi ðánh trúng có tï l® làm ð¯i thü Phong Huy®t#rJT=10159134		2	0
+10159135	-1	-1	#c00ff00Th¥n khí: Sau khi ðánh trúng có tï l® làm ð¯i thü Ma Tí#rJT=10159135		2	0
+						
+#ÊÖ¹¤						
+10210011	-1	-1	JT=10210011	0	2	0
+10210012	-1	-1	JT=10210012	0	2	0
+10210013	-1	-1	JT=10210013	0	2	0
+10210014	-1	-1	JT=10210014	0	2	0
+10210015	-1	-1	JT=10210015	0	2	0
+10210016	-1	-1	JT=10210016	0	2	0
+10210017	-1	-1	JT=10210017	0	2	0
+10210018	-1	-1	JT=10210018	0	2	0
+10210019	-1	-1	JT=10210019	0	2	0
+10210020	-1	-1	JT=10210020	0	2	0
+10210031	-1	-1	JT=10210031	0	2	0
+10210032	-1	-1	JT=10210032	0	2	0
+10210033	-1	-1	JT=10210033	0	2	0
+10210034	-1	-1	JT=10210034	0	2	0
+10210035	-1	-1	JT=10210035	0	2	0
+10210036	-1	-1	JT=10210036	0	2	0
+10210037	-1	-1	JT=10210037	0	2	0
+10210038	-1	-1	JT=10210038	0	2	0
+10210039	-1	-1	JT=10210039	0	2	0
+10210040	-1	-1	JT=10210040	0	2	0
+10210051	-1	-1	JT=10210051	0	2	0
+10210052	-1	-1	JT=10210052	0	2	0
+10210053	-1	-1	JT=10210053	0	2	0
+10210054	-1	-1	JT=10210054	0	2	0
+10210055	-1	-1	JT=10210055	0	2	0
+10210056	-1	-1	JT=10210056	0	2	0
+10210057	-1	-1	JT=10210057	0	2	0
+10210058	-1	-1	JT=10210058	0	2	0
+10210059	-1	-1	JT=10210059	0	2	0
+10210060	-1	-1	JT=10210060	0	2	0
+10211011	-1	-1	JT=10211011	0	2	0
+10211012	-1	-1	JT=10211012	0	2	0
+10211013	-1	-1	JT=10211013	0	2	0
+10211014	-1	-1	JT=10211014	0	2	0
+10211015	-1	-1	JT=10211015	0	2	0
+10211016	-1	-1	JT=10211016	0	2	0
+10211017	-1	-1	JT=10211017	0	2	0
+10211018	-1	-1	JT=10211018	0	2	0
+10211019	-1	-1	JT=10211019	0	2	0
+10211020	-1	-1	JT=10211020	0	2	0
+10211031	-1	-1	JT=10211031	0	2	0
+10211032	-1	-1	JT=10211032	0	2	0
+10211033	-1	-1	JT=10211033	0	2	0
+10211034	-1	-1	JT=10211034	0	2	0
+10211035	-1	-1	JT=10211035	0	2	0
+10211036	-1	-1	JT=10211036	0	2	0
+10211037	-1	-1	JT=10211037	0	2	0
+10211038	-1	-1	JT=10211038	0	2	0
+10211039	-1	-1	JT=10211039	0	2	0
+10211040	-1	-1	JT=10211040	0	2	0
+10211051	-1	-1	JT=10211051	0	2	0
+10211052	-1	-1	JT=10211052	0	2	0
+10211053	-1	-1	JT=10211053	0	2	0
+10211054	-1	-1	JT=10211054	0	2	0
+10211055	-1	-1	JT=10211055	0	2	0
+10211056	-1	-1	JT=10211056	0	2	0
+10211057	-1	-1	JT=10211057	0	2	0
+10211058	-1	-1	JT=10211058	0	2	0
+10211059	-1	-1	JT=10211059	0	2	0
+10211060	-1	-1	JT=10211060	0	2	0
+10212011	-1	-1	JT=10212011	0	2	0
+10212012	-1	-1	JT=10212012	0	2	0
+10212013	-1	-1	JT=10212013	0	2	0
+10212014	-1	-1	JT=10212014	0	2	0
+10212015	-1	-1	JT=10212015	0	2	0
+10212016	-1	-1	JT=10212016	0	2	0
+10212017	-1	-1	JT=10212017	0	2	0
+10212018	-1	-1	JT=10212018	0	2	0
+10212019	-1	-1	JT=10212019	0	2	0
+10212020	-1	-1	JT=10212020	0	2	0
+10212031	-1	-1	JT=10212031	0	2	0
+10212032	-1	-1	JT=10212032	0	2	0
+10212033	-1	-1	JT=10212033	0	2	0
+10212034	-1	-1	JT=10212034	0	2	0
+10212035	-1	-1	JT=10212035	0	2	0
+10212036	-1	-1	JT=10212036	0	2	0
+10212037	-1	-1	JT=10212037	0	2	0
+10212038	-1	-1	JT=10212038	0	2	0
+10212039	-1	-1	JT=10212039	0	2	0
+10212040	-1	-1	JT=10212040	0	2	0
+10212051	-1	-1	JT=10212051	0	2	0
+10212052	-1	-1	JT=10212052	0	2	0
+10212053	-1	-1	JT=10212053	0	2	0
+10212054	-1	-1	JT=10212054	0	2	0
+10212055	-1	-1	JT=10212055	0	2	0
+10212056	-1	-1	JT=10212056	0	2	0
+10212057	-1	-1	JT=10212057	0	2	0
+10212058	-1	-1	JT=10212058	0	2	0
+10212059	-1	-1	JT=10212059	0	2	0
+10212060	-1	-1	JT=10212060	0	2	0
+10213011	-1	-1	JT=10213011	0	2	0
+10213012	-1	-1	JT=10213012	0	2	0
+10213013	-1	-1	JT=10213013	0	2	0
+10213014	-1	-1	JT=10213014	0	2	0
+10213015	-1	-1	JT=10213015	0	2	0
+10213016	-1	-1	JT=10213016	0	2	0
+10213017	-1	-1	JT=10213017	0	2	0
+10213018	-1	-1	JT=10213018	0	2	0
+10213019	-1	-1	JT=10213019	0	2	0
+10213020	-1	-1	JT=10213020	0	2	0
+10213031	-1	-1	JT=10213031	0	2	0
+10213032	-1	-1	JT=10213032	0	2	0
+10213033	-1	-1	JT=10213033	0	2	0
+10213034	-1	-1	JT=10213034	0	2	0
+10213035	-1	-1	JT=10213035	0	2	0
+10213036	-1	-1	JT=10213036	0	2	0
+10213037	-1	-1	JT=10213037	0	2	0
+10213038	-1	-1	JT=10213038	0	2	0
+10213039	-1	-1	JT=10213039	0	2	0
+10213040	-1	-1	JT=10213040	0	2	0
+10213051	-1	-1	JT=10213051	0	2	0
+10213052	-1	-1	JT=10213052	0	2	0
+10213053	-1	-1	JT=10213053	0	2	0
+10213054	-1	-1	JT=10213054	0	2	0
+10213055	-1	-1	JT=10213055	0	2	0
+10213056	-1	-1	JT=10213056	0	2	0
+10213057	-1	-1	JT=10213057	0	2	0
+10213058	-1	-1	JT=10213058	0	2	0
+10213059	-1	-1	JT=10213059	0	2	0
+10213060	-1	-1	JT=10213060	0	2	0
+10214011	-1	-1	JT=10214011	0	2	0
+10214012	-1	-1	JT=10214012	0	2	0
+10214013	-1	-1	JT=10214013	0	2	0
+10214014	-1	-1	JT=10214014	0	2	0
+10214015	-1	-1	JT=10214015	0	2	0
+10214016	-1	-1	JT=10214016	0	2	0
+10214017	-1	-1	JT=10214017	0	2	0
+10214018	-1	-1	JT=10214018	0	2	0
+10214019	-1	-1	JT=10214019	0	2	0
+10214020	-1	-1	JT=10214020	0	2	0
+10215011	-1	-1	JT=10215011	0	2	0
+10215012	-1	-1	JT=10215012	0	2	0
+10215013	-1	-1	JT=10215013	0	2	0
+10215014	-1	-1	JT=10215014	0	2	0
+10215015	-1	-1	JT=10215015	0	2	0
+10215016	-1	-1	JT=10215016	0	2	0
+10215017	-1	-1	JT=10215017	0	2	0
+10215018	-1	-1	JT=10215018	0	2	0
+10215019	-1	-1	JT=10215019	0	2	0
+10215020	-1	-1	JT=10215020	0	2	0
+10220006	-1	-1	JT=10220006	0	2	0
+10220007	-1	-1	JT=10220007	0	2	0
+10220008	-1	-1	JT=10220008	0	2	0
+10220009	-1	-1	JT=10220009	0	2	0
+10220010	-1	-1	JT=10220010	0	2	0
+10220016	-1	-1	JT=10220016	0	2	0
+10220017	-1	-1	JT=10220017	0	2	0
+10220018	-1	-1	JT=10220018	0	2	0
+10220019	-1	-1	JT=10220019	0	2	0
+10220020	-1	-1	JT=10220020	0	2	0
+10221006	-1	-1	JT=10221006	0	2	0
+10221007	-1	-1	JT=10221007	0	2	0
+10221008	-1	-1	JT=10221008	0	2	0
+10221009	-1	-1	JT=10221009	0	2	0
+10221010	-1	-1	JT=10221010	0	2	0
+10221016	-1	-1	JT=10221016	0	2	0
+10221017	-1	-1	JT=10221017	0	2	0
+10221018	-1	-1	JT=10221018	0	2	0
+10221019	-1	-1	JT=10221019	0	2	0
+10221020	-1	-1	JT=10221020	0	2	0
+10222006	-1	-1	JT=10222006	0	2	0
+10222007	-1	-1	JT=10222007	0	2	0
+10222008	-1	-1	JT=10222008	0	2	0
+10222009	-1	-1	JT=10222009	0	2	0
+10222010	-1	-1	JT=10222010	0	2	0
+10222016	-1	-1	JT=10222016	0	2	0
+10222017	-1	-1	JT=10222017	0	2	0
+10222018	-1	-1	JT=10222018	0	2	0
+10222019	-1	-1	JT=10222019	0	2	0
+10222020	-1	-1	JT=10222020	0	2	0
+10222031	-1	-1	JT=10222031	0	2	0
+10222032	-1	-1	JT=10222032	0	2	0
+10222033	-1	-1	JT=10222033	0	2	0
+10222034	-1	-1	JT=10222034	0	2	0
+10222035	-1	-1	JT=10222035	0	2	0
+10222036	-1	-1	JT=10222036	0	2	0
+10223006	-1	-1	JT=10223006	0	2	0
+10223007	-1	-1	JT=10223007	0	2	0
+10223008	-1	-1	JT=10223008	0	2	0
+10223009	-1	-1	JT=10223009	0	2	0
+10223010	-1	-1	JT=10223010	0	2	0
+10223016	-1	-1	JT=10223016	0	2	0
+10223017	-1	-1	JT=10223017	0	2	0
+10223018	-1	-1	JT=10223018	0	2	0
+10223019	-1	-1	JT=10223019	0	2	0
+10223020	-1	-1	JT=10223020	0	2	0
+10223031	-1	-1	JT=10223031	0	2	0
+10223032	-1	-1	JT=10223032	0	2	0
+10223033	-1	-1	JT=10223033	0	2	0
+10223034	-1	-1	JT=10223034	0	2	0
+10223035	-1	-1	JT=10223035	0	2	0
+10223036	-1	-1	JT=10223036	0	2	0
+#ÉñÆ÷						
+10300000	-1	-1	#SQ=10300000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300001	-1	-1	#SQ=10300001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300002	-1	-1	#SQ=10300002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300003	-1	-1	#SQ=10300003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300004	-1	-1	#SQ=10300004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300005	-1	-1	#SQ=10300005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300006	-1	-1	#SQ=10300006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300007	-1	-1	#SQ=10300007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300100	-1	-1	#SQ=10300100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300101	-1	-1	#SQ=10300101#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300102	-1	-1	#SQ=10300102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300103	-1	-1	#SQ=10300103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300104	-1	-1	#SQ=10300104#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300105	-1	-1	#SQ=10300105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300106	-1	-1	#SQ=10300106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300107	-1	-1	#SQ=10300107#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300108	-1	-1	#SQ=10300108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300109	-1	-1	#SQ=10300109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300110	-1	-1	#SQ=10300110#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300111	-1	-1	#SQ=10300111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300400	-1	-1	#SQ=10300400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300401	-1	-1	#SQ=10300401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300402	-1	-1	#SQ=10300402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300403	-1	-1	#SQ=10300403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300404	-1	-1	#SQ=10300404#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300405	-1	-1	#SQ=10300405#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300406	-1	-1	#SQ=10300406#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300407	-1	-1	#SQ=10300407#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300408	-1	-1	#SQ=10300408#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300409	-1	-1	#SQ=10300409#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300410	-1	-1	#SQ=10300410#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300411	-1	-1	#SQ=10300411#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300412	-1	-1	#SQ=10300412#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300413	-1	-1	#SQ=10300413#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300414	-1	-1	#SQ=10300414#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300415	-1	-1	#SQ=10300415#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300416	-1	-1	#SQ=10300416#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300417	-1	-1	#SQ=10300417#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300418	-1	-1	#SQ=10300418#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300419	-1	-1	#SQ=10300419#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300420	-1	-1	#SQ=10300420#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300421	-1	-1	#SQ=10300421#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300422	-1	-1	#SQ=10300422#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10300423	-1	-1	#SQ=10300423#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300424	-1	-1	#SQ=10300424#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300425	-1	-1	#SQ=10300425#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300426	-1	-1	#SQ=10300426#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300427	-1	-1	#SQ=10300427#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300428	-1	-1	#SQ=10300428#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10300429	-1	-1	#SQ=10300429#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10300430	-1	-1	#SQ=10300430#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10300431	-1	-1	#SQ=10300431#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10301000	-1	-1	#SQ=10301000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301001	-1	-1	#SQ=10301001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301100	-1	-1	#SQ=10301100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301101	-1	-1	#SQ=10301101#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301102	-1	-1	#SQ=10301102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301103	-1	-1	#SQ=10301103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301104	-1	-1	#SQ=10301104#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301105	-1	-1	#SQ=10301105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301106	-1	-1	#SQ=10301106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301107	-1	-1	#SQ=10301107#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301108	-1	-1	#SQ=10301108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301109	-1	-1	#SQ=10301109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301110	-1	-1	#SQ=10301110#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301111	-1	-1	#SQ=10301111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301198	-1	-1	#SQ=10301198#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301199	-1	-1	#SQ=10301199#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301200	-1	-1	#SQ=10301200#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301201	-1	-1	#SQ=10301201#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301202	-1	-1	#SQ=10301202#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301203	-1	-1	#SQ=10301203#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301204	-1	-1	#SQ=10301204#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301205	-1	-1	#SQ=10301205#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301206	-1	-1	#SQ=10301206#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301207	-1	-1	#SQ=10301207#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301208	-1	-1	#SQ=10301208#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301209	-1	-1	#SQ=10301209#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301210	-1	-1	#SQ=10301210#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301211	-1	-1	#SQ=10301211#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301400	-1	-1	#SQ=10301400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301401	-1	-1	#SQ=10301401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301402	-1	-1	#SQ=10301402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301403	-1	-1	#SQ=10301403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301404	-1	-1	#SQ=10301404#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301405	-1	-1	#SQ=10301405#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301406	-1	-1	#SQ=10301406#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301407	-1	-1	#SQ=10301407#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Hung Hång	0	2	0
+10301408	-1	-1	#SQ=10301408#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301409	-1	-1	#SQ=10301409#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301410	-1	-1	#SQ=10301410#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301411	-1	-1	#SQ=10301411#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301412	-1	-1	#SQ=10301412#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301413	-1	-1	#SQ=10301413#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301414	-1	-1	#SQ=10301414#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301415	-1	-1	#SQ=10301415#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301416	-1	-1	#SQ=10301416#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301417	-1	-1	#SQ=10301417#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301418	-1	-1	#SQ=10301418#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301419	-1	-1	#SQ=10301419#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301420	-1	-1	#SQ=10301420#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301421	-1	-1	#SQ=10301421#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301422	-1	-1	#SQ=10301422#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301423	-1	-1	#SQ=10301423#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301424	-1	-1	#SQ=10301424#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301425	-1	-1	#SQ=10301425#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301426	-1	-1	#SQ=10301426#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301427	-1	-1	#SQ=10301427#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301428	-1	-1	#SQ=10301428#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301429	-1	-1	#SQ=10301429#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301430	-1	-1	#SQ=10301430#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301431	-1	-1	#SQ=10301431#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301432	-1	-1	#SQ=10301432#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301433	-1	-1	#SQ=10301433#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301434	-1	-1	#SQ=10301434#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301435	-1	-1	#SQ=10301435#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301436	-1	-1	#SQ=10301436#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301437	-1	-1	#SQ=10301437#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301438	-1	-1	#SQ=10301438#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301439	-1	-1	#SQ=10301439#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301440	-1	-1	#SQ=10301440#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301441	-1	-1	#SQ=10301441#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301442	-1	-1	#SQ=10301442#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301443	-1	-1	#SQ=10301443#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301444	-1	-1	#SQ=10301444#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301445	-1	-1	#SQ=10301445#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301446	-1	-1	#SQ=10301446#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301447	-1	-1	#SQ=10301447#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301448	-1	-1	#SQ=10301448#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301449	-1	-1	#SQ=10301449#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301450	-1	-1	#SQ=10301450#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301451	-1	-1	#SQ=10301451#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301452	-1	-1	#SQ=10301452#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301453	-1	-1	#SQ=10301453#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301454	-1	-1	#SQ=10301454#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301455	-1	-1	#SQ=10301455#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301456	-1	-1	#SQ=10301456#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301457	-1	-1	#SQ=10301457#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301458	-1	-1	#SQ=10301458#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10301459	-1	-1	#SQ=10301459#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10301460	-1	-1	#SQ=10301460#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10301461	-1	-1	#SQ=10301461#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302000	-1	-1	#SQ=10302000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302001	-1	-1	#SQ=10302001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302002	-1	-1	#SQ=10302002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302003	-1	-1	#SQ=10302003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302004	-1	-1	#SQ=10302004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302005	-1	-1	#SQ=10302005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302006	-1	-1	#SQ=10302006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302007	-1	-1	#SQ=10302007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302008	-1	-1	#SQ=10302008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302009	-1	-1	#SQ=10302009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302010	-1	-1	#SQ=10302010#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302011	-1	-1	#SQ=10302011#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302100	-1	-1	#SQ=10302100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302101	-1	-1	#SQ=10302101#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302102	-1	-1	#SQ=10302102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302103	-1	-1	#SQ=10302103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302104	-1	-1	#SQ=10302104#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302105	-1	-1	#SQ=10302105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302106	-1	-1	#SQ=10302106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302107	-1	-1	#SQ=10302107#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302108	-1	-1	#SQ=10302108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302109	-1	-1	#SQ=10302109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302110	-1	-1	#SQ=10302110#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302111	-1	-1	#SQ=10302111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302200	-1	-1	#SQ=10302200#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302201	-1	-1	#SQ=10302201#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302202	-1	-1	#SQ=10302202#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302203	-1	-1	#SQ=10302203#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302204	-1	-1	#SQ=10302204#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302205	-1	-1	#SQ=10302205#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302206	-1	-1	#SQ=10302206#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302207	-1	-1	#SQ=10302207#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302208	-1	-1	#SQ=10302208#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302209	-1	-1	#SQ=10302209#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302210	-1	-1	#SQ=10302210#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302211	-1	-1	#SQ=10302211#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302400	-1	-1	#SQ=10302400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302401	-1	-1	#SQ=10302401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302402	-1	-1	#SQ=10302402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302403	-1	-1	#SQ=10302403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302404	-1	-1	#SQ=10302404#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302405	-1	-1	#SQ=10302405#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302406	-1	-1	#SQ=10302406#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302407	-1	-1	#SQ=10302407#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302408	-1	-1	#SQ=10302408#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302409	-1	-1	#SQ=10302409#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302410	-1	-1	#SQ=10302410#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302411	-1	-1	#SQ=10302411#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302412	-1	-1	#SQ=10302412#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302413	-1	-1	#SQ=10302413#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302414	-1	-1	#SQ=10302414#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302415	-1	-1	#SQ=10302415#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302416	-1	-1	#SQ=10302416#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302417	-1	-1	#SQ=10302417#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302418	-1	-1	#SQ=10302418#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302419	-1	-1	#SQ=10302419#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302420	-1	-1	#SQ=10302420#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302421	-1	-1	#SQ=10302421#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302422	-1	-1	#SQ=10302422#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302423	-1	-1	#SQ=10302423#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302424	-1	-1	#SQ=10302424#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302425	-1	-1	#SQ=10302425#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302426	-1	-1	#SQ=10302426#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302427	-1	-1	#SQ=10302427#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302428	-1	-1	#SQ=10302428#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302429	-1	-1	#SQ=10302429#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302430	-1	-1	#SQ=10302430#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302431	-1	-1	#SQ=10302431#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302432	-1	-1	#SQ=10302432#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302433	-1	-1	#SQ=10302433#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302434	-1	-1	#SQ=10302434#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302435	-1	-1	#SQ=10302435#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302436	-1	-1	#SQ=10302436#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302437	-1	-1	#SQ=10302437#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302438	-1	-1	#SQ=10302438#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302439	-1	-1	#SQ=10302439#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302440	-1	-1	#SQ=10302440#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302441	-1	-1	#SQ=10302441#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302442	-1	-1	#SQ=10302442#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302443	-1	-1	#SQ=10302443#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302444	-1	-1	#SQ=10302444#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302445	-1	-1	#SQ=10302445#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302446	-1	-1	#SQ=10302446#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302447	-1	-1	#SQ=10302447#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302448	-1	-1	#SQ=10302448#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10302449	-1	-1	#SQ=10302449#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302450	-1	-1	#SQ=10302450#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302451	-1	-1	#SQ=10302451#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302452	-1	-1	#SQ=10302452#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302453	-1	-1	#SQ=10302453#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302454	-1	-1	#SQ=10302454#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302455	-1	-1	#SQ=10302455#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302456	-1	-1	#SQ=10302456#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10302457	-1	-1	#SQ=10302457#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302458	-1	-1	#SQ=10302458#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302459	-1	-1	#SQ=10302459#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302460	-1	-1	#SQ=10302460#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302461	-1	-1	#SQ=10302461#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302462	-1	-1	#SQ=10302462#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302463	-1	-1	#SQ=10302463#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10302464	-1	-1	#SQ=10302464#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10302465	-1	-1	#SQ=10302465#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10302466	-1	-1	#SQ=10302466#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303000	-1	-1	#SQ=10303000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303001	-1	-1	#SQ=10303001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303100	-1	-1	#SQ=10303100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303101	-1	-1	#SQ=10303101#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303102	-1	-1	#SQ=10303102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303103	-1	-1	#SQ=10303103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303104	-1	-1	#SQ=10303104#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303105	-1	-1	#SQ=10303105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303106	-1	-1	#SQ=10303106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303107	-1	-1	#SQ=10303107#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303108	-1	-1	#SQ=10303108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303109	-1	-1	#SQ=10303109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303110	-1	-1	#SQ=10303110#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303111	-1	-1	#SQ=10303111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303200	-1	-1	#SQ=10303200#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303201	-1	-1	#SQ=10303201#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303202	-1	-1	#SQ=10303202#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303203	-1	-1	#SQ=10303203#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303204	-1	-1	#SQ=10303204#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303205	-1	-1	#SQ=10303205#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303206	-1	-1	#SQ=10303206#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303207	-1	-1	#SQ=10303207#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303208	-1	-1	#SQ=10303208#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303209	-1	-1	#SQ=10303209#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303210	-1	-1	#SQ=10303210#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303211	-1	-1	#SQ=10303211#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303400	-1	-1	#SQ=10303400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303401	-1	-1	#SQ=10303401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303402	-1	-1	#SQ=10303402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303403	-1	-1	#SQ=10303403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10303404	-1	-1	#SQ=10303404#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303405	-1	-1	#SQ=10303405#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303406	-1	-1	#SQ=10303406#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303407	-1	-1	#SQ=10303407#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303408	-1	-1	#SQ=10303408#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303409	-1	-1	#SQ=10303409#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303410	-1	-1	#SQ=10303410#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303411	-1	-1	#SQ=10303411#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303412	-1	-1	#SQ=10303412#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303413	-1	-1	#SQ=10303413#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303414	-1	-1	#SQ=10303414#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303415	-1	-1	#SQ=10303415#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303416	-1	-1	#SQ=10303416#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303417	-1	-1	#SQ=10303417#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303418	-1	-1	#SQ=10303418#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303419	-1	-1	#SQ=10303419#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303420	-1	-1	#SQ=10303420#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303421	-1	-1	#SQ=10303421#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303422	-1	-1	#SQ=10303422#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303423	-1	-1	#SQ=10303423#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303424	-1	-1	#SQ=10303424#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303425	-1	-1	#SQ=10303425#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303426	-1	-1	#SQ=10303426#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303427	-1	-1	#SQ=10303427#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303428	-1	-1	#SQ=10303428#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303429	-1	-1	#SQ=10303429#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303430	-1	-1	#SQ=10303430#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303431	-1	-1	#SQ=10303431#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303432	-1	-1	#SQ=10303432#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303433	-1	-1	#SQ=10303433#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303434	-1	-1	#SQ=10303434#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303435	-1	-1	#SQ=10303435#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303436	-1	-1	#SQ=10303436#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303437	-1	-1	#SQ=10303437#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303438	-1	-1	#SQ=10303438#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303439	-1	-1	#SQ=10303439#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303440	-1	-1	#SQ=10303440#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303441	-1	-1	#SQ=10303441#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303442	-1	-1	#SQ=10303442#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303443	-1	-1	#SQ=10303443#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303444	-1	-1	#SQ=10303444#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303445	-1	-1	#SQ=10303445#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303446	-1	-1	#SQ=10303446#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303447	-1	-1	#SQ=10303447#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303448	-1	-1	#SQ=10303448#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10303449	-1	-1	#SQ=10303449#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303450	-1	-1	#SQ=10303450#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303451	-1	-1	#SQ=10303451#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303452	-1	-1	#SQ=10303452#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303453	-1	-1	#SQ=10303453#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303454	-1	-1	#SQ=10303454#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10303455	-1	-1	#SQ=10303455#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10303456	-1	-1	#SQ=10303456#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái ðä nµ	0	2	0
+10303457	-1	-1	#SQ=10303457#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304000	-1	-1	#SQ=10304000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304001	-1	-1	#SQ=10304001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304002	-1	-1	#SQ=10304002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304003	-1	-1	#SQ=10304003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304004	-1	-1	#SQ=10304004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304005	-1	-1	#SQ=10304005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304006	-1	-1	#SQ=10304006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304007	-1	-1	#SQ=10304007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304008	-1	-1	#SQ=10304008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304009	-1	-1	#SQ=10304009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304100	-1	-1	#SQ=10304100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304101	-1	-1	#SQ=10304101#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304102	-1	-1	#SQ=10304102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304103	-1	-1	#SQ=10304103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304104	-1	-1	#SQ=10304104#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304105	-1	-1	#SQ=10304105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304106	-1	-1	#SQ=10304106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304107	-1	-1	#SQ=10304107#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304108	-1	-1	#SQ=10304108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304109	-1	-1	#SQ=10304109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304110	-1	-1	#SQ=10304110#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304111	-1	-1	#SQ=10304111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304400	-1	-1	#SQ=10304400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304401	-1	-1	#SQ=10304401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304402	-1	-1	#SQ=10304402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304403	-1	-1	#SQ=10304403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304404	-1	-1	#SQ=10304404#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304405	-1	-1	#SQ=10304405#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304406	-1	-1	#SQ=10304406#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304407	-1	-1	#SQ=10304407#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304408	-1	-1	#SQ=10304408#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304409	-1	-1	#SQ=10304409#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304410	-1	-1	#SQ=10304410#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304411	-1	-1	#SQ=10304411#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304412	-1	-1	#SQ=10304412#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304413	-1	-1	#SQ=10304413#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304414	-1	-1	#SQ=10304414#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304415	-1	-1	#SQ=10304415#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304416	-1	-1	#SQ=10304416#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304417	-1	-1	#SQ=10304417#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304418	-1	-1	#SQ=10304418#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304419	-1	-1	#SQ=10304419#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304420	-1	-1	#SQ=10304420#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304421	-1	-1	#SQ=10304421#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304422	-1	-1	#SQ=10304422#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304423	-1	-1	#SQ=10304423#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304424	-1	-1	#SQ=10304424#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304425	-1	-1	#SQ=10304425#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304426	-1	-1	#SQ=10304426#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tinh di®u	0	2	0
+10304427	-1	-1	#SQ=10304427#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304428	-1	-1	#SQ=10304428#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304429	-1	-1	#SQ=10304429#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304430	-1	-1	#SQ=10304430#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304431	-1	-1	#SQ=10304431#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304432	-1	-1	#SQ=10304432#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10304433	-1	-1	#SQ=10304433#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10304434	-1	-1	#SQ=10304434#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10304435	-1	-1	#SQ=10304435#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305000	-1	-1	#SQ=10305000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305001	-1	-1	#SQ=10305001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305002	-1	-1	#SQ=10305002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305003	-1	-1	#SQ=10305003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305004	-1	-1	#SQ=10305004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305005	-1	-1	#SQ=10305005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305006	-1	-1	#SQ=10305006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305007	-1	-1	#SQ=10305007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305008	-1	-1	#SQ=10305008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305009	-1	-1	#SQ=10305009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305100	-1	-1	#SQ=10305100#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305101	-1	-1	#SQ=10305101#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305102	-1	-1	#SQ=10305102#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305103	-1	-1	#SQ=10305103#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305104	-1	-1	#SQ=10305104#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305105	-1	-1	#SQ=10305105#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305106	-1	-1	#SQ=10305106#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305107	-1	-1	#SQ=10305107#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305108	-1	-1	#SQ=10305108#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305109	-1	-1	#SQ=10305109#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305110	-1	-1	#SQ=10305110#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305111	-1	-1	#SQ=10305111#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305200	-1	-1	#SQ=10305200#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305201	-1	-1	#SQ=10305201#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305202	-1	-1	#SQ=10305202#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305203	-1	-1	#SQ=10305203#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305204	-1	-1	#SQ=10305204#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305205	-1	-1	#SQ=10305205#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305206	-1	-1	#SQ=10305206#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305207	-1	-1	#SQ=10305207#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305208	-1	-1	#SQ=10305208#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305209	-1	-1	#SQ=10305209#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305210	-1	-1	#SQ=10305210#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305211	-1	-1	#SQ=10305211#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305400	-1	-1	#SQ=10305400#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305401	-1	-1	#SQ=10305401#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305402	-1	-1	#SQ=10305402#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305403	-1	-1	#SQ=10305403#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305404	-1	-1	#SQ=10305404#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305405	-1	-1	#SQ=10305405#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305406	-1	-1	#SQ=10305406#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305407	-1	-1	#SQ=10305407#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10305408	-1	-1	#SQ=10305408#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305409	-1	-1	#SQ=10305409#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305410	-1	-1	#SQ=10305410#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305411	-1	-1	#SQ=10305411#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305412	-1	-1	#SQ=10305412#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305413	-1	-1	#SQ=10305413#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305414	-1	-1	#SQ=10305414#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305415	-1	-1	#SQ=10305415#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305416	-1	-1	#SQ=10305416#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305417	-1	-1	#SQ=10305417#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305418	-1	-1	#SQ=10305418#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305419	-1	-1	#SQ=10305419#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305420	-1	-1	#SQ=10305420#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305421	-1	-1	#SQ=10305421#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305422	-1	-1	#SQ=10305422#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305423	-1	-1	#SQ=10305423#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305424	-1	-1	#SQ=10305424#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305425	-1	-1	#SQ=10305425#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305426	-1	-1	#SQ=10305426#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305427	-1	-1	#SQ=10305427#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305428	-1	-1	#SQ=10305428#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305429	-1	-1	#SQ=10305429#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305430	-1	-1	#SQ=10305430#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305431	-1	-1	#SQ=10305431#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305432	-1	-1	#SQ=10305432#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305433	-1	-1	#SQ=10305433#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305434	-1	-1	#SQ=10305434#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305435	-1	-1	#SQ=10305435#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305436	-1	-1	#SQ=10305436#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305437	-1	-1	#SQ=10305437#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305438	-1	-1	#SQ=10305438#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305439	-1	-1	#SQ=10305439#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305440	-1	-1	#SQ=10305440#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305441	-1	-1	#SQ=10305441#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305442	-1	-1	#SQ=10305442#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305443	-1	-1	#SQ=10305443#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305444	-1	-1	#SQ=10305444#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Tuy®t di®u	0	2	0
+10305445	-1	-1	#SQ=10305445#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305446	-1	-1	#SQ=10305446#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305447	-1	-1	#SQ=10305447#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305448	-1	-1	#SQ=10305448#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305449	-1	-1	#SQ=10305449#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305450	-1	-1	#SQ=10305450#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305451	-1	-1	#SQ=10305451#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305452	-1	-1	#SQ=10305452#c00ff00Trang b¸: Khi ðánh trúng có tï l® hút khí cüa ð¯i phß½ng	0	2	0
+10305453	-1	-1	#SQ=10305453#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305454	-1	-1	#SQ=10305454#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305455	-1	-1	#SQ=10305455#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305456	-1	-1	#SQ=10305456#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305457	-1	-1	#SQ=10305457#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305458	-1	-1	#SQ=10305458#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305459	-1	-1	#SQ=10305459#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10305460	-1	-1	#SQ=10305460#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10305461	-1	-1	#SQ=10305461#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10305462	-1	-1	#SQ=10305462#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái suy nhßþc	0	2	0
+10306000	-1	-1	#SQ=10306000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306001	-1	-1	#SQ=10306001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306002	-1	-1	#SQ=10306002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306003	-1	-1	#SQ=10306003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306004	-1	-1	#SQ=10306004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306005	-1	-1	#SQ=10306005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306006	-1	-1	#SQ=10306006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306007	-1	-1	#SQ=10306007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306008	-1	-1	#SQ=10306008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306009	-1	-1	#SQ=10306009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306010	-1	-1	#SQ=10306010#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306011	-1	-1	#SQ=10306011#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306012	-1	-1	#SQ=10306012#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306013	-1	-1	#SQ=10306013#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306014	-1	-1	#SQ=10306014#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306015	-1	-1	#SQ=10306015#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306016	-1	-1	#SQ=10306016#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306017	-1	-1	#SQ=10306017#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306018	-1	-1	#SQ=10306018#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306019	-1	-1	#SQ=10306019#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306020	-1	-1	#SQ=10306020#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306021	-1	-1	#SQ=10306021#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306022	-1	-1	#SQ=10306022#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306023	-1	-1	#SQ=10306023#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306024	-1	-1	#SQ=10306024#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306025	-1	-1	#SQ=10306025#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306026	-1	-1	#SQ=10306026#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306027	-1	-1	#SQ=10306027#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306028	-1	-1	#SQ=10306028#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306029	-1	-1	#SQ=10306029#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306030	-1	-1	#SQ=10306030#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306031	-1	-1	#SQ=10306031#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306032	-1	-1	#SQ=10306032#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306033	-1	-1	#SQ=10306033#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306034	-1	-1	#SQ=10306034#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306035	-1	-1	#SQ=10306035#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306036	-1	-1	#SQ=10306036#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306037	-1	-1	#SQ=10306037#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306038	-1	-1	#SQ=10306038#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306039	-1	-1	#SQ=10306039#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306040	-1	-1	#SQ=10306040#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306041	-1	-1	#SQ=10306041#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306042	-1	-1	#SQ=10306042#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10306043	-1	-1	#SQ=10306043#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306044	-1	-1	#SQ=10306044#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306045	-1	-1	#SQ=10306045#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306046	-1	-1	#SQ=10306046#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306047	-1	-1	#SQ=10306047#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306048	-1	-1	#SQ=10306048#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10306049	-1	-1	#SQ=10306049#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10306050	-1	-1	#SQ=10306050#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10306051	-1	-1	#SQ=10306051#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307000	-1	-1	#SQ=10307000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307001	-1	-1	#SQ=10307001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307002	-1	-1	#SQ=10307002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307003	-1	-1	#SQ=10307003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307004	-1	-1	#SQ=10307004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307005	-1	-1	#SQ=10307005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307006	-1	-1	#SQ=10307006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307007	-1	-1	#SQ=10307007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307008	-1	-1	#SQ=10307008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307009	-1	-1	#SQ=10307009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307010	-1	-1	#SQ=10307010#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307011	-1	-1	#SQ=10307011#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307012	-1	-1	#SQ=10307012#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307013	-1	-1	#SQ=10307013#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307014	-1	-1	#SQ=10307014#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307015	-1	-1	#SQ=10307015#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307016	-1	-1	#SQ=10307016#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307017	-1	-1	#SQ=10307017#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307018	-1	-1	#SQ=10307018#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307019	-1	-1	#SQ=10307019#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307020	-1	-1	#SQ=10307020#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307021	-1	-1	#SQ=10307021#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307022	-1	-1	#SQ=10307022#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307023	-1	-1	#SQ=10307023#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307024	-1	-1	#SQ=10307024#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307025	-1	-1	#SQ=10307025#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307026	-1	-1	#SQ=10307026#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307027	-1	-1	#SQ=10307027#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307028	-1	-1	#SQ=10307028#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307029	-1	-1	#SQ=10307029#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307030	-1	-1	#SQ=10307030#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307031	-1	-1	#SQ=10307031#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307032	-1	-1	#SQ=10307032#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307033	-1	-1	#SQ=10307033#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307034	-1	-1	#SQ=10307034#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307035	-1	-1	#SQ=10307035#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307036	-1	-1	#SQ=10307036#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307037	-1	-1	#SQ=10307037#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307038	-1	-1	#SQ=10307038#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307039	-1	-1	#SQ=10307039#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307040	-1	-1	#SQ=10307040#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307041	-1	-1	#SQ=10307041#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307042	-1	-1	#SQ=10307042#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10307043	-1	-1	#SQ=10307043#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307044	-1	-1	#SQ=10307044#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307045	-1	-1	#SQ=10307045#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307046	-1	-1	#SQ=10307046#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307047	-1	-1	#SQ=10307047#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307048	-1	-1	#SQ=10307048#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10307049	-1	-1	#SQ=10307049#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10307050	-1	-1	#SQ=10307050#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10307051	-1	-1	#SQ=10307051#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308000	-1	-1	#SQ=10308000#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308001	-1	-1	#SQ=10308001#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308002	-1	-1	#SQ=10308002#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308003	-1	-1	#SQ=10308003#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308004	-1	-1	#SQ=10308004#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308005	-1	-1	#SQ=10308005#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308006	-1	-1	#SQ=10308006#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308007	-1	-1	#SQ=10308007#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308008	-1	-1	#SQ=10308008#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308009	-1	-1	#SQ=10308009#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308010	-1	-1	#SQ=10308010#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308011	-1	-1	#SQ=10308011#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308012	-1	-1	#SQ=10308012#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308013	-1	-1	#SQ=10308013#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308014	-1	-1	#SQ=10308014#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308015	-1	-1	#SQ=10308015#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308016	-1	-1	#SQ=10308016#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308017	-1	-1	#SQ=10308017#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308018	-1	-1	#SQ=10308018#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308019	-1	-1	#SQ=10308019#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308020	-1	-1	#SQ=10308020#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308021	-1	-1	#SQ=10308021#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308022	-1	-1	#SQ=10308022#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308023	-1	-1	#SQ=10308023#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308024	-1	-1	#SQ=10308024#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308025	-1	-1	#SQ=10308025#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308026	-1	-1	#SQ=10308026#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308027	-1	-1	#SQ=10308027#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308028	-1	-1	#SQ=10308028#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308029	-1	-1	#SQ=10308029#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308030	-1	-1	#SQ=10308030#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308031	-1	-1	#SQ=10308031#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308032	-1	-1	#SQ=10308032#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308033	-1	-1	#SQ=10308033#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308034	-1	-1	#SQ=10308034#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308035	-1	-1	#SQ=10308035#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308036	-1	-1	#SQ=10308036#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308037	-1	-1	#SQ=10308037#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308038	-1	-1	#SQ=10308038#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308039	-1	-1	#SQ=10308039#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308040	-1	-1	#SQ=10308040#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308041	-1	-1	#SQ=10308041#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308042	-1	-1	#SQ=10308042#c00ff00 trang b¸: sau khi ðánh trúng ð¯i phß½ng s¨ có tï l® bÕo phát Phçn Lñc	0	2	0
+10308043	-1	-1	#SQ=10308043#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308044	-1	-1	#SQ=10308044#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308045	-1	-1	#SQ=10308045#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308046	-1	-1	#SQ=10308046#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308047	-1	-1	#SQ=10308047#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308048	-1	-1	#SQ=10308048#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+10308049	-1	-1	#SQ=10308049#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng r½i vào trÕng thái Phá Tri«n	0	2	0
+10308050	-1	-1	#SQ=10308050#c00ff00Trang b¸: Khi ðánh trúng có tï l® khiªn ð¯i phß½ng b¸ giäm t¯c	0	2	0
+10308051	-1	-1	#SQ=10308051#c00ff00Trang b¸: Khi ðánh trúng có tï l® H¤p Huyªt cüa ð¯i phß½ng	0	2	0
+						
+#ÍÃ¶ú¶ä						
+10410004	-1	-1	JT=10410004	0	2	0
+10410005	-1	-1	JT=10410005	0	2	0
+10410006	-1	-1	JT=10410006	0	2	0
+10410007	-1	-1	JT=10410007	0	2	0
+10410008	-1	-1	JT=10410008	0	2	0
+10410009	-1	-1	JT=10410009	0	2	0
+10410010	-1	-1	JT=10410010	0	2	0
+10410011	-1	-1	JT=10410011	0	2	0
+10410012	-1	-1	JT=10410012	0	2	0
+10410013	-1	-1	JT=10410013	0	2	0
+10410014	-1	-1	JT=10410014	0	2	0
+10410015	-1	-1	JT=10410015	0	2	0
+10410016	-1	-1	JT=10410016	0	2	0
+10410017	-1	-1	JT=10410017	0	2	0
+10410018	-1	-1	JT=10410018	0	2	0
+10410019	-1	-1	JT=10410019	0	2	0
+10410020	-1	-1	JT=10410020	0	2	0
+10410021	-1	-1	JT=10410021	0	2	0
+10410022	-1	-1	JT=10410022	0	2	0
+10410023	-1	-1	JT=10410023	0	2	0
+10410024	-1	-1	JT=10410024	0	2	0
+10410025	-1	-1	JT=10410025	0	2	0
+10410026	-1	-1	JT=10410026	0	2	0
+10410027	-1	-1	JT=10410027	0	2	0
+10410028	-1	-1	JT=10410028	0	2	0
+10410029	-1	-1	JT=10410029	0	2	0
+10410030	-1	-1	JT=10410030	0	2	0
+10410031	-1	-1	JT=10410031	0	2	0
+10410032	-1	-1	JT=10410032	0	2	0
+10410033	-1	-1	JT=10410033	0	2	0
+10410034	-1	-1	JT=10410034	0	2	0
+10410035	-1	-1	JT=10410035	0	2	0
+						
+10414561	-1	-1	JT=10414561	0	2	0
+10414562	-1	-1	JT=10414562	0	2	0
+10414563	-1	-1	JT=10414563	0	2	0
+10414564	-1	-1	JT=10414564	0	2	0
+10414661	-1	-1	JT=10414661	0	2	0
+10414662	-1	-1	JT=10414662	0	2	0
+10414663	-1	-1	JT=10414663	0	2	0
+10414664	-1	-1	JT=10414664	0	2	0
+10414761	-1	-1	JT=10414761	0	2	0
+10414762	-1	-1	JT=10414762	0	2	0
+10414763	-1	-1	JT=10414763	0	2	0
+10414764	-1	-1	JT=10414764	0	2	0
+10414861	-1	-1	JT=10414861	0	2	0
+10414862	-1	-1	JT=10414862	0	2	0
+10414863	-1	-1	JT=10414863	0	2	0
+10414864	-1	-1	JT=10414864	0	2	0
+10414961	-1	-1	JT=10414961	0	2	0
+10414962	-1	-1	JT=10414962	0	2	0
+10414963	-1	-1	JT=10414963	0	2	0
+10414964	-1	-1	JT=10414964	0	2	0
+10415561	-1	-1	JT=10415561	0	2	0
+10415562	-1	-1	JT=10415562	0	2	0
+10415563	-1	-1	JT=10415563	0	2	0
+10415564	-1	-1	JT=10415564	0	2	0
+10415661	-1	-1	JT=10415661	0	2	0
+10415662	-1	-1	JT=10415662	0	2	0
+10415663	-1	-1	JT=10415663	0	2	0
+10415664	-1	-1	JT=10415664	0	2	0
+10415761	-1	-1	JT=10415761	0	2	0
+10415762	-1	-1	JT=10415762	0	2	0
+10415763	-1	-1	JT=10415763	0	2	0
+10415764	-1	-1	JT=10415764	0	2	0
+10415861	-1	-1	JT=10415861	0	2	0
+10415862	-1	-1	JT=10415862	0	2	0
+10415863	-1	-1	JT=10415863	0	2	0
+10415864	-1	-1	JT=10415864	0	2	0
+10415961	-1	-1	JT=10415961	0	2	0
+10415962	-1	-1	JT=10415962	0	2	0
+10415963	-1	-1	JT=10415963	0	2	0
+10415964	-1	-1	JT=10415964	0	2	0
+10421561	-1	-1	JT=10421561	0	2	0
+10421562	-1	-1	JT=10421562	0	2	0
+10421563	-1	-1	JT=10421563	0	2	0
+10421564	-1	-1	JT=10421564	0	2	0
+10421661	-1	-1	JT=10421661	0	2	0
+10421662	-1	-1	JT=10421662	0	2	0
+10421663	-1	-1	JT=10421663	0	2	0
+10421664	-1	-1	JT=10421664	0	2	0
+10421761	-1	-1	JT=10421761	0	2	0
+10421762	-1	-1	JT=10421762	0	2	0
+10421763	-1	-1	JT=10421763	0	2	0
+10421764	-1	-1	JT=10421764	0	2	0
+10421861	-1	-1	JT=10421861	0	2	0
+10421862	-1	-1	JT=10421862	0	2	0
+10421863	-1	-1	JT=10421863	0	2	0
+10421864	-1	-1	JT=10421864	0	2	0
+10421961	-1	-1	JT=10421961	0	2	0
+10421962	-1	-1	JT=10421962	0	2	0
+10421963	-1	-1	JT=10421963	0	2	0
+10421964	-1	-1	JT=10421964	0	2	0
+10553050	-1	-1	#c00ff00trang b¸: Tï l® bÕo kích tång #Y10%#rJT=10553050		2	0
+10553051	-1	-1	#c00ff00trang b¸: Sát thß½ng tång #Y15%#rJT=10553051		2	0
+10553052	-1	-1	#c00ff00trang b¸: 3% xác su¤t gây bÕo kích x5#rJT=10553052		2	0
+10553053	-1	-1	#c00ff00trang b¸: S¨ có c½ hµi gây phát ðµng Phong Cu°ng và Th¸ Huyªt#rJT=10553053		2	0
+10553054	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Phong Huy®t"#rJT=10553054		2	0
+10553055	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Th¤t Minh"#rJT=10553055		2	0
+10553056	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Ma Tí"#rJT=10553056		2	0
+10553057	-1	-1	#c00ff00trang b¸: Tï l® chính xác tång #Y10%#rJT=10553057		2	0
+10553058	-1	-1	#c00ff00trang b¸: Giäm sát thß½ng #Y15%#rJT=10553058		2	0
+10553059	-1	-1	#c00ff00trang b¸: Gi¾i hÕn sinh lñc tång #Y10%#rJT=10553059		2	0
+#ÖØÂ¥						
+10553100	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Th¤t Minh"#rJT=10553100		2	0
+10553101	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Phong Huy®t"#rJT=10553101		2	0
+10553102	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Ma Tí"#rJT=10553102		2	0
+10553103	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Th¤t Minh"#rJT=10553103		2	0
+10553104	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Phong Huy®t"#rJT=10553104		2	0
+10553105	-1	-1	#c00ff00trang b¸: Sau khi ðánh trúng có tï l® làm ð¯i thü #Y"Ma Tí"#rJT=10553105		2	0
+10553106	-1	-1	#c00ff00trang b¸: Tï l® chính xác tång #Y10%#rJT=10553106		2	0
+10553107	-1	-1	#c00ff00trang b¸: Có c½ hµi gây phát ðµng #YPhong Cu°ng #c00ff00và #YTh¸ Huyªt#rJT=10553107		2	0
+10553108	-1	-1	#c00ff00trang b¸: Giäm sát thß½ng #Y5%#rJT=10553108		2	0
+10553109	-1	-1	#c00ff00trang b¸: Giäm sát thß½ng #Y15%#rJT=10553109		2	0
+10553110	-1	-1	#c00ff00trang b¸: Gi¾i hÕn sinh lñc tång #Y5%#rJT=10553110		2	0
+10553111	-1	-1	#c00ff00trang b¸: Gi¾i hÕn sinh lñc tång #Y10%#rJT=10553111		2	0
+10553112	-1	-1	#c00ff00trang b¸: Tï l® bÕo kích tång #Y5%#rJT=10553112		2	0
+10553113	-1	-1	#c00ff00trang b¸: Tï l® bÕo kích tång #Y10%#rJT=10553113		2	0
+10553114	-1	-1	#c00ff00trang b¸: Sát thß½ng tång #Y10%#rJT=10553114		2	0
+10553115	-1	-1	#c00ff00trang b¸: Sát thß½ng tång #Y15%#rJT=10553115		2	0
+10553116	-1	-1	#c00ff00trang b¸: 2% xác su¤t gây bÕo kích #Yx5#rJT=10553116		2	0
+10553117	-1	-1	#c00ff00trang b¸: 3% xác su¤t gây bÕo kích #Yx5#rJT=10553117		2	0
+10553118	-1	-1	#c00ff00trang b¸: Tï l® chính xác tång #Y5%#rJT=10553118		2	0
+20101006	-1	2005	-1		2	0
+20101007	-1	2005	-1		2	0
+20101008	-1	2005	-1		2	0
+20101009	-1	2005	-1		2	0
+20101010	-1	2005	-1		2	0
+20101011	-1	2005	-1		2	0
+20101012	-1	2005	-1		2	0
+20101013	-1	2005	-1		2	0
+20101014	-1	2005	-1		2	0
+20101015	-1	2005	-1		2	0
+20101016	-1	2005	-1		2	0
+20101017	-1	2005	-1		2	0
+20101018	-1	2005	-1		2	0
+20101019	-1	2005	-1		2	0
+20101020	-1	2005	-1		2	0
+20101021	-1	2005	-1		2	0
+20101022	-1	2005	-1		2	0
+20101023	-1	2005	-1		2	0
+20101024	-1	2005	-1		2	0
+20101025	-1	2005	-1		2	0
+20101026	-1	2005	-1		2	0
+20101027	-1	2005	-1		2	0
+20101028	-1	2005	-1		2	0
+20101029	-1	2005	-1		2	0
+20101030	-1	2005	-1		2	0
+20103001	-1	2005	-1		2	0
+20103002	-1	2005	-1		2	0
+20103003	-1	2005	-1		2	0
+20103004	-1	2005	-1		2	0
+20103005	-1	2005	-1		2	0
+20103006	-1	2005	-1		2	0
+20103007	-1	2005	-1		2	0
+20103008	-1	2005	-1		2	0
+20103009	-1	2005	-1		2	0
+20103010	-1	2005	-1		2	0
+20103011	-1	2005	-1		2	0
+20103012	-1	2005	-1		2	0
+20103013	-1	2005	-1		2	0
+20103014	-1	2005	-1		2	0
+20103015	-1	2005	-1		2	0
+20103016	-1	2005	-1		2	0
+20103017	-1	2005	-1		2	0
+20103018	-1	2005	-1		2	0
+20103019	-1	2005	-1		2	0
+20103020	-1	2005	-1		2	0
+20103021	-1	2005	-1		2	0
+20103022	-1	2005	-1		2	0
+20103023	-1	2005	-1		2	0
+20103024	-1	2005	-1		2	0
+20103025	-1	2005	-1		2	0
+20103026	-1	2005	-1		2	0
+20103027	-1	2005	-1		2	0
+20103028	-1	2005	-1		2	0
+20103029	-1	2005	-1		2	0
+20103030	-1	2005	-1		2	0
+20103031	-1	2005	-1		2	0
+20103032	-1	2005	-1		2	0
+20103033	-1	2005	-1		2	0
+20103034	-1	2005	-1		2	0
+20103035	-1	2005	-1		2	0
+20103036	-1	2005	-1		2	0
+20103037	-1	2005	-1		2	0
+20103038	-1	2005	-1		2	0
+20103039	-1	2005	-1		2	0
+20103040	-1	2005	-1		2	0
+20103041	-1	2005	-1		2	0
+20103042	-1	2005	-1		2	0
+20103043	-1	2005	-1		2	0
+20103044	-1	2005	-1		2	0
+20103045	-1	2005	-1		2	0
+20103046	-1	2005	-1		2	0
+20103047	-1	2005	-1		2	0
+20103048	-1	2005	-1		2	0
+20103049	-1	2005	-1		2	0
+20103050	-1	2005	-1		2	0
+20103051	-1	2005	-1		2	0
+20103052	-1	2005	-1		2	0
+20103053	-1	2005	-1		2	0
+20103054	-1	2005	-1		2	0
+20103055	-1	2005	-1		2	0
+20103056	-1	2005	-1		2	0
+20103057	-1	2005	-1		2	0
+20103058	-1	2005	-1		2	0
+20103059	-1	2005	-1		2	0
+20103060	-1	2005	-1		2	0
+20103118	-1	2005	-1		2	0
+20103119	-1	2005	-1		2	0
+20103120	-1	2005	-1		2	0
+20103121	-1	2005	-1		2	0
+20103122	-1	2005	-1		2	0
+20103123	-1	2005	-1		2	0
+20103124	-1	2005	-1		2	0
+20103125	-1	2005	-1		2	0
+20103126	-1	2005	-1		2	0
+20103127	-1	2005	-1		2	0
+20103128	-1	2005	-1		2	0
+20103129	-1	2005	-1		2	0
+20103130	-1	2005	-1		2	0
+20103131	-1	2005	-1		2	0
+20103132	-1	2005	-1		2	0
+20103133	-1	2005	-1		2	0
+20103134	-1	2005	-1		2	0
+20103135	-1	2005	-1		2	0
+20103136	-1	2005	-1		2	0
+20103137	-1	2005	-1		2	0
+20310110	-1	2005	-1		2	0
+20310111	-1	2005	-1		2	0
+20310112	-1	2005	-1		2	0
+20310113	-1	2005	-1		2	0
+20310114	-1	2005	-1		2	0
+20310115	-1	2005	-1		2	0
+20310116	-1	2005	-1		2	0
+20310166	-1	2005	-1		2	0
+20310167	-1	2005	-1		2	0
+20310168	-1	2005	-1		2	0
+20310169	-1	2005	-1		2	0
+20310170	-1	2005	-1		2	0
+20310171	-1	2005	-1		2	0
+20310172	-1	2005	-1		2	0
+20310173	-1	2005	-1		2	0
+20310184	-1	2005	-1		2	0
+20310185	-1	2005	-1		2	0
+20310186	-1	2005	-1		2	0
+20310187	-1	2005	-1		2	0
+20310188	-1	2005	-1		2	0
+20310189	-1	2005	-1		2	0
+20310190	-1	2005	-1		2	0
+20500000	-1	2005	-1		2	0
+20500001	-1	2005	-1		2	0
+20500002	-1	2005	-1		2	0
+20500003	-1	2005	-1		2	0
+20500004	-1	2005	-1		2	0
+20500005	-1	2005	-1		2	0
+20500006	-1	2005	-1		2	0
+20500007	-1	2005	-1		2	0
+20500008	-1	2005	-1		2	0
+20501000	-1	2005	-1		2	0
+20501001	-1	2005	-1		2	0
+20501002	-1	2005	-1		2	0
+20501003	-1	2005	-1		2	0
+20501004	-1	2005	-1		2	0
+20501005	-1	2005	-1		2	0
+20501006	-1	2005	-1		2	0
+20501007	-1	2005	-1		2	0
+20501008	-1	2005	-1		2	0
+20502000	-1	2005	-1		2	0
+20502001	-1	2005	-1		2	0
+20502002	-1	2005	-1		2	0
+20502003	-1	2005	-1		2	0
+20502004	-1	2005	-1		2	0
+20502005	-1	2005	-1		2	0
+20502006	-1	2005	-1		2	0
+20502007	-1	2005	-1		2	0
+20502008	-1	2005	-1		2	0
+20502009	-1	2005	-1		2	0
+20600010	-1	2005	-1		2	0
+20600011	-1	2005	-1		2	0
+20600012	-1	2005	-1		2	0
+20600013	-1	2005	-1		2	0
+20600014	-1	2005	-1		2	0
+30000000	-1	2005	-1		2	0
+30110001	-1	2005	-1		2	0
+30110002	-1	2005	-1		2	0
+30110003	-1	2005	-1		2	0
+30110004	-1	2005	-1		2	0
+30110005	-1	2005	-1		2	0
+30110006	-1	2005	-1		2	0
+30110007	-1	2005	-1		2	0
+30110008	-1	2005	-1		2	0
+30110009	-1	2005	-1		2	0
+30110010	-1	2005	-1		2	0
+30110021	-1	2005	-1		2	0
+30110022	-1	2005	-1		2	0
+30110023	-1	2005	-1		2	0
+30110024	-1	2005	-1		2	0
+30110025	-1	2005	-1		2	0
+30110026	-1	2005	-1		2	0
+30110027	-1	2005	-1		2	0
+30110028	-1	2005	-1		2	0
+30110029	-1	2005	-1		2	0
+30110030	-1	2005	-1		2	0
+30110031	-1	2005	-1		2	0
+30110032	-1	2005	-1		2	0
+30110033	-1	2005	-1		2	0
+30110034	-1	2005	-1		2	0
+30110035	-1	2005	-1		2	0
+30110036	-1	2005	-1		2	0
+30110037	-1	2005	-1		2	0
+30110038	-1	2005	-1		2	0
+30110039	-1	2005	-1		2	0
+30110040	-1	2005	-1		2	0
+30110041	-1	2005	-1		2	0
+30110042	-1	2005	-1		2	0
+30110043	-1	2005	-1		2	0
+30110044	-1	2005	-1		2	0
+30110045	-1	2005	-1		2	0
+30110046	-1	2005	-1		2	0
+30110047	-1	2005	-1		2	0
+30110048	-1	2005	-1		2	0
+30110049	-1	2005	-1		2	0
+30110050	-1	2005	-1		2	0
+30110051	-1	2005	-1		2	0
+30110052	-1	2005	-1		2	0
+30110053	-1	2005	-1		2	0
+30110054	-1	2005	-1		2	0
+30110055	-1	2005	-1		2	0
+30110056	-1	2005	-1		2	0
+30110057	-1	2005	-1		2	0
+30110058	-1	2005	-1		2	0
+30110059	-1	2005	-1		2	0
+30110060	-1	2005	-1		2	0
+30110061	-1	2005	-1		2	0
+30110062	-1	2005	-1		2	0
+30110063	-1	2005	-1		2	0
+30110064	-1	2005	-1		2	0
+30110065	-1	2005	-1		2	0
+30110066	-1	2005	-1		2	0
+30110067	-1	2005	-1		2	0
+30110068	-1	2005	-1		2	0
+30110069	-1	2005	-1		2	0
+30110070	-1	2005	-1		2	0
+30110071	-1	2005	-1		2	0
+30110072	-1	2005	-1		2	0
+30110073	-1	2005	-1		2	0
+30110074	-1	2005	-1		2	0
+30110075	-1	2005	-1		2	0
+30110076	-1	2005	-1		2	0
+30110077	-1	2005	-1		2	0
+30110078	-1	2005	-1		2	0
+30110079	-1	2005	-1		2	0
+30110080	-1	2005	-1		2	0
+30110111	-1	2005	-1		2	0
+30110112	-1	2005	-1		2	0
+30110113	-1	2005	-1		2	0
+30110114	-1	2005	-1		2	0
+30110115	-1	2005	-1		2	0
+30110116	-1	2005	-1		2	0
+30110117	-1	2005	-1		2	0
+30110118	-1	2005	-1		2	0
+30110119	-1	2005	-1		2	0
+30110120	-1	2005	-1		2	0
+30110121	-1	2005	-1		2	0
+30110122	-1	2005	-1		2	0
+30110123	-1	2005	-1		2	0
+30110124	-1	2005	-1		2	0
+30110125	-1	2005	-1		2	0
+30110126	-1	2005	-1		2	0
+30110127	-1	2005	-1		2	0
+30110128	-1	2005	-1		2	0
+30110129	-1	2005	-1		2	0
+30110130	-1	2005	-1		2	0
+30110131	-1	2005	-1		2	0
+30110132	-1	2005	-1		2	0
+30110133	-1	2005	-1		2	0
+30110134	-1	2005	-1		2	0
+30110135	-1	2005	-1		2	0
+30110136	-1	2005	-1		2	0
+30110137	-1	2005	-1		2	0
+30110138	-1	2005	-1		2	0
+30110139	-1	2005	-1		2	0
+30110140	-1	2005	-1		2	0
+30110141	-1	2005	-1		2	0
+30110142	-1	2005	-1		2	0
+30110143	-1	2005	-1		2	0
+30110144	-1	2005	-1		2	0
+30110145	-1	2005	-1		2	0
+30110146	-1	2005	-1		2	0
+30110147	-1	2005	-1		2	0
+30110148	-1	2005	-1		2	0
+30110149	-1	2005	-1		2	0
+30110150	-1	2005	-1		2	0
+30110151	-1	2005	-1		2	0
+30110152	-1	2005	-1		2	0
+30110153	-1	2005	-1		2	0
+30110154	-1	2005	-1		2	0
+30110155	-1	2005	-1		2	0
+30110156	-1	2005	-1		2	0
+30110157	-1	2005	-1		2	0
+30110158	-1	2005	-1		2	0
+30110159	-1	2005	-1		2	0
+30110160	-1	2005	-1		2	0
+30110161	-1	2005	-1		2	0
+30110162	-1	2005	-1		2	0
+30110163	-1	2005	-1		2	0
+30110164	-1	2005	-1		2	0
+30110165	-1	2005	-1		2	0
+30110166	-1	2005	-1		2	0
+30110167	-1	2005	-1		2	0
+30110168	-1	2005	-1		2	0
+30110169	-1	2005	-1		2	0
+30110170	-1	2005	-1		2	0
+30110171	-1	2005	-1		2	0
+30110172	-1	2005	-1		2	0
+30110173	-1	2005	-1		2	0
+30110174	-1	2005	-1		2	0
+30110175	-1	2005	-1		2	0
+30110176	-1	2005	-1		2	0
+30110177	-1	2005	-1		2	0
+30110178	-1	2005	-1		2	0
+30110179	-1	2005	-1		2	0
+30110180	-1	2005	-1		2	0
+30110181	-1	2005	-1		2	0
+30110182	-1	2005	-1		2	0
+30110183	-1	2005	-1		2	0
+30110184	-1	2005	-1		2	0
+30110185	-1	2005	-1		2	0
+30110186	-1	2005	-1		2	0
+30110187	-1	2005	-1		2	0
+30110188	-1	2005	-1		2	0
+30110189	-1	2005	-1		2	0
+30110190	-1	2005	-1		2	0
+30110191	-1	2005	-1		2	0
+30110192	-1	2005	-1		2	0
+30110193	-1	2005	-1		2	0
+30110194	-1	2005	-1		2	0
+30110195	-1	2005	-1		2	0
+30110196	-1	2005	-1		2	0
+30110197	-1	2005	-1		2	0
+30110198	-1	2005	-1		2	0
+30110199	-1	2005	-1		2	0
+30110200	-1	2005	-1		2	0
+30120001	-1	2005	-1		2	0
+30120002	-1	2005	-1		2	0
+30120003	-1	2005	-1		2	0
+30120004	-1	2005	-1		2	0
+30120005	-1	2005	-1		2	0
+30120006	-1	2005	-1		2	0
+30120007	-1	2005	-1		2	0
+30120008	-1	2005	-1		2	0
+30120009	-1	2005	-1		2	0
+30120010	-1	2005	-1		2	0
+30120011	-1	2005	-1		2	0
+30120012	-1	2005	-1		2	0
+30120013	-1	2005	-1		2	0
+30120014	-1	2005	-1		2	0
+30120015	-1	2005	-1		2	0
+30120016	-1	2005	-1		2	0
+30121001	-1	2005	-1		2	0
+30121002	-1	2005	-1		2	0
+30503118	-1	2005	-1		2	0
+30504101	-1	2005	-1		2	0
+30504102	-1	2005	-1		2	0
+30504103	-1	2005	-1		2	0
+30504104	-1	2005	-1		2	0
+30504105	-1	2005	-1		2	0
+30504106	-1	2005	-1		2	0
+30505700	-1	2005	-1		2	0
+30505701	-1	2005	-1		2	0
+30505702	-1	2005	-1		2	0
+30505703	-1	2005	-1		2	0
+30505704	-1	2005	-1		2	0
+30505705	-1	2005	-1		2	0
+30505706	-1	2005	-1		2	0
+30505804	-1	2005	-1		2	0
+30505805	-1	2005	-1		2	0
+30505806	-1	2005	-1		2	0
+38000571	-1	2005	-1		2	0
+50321101	-1	2004	-1		2	0
+50321102	-1	2004	-1		2	0
+50321103	-1	2004	-1		2	0
+50321201	-1	2004	-1		2	0
+50321202	-1	2004	-1		2	0
+50321203	-1	2004	-1		2	0
+50321301	-1	2004	-1		2	0
+50321302	-1	2004	-1		2	0
+50321303	-1	2004	-1		2	0
+50321401	-1	2004	-1		2	0
+50321402	-1	2004	-1		2	0
+50321403	-1	2004	-1		2	0
+50401001	-1	2004	-1		2	0
+50401002	-1	2004	-1		2	0
+50402001	-1	2004	-1		2	0
+50402002	-1	2004	-1		2	0
+50402003	-1	2004	-1		2	0
+50402004	-1	2004	-1		2	0
+50402005	-1	2004	-1		2	0
+50402006	-1	2004	-1		2	0
+50402007	-1	2004	-1		2	0
+50402008	-1	2004	-1		2	0
+50403001	-1	2004	-1		2	0
+50404002	-1	2004	-1		2	0
+50411001	-1	2004	-1		2	0
+50411002	-1	2004	-1		2	0
+50412001	-1	2004	-1		2	0
+50412002	-1	2004	-1		2	0
+50412003	-1	2004	-1		2	0
+50412004	-1	2004	-1		2	0
+50412005	-1	2004	-1		2	0
+50412006	-1	2004	-1		2	0
+50412007	-1	2004	-1		2	0
+50412008	-1	2004	-1		2	0
+50413001	-1	2004	-1		2	0
+50413002	-1	2004	-1		2	0
+50413003	-1	2004	-1		2	0
+50413004	-1	2004	-1		2	0
+50413005	-1	2004	-1		2	0
+50413006	-1	2004	-1		2	0
+50414001	-1	2004	-1		2	0
+50421001	-1	2004	-1		2	0
+50421002	-1	2004	-1		2	0
+50421003	-1	2004	-1		2	0
+50421004	-1	2004	-1		2	0
+50431001	-1	2004	-1		2	0
+50431002	-1	2004	-1		2	0
+50431003	-1	2004	-1		2	0
+50431004	-1	2004	-1		2	0
+50431005	-1	2004	-1		2	0
+50431006	-1	2004	-1		2	0
+50431007	-1	2004	-1		2	0
+50431008	-1	2004	-1		2	0
+50431009	-1	2004	-1		2	0
+50432001	-1	2004	-1		2	0
+50432002	-1	2004	-1		2	0
+50432003	-1	2004	-1		2	0
+50432004	-1	2004	-1		2	0
+50432005	-1	2004	-1		2	0
+50432006	-1	2004	-1		2	0
+50432007	-1	2004	-1		2	0
+50432008	-1	2004	-1		2	0
+50432009	-1	2004	-1		2	0
+50433001	-1	2004	-1		2	0
+50433002	-1	2004	-1		2	0
+50433003	-1	2004	-1		2	0
+50433004	-1	2004	-1		2	0
+50433005	-1	2004	-1		2	0
+50433006	-1	2004	-1		2	0
+50433007	-1	2004	-1		2	0
+50433008	-1	2004	-1		2	0
+50433009	-1	2004	-1		2	0
+50501001	-1	2004	-1		2	0
+50501002	-1	2004	-1		2	0
+50502001	-1	2004	-1		2	0
+50502002	-1	2004	-1		2	0
+50502003	-1	2004	-1		2	0
+50502004	-1	2004	-1		2	0
+50502005	-1	2004	-1		2	0
+50502006	-1	2004	-1		2	0
+50502007	-1	2004	-1		2	0
+50502008	-1	2004	-1		2	0
+50503001	-1	2004	-1		2	0
+50504002	-1	2004	-1		2	0
+50511001	-1	2004	-1		2	0
+50511002	-1	2004	-1		2	0
+50512001	-1	2004	-1		2	0
+50512002	-1	2004	-1		2	0
+50512003	-1	2004	-1		2	0
+50512004	-1	2004	-1		2	0
+50512005	-1	2004	-1		2	0
+50512006	-1	2004	-1		2	0
+50512007	-1	2004	-1		2	0
+50512008	-1	2004	-1		2	0
+50513001	-1	2004	-1		2	0
+50513002	-1	2004	-1		2	0
+50513003	-1	2004	-1		2	0
+50513004	-1	2004	-1		2	0
+50513005	-1	2004	-1		2	0
+50513006	-1	2004	-1		2	0
+50514001	-1	2004	-1		2	0
+50521001	-1	2004	-1		2	0
+50521002	-1	2004	-1		2	0
+50521003	-1	2004	-1		2	0
+50521004	-1	2004	-1		2	0
+50601001	-1	2004	-1		2	0
+50601002	-1	2004	-1		2	0
+50602001	-1	2004	-1		2	0
+50602002	-1	2004	-1		2	0
+50602003	-1	2004	-1		2	0
+50602004	-1	2004	-1		2	0
+50602005	-1	2004	-1		2	0
+50602006	-1	2004	-1		2	0
+50602007	-1	2004	-1		2	0
+50602008	-1	2004	-1		2	0
+50603001	-1	2004	-1		2	0
+50604002	-1	2004	-1		2	0
+50611001	-1	2004	-1		2	0
+50611002	-1	2004	-1		2	0
+50612001	-1	2004	-1		2	0
+50612002	-1	2004	-1		2	0
+50612003	-1	2004	-1		2	0
+50612004	-1	2004	-1		2	0
+50612005	-1	2004	-1		2	0
+50612006	-1	2004	-1		2	0
+50612007	-1	2004	-1		2	0
+50612008	-1	2004	-1		2	0
+50613001	-1	2004	-1		2	0
+50613002	-1	2004	-1		2	0
+50613003	-1	2004	-1		2	0
+50613004	-1	2004	-1		2	0
+50613005	-1	2004	-1		2	0
+50613006	-1	2004	-1		2	0
+50614001	-1	2004	-1		2	0
+50621001	-1	2004	-1		2	0
+50621002	-1	2004	-1		2	0
+50621003	-1	2004	-1		2	0
+50621004	-1	2004	-1		2	0
+						
+##±¾ÎÄ¼þÓÉäìÏæ¹¤¾ßÓÅ»¯ Ãë´«µØÍ¼ ÏÂÔØÈº923288704						

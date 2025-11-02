@@ -1,0 +1,13 @@
+INT	INT	STRING
+index	week	info$1$
+#<0>index	Ë÷Òý	
+#<1>week	ÐÇÆÚ£¨0-6£¬ÖÜÈÕ-ÖÜÁù£©	
+#<2>info	ÏûÏ¢ÄÚÈÝ	
+#		
+0	0	#Phôm nay là ngày tào v§n, hªt hÕn trß¾c #Y24:00#P, ngß¶i ch½i tiªn hành tào v§n thu hoÕch ti«n l¶i. M¶i tìm #GLÕc Dß½ng (228,175)#Ytào v§n sÑ Tri®u Minh Thành #Pho£c là #GTô Châu (234,78)#Ytào v§n sÑ Løc Sî Tranh #P ho£c #GÐÕi Lí (54,192)#Ytào v§n sÑ Vß½ng Nhßþc Vû #Pb¡t ð¥u tào v§n.
+1	6	#Phôm nay là ngày thß½ng nhân, trong bang hµi hoàn thành thß½ng nhân nhi®m vø  ngß¶i ch½i ðÕt ðßþc  ti«n l¶i gia tång. M¶i tìm #Gbang hµi thành th¸ (149,56)#YTi«n Vi Nh¤t #Pb¡t ð¥u chÕy thß½ng.
+2	4	#PHoa S½n Lu§n Kiªm vào lúc #Y15:00#P b¡t ð¥u, m¶i các môn phái ð® tØ tìm #GTô Châu (193,138)#Y Tô Kiªm Lînh #P báo danh tham gia.
+3	0	#PHoa S½n Lu§n Kiªm vào lúc #Y15:00#P b¡t ð¥u, m¶i các môn phái ð® tØ tìm #GTô Châu (193,138)#Y Tô Kiªm Lînh #P báo danh tham gia.
+4	3	#PÐÕi Hµi Tï Võ vào lúc #Y15:35#P b¡t ð¥u, m¶i các lµ anh hùng tìm #GTô Châu (173,130)#Y Tùy Báo Minh #P báo danh tham gia.
+5	6	#PÐÕi Hµi Tï Võ vào lúc #Y15:35#P b¡t ð¥u, m¶i các lµ anh hùng tìm #GTô Châu (173,130)#Y Tùy Báo Minh #P báo danh tham gia.
+6	6	#Pbao vây ti­u tr× #Y Kính H° thüy phï ð¥u lînh #P hoÕt ðµng vào lúc #Y13:00#P b¡t ð¥u t¾i #Y22:00#P kªt thúc. Nhi®m vø c¥n nhóm #Y3 ngß¶i #P tr· lên #GKính H° (199,54)#P ch² tham gia, m²i ngß¶i tham gia c¥n #Y1 thë #w ngân bì l®nh ti­n #P.#w ngân bì l®nh ti­n #PtÕi bang hµi thành th¸ tìm #Yvõ sñ quan viên Võ ÐÕi Uy #Plînh.

@@ -1,0 +1,409 @@
+INT	INT	STRING	INT	STRING	INT	INT	INT
+INDEX	¿ÉÍ¨ÁéÉñÆ÷	¿ÉÍ¨ÁéÉñÆ÷Ãû³Æ	µÈ¼¶	²ÄÁÏÃû³Æ	²ÄÁÏ	²ÄÁÏÊýÁ¿	½ðÇ®
+1	10300006	Xích Di­m CØu Vån Ðao	86	Tø Linh ThÕch	30505818	1	30000
+2	10301000	Träm ¿u ÐoÕn S¥u Thß½ng	86	Tø Linh ThÕch	30505818	1	30000
+3	10301198	D¸ch Thiên Phá Tà Trßþng	86	Tø Linh ThÕch	30505818	1	30000
+4	10302006	Hàm Quang Lµng Änh Kiªm	86	Tø Linh ThÕch	30505818	1	30000
+5	10302008	VÕn Nh§n Long Uyên Kiªm	86	Tø Linh ThÕch	30505818	1	30000
+6	10302010	Tinh Di Vô Ngân Kiªm	86	Tø Linh ThÕch	30505818	1	30000
+7	10303000	Chuy¬n H°n Di®t Phách Câu	86	Tø Linh ThÕch	30505818	1	30000
+8	10304006	Lôi Minh Ly Höa Phiªn	86	Tø Linh ThÕch	30505818	1	30000
+9	10304008	Lôi Minh Ly Höa Phiªn	86	Tø Linh ThÕch	30505818	1	30000
+10	10305006	Toái Tình Vø Änh Hoàn	86	Tø Linh ThÕch	30505818	1	30000
+11	10305008	Thiên Tinh Di®u Dß½ng Hoàn	86	Tø Linh ThÕch	30505818	1	30000
+12	10300007	Xích Di­m CØu Vån Ðao	96	Tø Linh ThÕch	30505818	1	40000
+13	10301001	Träm ¿u ÐoÕn S¥u Thß½ng	96	Tø Linh ThÕch	30505818	1	40000
+14	10301199	D¸ch Thiên Phá Tà Trßþng	96	Tø Linh ThÕch	30505818	1	40000
+15	10302007	Hàm Quang Lµng Änh Kiªm	96	Tø Linh ThÕch	30505818	1	40000
+16	10302009	VÕn Nh§n Long Uyên Kiªm	96	Tø Linh ThÕch	30505818	1	40000
+17	10302011	Tinh Di Vô Ngân Kiªm	96	Tø Linh ThÕch	30505818	1	40000
+18	10303001	Chuy¬n H°n Di®t Phách Câu	96	Tø Linh ThÕch	30505818	1	40000
+19	10304007	Lôi Minh Ly Höa Phiªn	96	Tø Linh ThÕch	30505818	1	40000
+20	10304009	Lôi Minh Ly Höa Phiªn	96	Tø Linh ThÕch	30505818	1	40000
+21	10305007	Toái Tình Vø Änh Hoàn	96	Tø Linh ThÕch	30505818	1	40000
+22	10305009	Thiên Tinh Di®u Dß½ng Hoàn	96	Tø Linh ThÕch	30505818	1	40000
+23	10300103	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+24	10300104	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+25	10300105	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+26	10300106	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+27	10300107	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+28	10300108	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+29	10300109	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+30	10300110	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+31	10300111	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+32	10301103	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+33	10301104	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+34	10301105	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+35	10301106	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+36	10301107	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+37	10301108	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+38	10301109	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+39	10301110	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+40	10301111	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	50000
+41	10301203	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+42	10301204	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+43	10301205	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+44	10301206	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+45	10301207	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+46	10301208	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+47	10301209	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+48	10301210	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+49	10301211	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	50000
+50	10302103	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+51	10302104	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+52	10302105	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+53	10302106	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+54	10302107	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+55	10302108	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+56	10302109	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+57	10302110	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+58	10302111	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	50000
+59	10302203	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+60	10302204	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+61	10302205	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+62	10302206	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+63	10302207	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+64	10302208	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+65	10302209	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+66	10302210	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+67	10302211	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	50000
+68	10303103	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+69	10303104	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+70	10303105	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+71	10303106	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+72	10303107	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+73	10303108	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+74	10303109	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+75	10303110	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+76	10303111	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	50000
+77	10303203	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+78	10303204	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+79	10303205	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+80	10303206	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+81	10303207	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+82	10303208	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+83	10303209	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+84	10303210	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+85	10303211	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	50000
+86	10304103	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+87	10304104	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+88	10304105	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+89	10304106	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+90	10304107	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+91	10304108	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+92	10304109	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+93	10304110	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+94	10304111	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	50000
+95	10305103	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+96	10305104	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+97	10305105	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+98	10305106	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+99	10305107	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+100	10305108	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+101	10305109	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+102	10305110	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+103	10305111	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	50000
+104	10305203	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+105	10305204	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+106	10305205	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+107	10305206	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+108	10305207	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+109	10305208	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+110	10305209	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+111	10305210	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+112	10305211	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	50000
+113	10306006	Lång Tiêu Ng÷c QuÏnh Nö	86	Tø Linh ThÕch	30505818	1	50000
+114	10306007	Lång Tiêu Ng÷c QuÏnh Nö	96	Tø Linh ThÕch	30505818	1	50000
+115	10306015	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+116	10306016	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+117	10306017	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+118	10306018	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+119	10306019	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+120	10306020	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+121	10306021	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+122	10306022	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+123	10306023	ÐÕi Lß½ng T¸ch Thiên	102	Tø Linh ThÕch	30505818	1	50000
+124	10307006	Thái Hß Quy Tinh Trßþng	86	Tø Linh ThÕch	30505818	1	50000
+125	10307007	Thái Hß Quy Tinh Trßþng	96	Tø Linh ThÕch	30505818	1	50000
+126	10307015	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+127	10307016	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+128	10307017	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+129	10307018	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+130	10307019	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+131	10307020	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+132	10307021	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+133	10307022	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+134	10307023	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	50000
+135	10300413	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+136	10300414	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+137	10300415	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+138	10300416	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+139	10300417	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+140	10300418	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+141	10300419	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+142	10300420	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+143	10300421	CØu Tiêu Di®m Dß½ng	102	-1	-1	0	2880000
+144	10301426	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+145	10301427	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+146	10301428	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+147	10301429	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+148	10301430	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+149	10301431	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+150	10301432	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+151	10301433	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+152	10301434	H°ng Hoang Long Vû	102	-1	-1	0	2880000
+153	10301435	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+154	10301436	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+155	10301437	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+156	10301438	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+157	10301439	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+158	10301440	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+159	10301441	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+160	10301442	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+161	10301443	ÐÕt Ma Nh¤t Thán	102	-1	-1	0	2880000
+162	10302430	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+163	10302431	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+164	10302432	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+165	10302433	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+166	10302434	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+167	10302435	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+168	10302436	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+169	10302437	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+170	10302438	ÐÕi Di­n Thiên Huy«n	102	-1	-1	0	2880000
+171	10302439	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+172	10302440	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+173	10302441	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+174	10302442	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+175	10302443	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+176	10302444	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+177	10302445	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+178	10302446	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+179	10302447	MÕt Thª Vß½ng Quy«n	102	-1	-1	0	2880000
+180	10303422	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+181	10303423	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+182	10303424	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+183	10303425	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+184	10303426	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+185	10303427	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+186	10303428	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+187	10303429	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+188	10303430	Ö Thiên Trß¶ng Sinh	102	-1	-1	0	2880000
+189	10303431	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+190	10303432	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+191	10303433	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+192	10303434	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+193	10303435	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+194	10303436	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+195	10303437	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+196	10303438	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+197	10303439	Løc ÐÕo Hoàng Tuy«n	102	-1	-1	0	2880000
+198	10304417	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+199	10304418	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+200	10304419	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+201	10304420	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+202	10304421	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+203	10304422	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+204	10304423	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+205	10304424	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+206	10304425	Thái C± Phiêu Linh	102	-1	-1	0	2880000
+207	10305426	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+208	10305427	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+209	10305428	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+210	10305429	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+211	10305430	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+212	10305431	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+213	10305432	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+214	10305433	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+215	10305434	VÕn Thª Khô Vinh	102	-1	-1	0	2880000
+216	10305435	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+217	10305436	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+218	10305437	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+219	10305438	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+220	10305439	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+221	10305440	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+222	10305441	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+223	10305442	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+224	10305443	Vô Tß¾ng Tuy®t Tung	102	-1	-1	0	2880000
+225	10306033	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+226	10306034	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+227	10306035	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+228	10306036	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+229	10306037	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+230	10306038	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+231	10306039	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+232	10306040	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+233	10306041	Di®t Änh Thiên Tru	102	-1	-1	0	2880000
+234	10307033	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+235	10307034	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+236	10307035	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+237	10307036	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+238	10307037	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+239	10307038	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+240	10307039	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+241	10307040	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+242	10307041	Ng÷c Pháp Huy«n Khung	102	-1	-1	0	2880000
+243	10308006	Thiên Ð¸a NhÕc Ð°ng Tiêu	86	Tø Linh ThÕch	30505818	1	50000
+244	10308007	Thiên Ð¸a NhÕc Ð°ng Tiêu	96	Tø Linh ThÕch	30505818	1	50000
+245	10308015	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+246	10308016	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+247	10308017	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+248	10308018	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+249	10308019	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+250	10308020	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+251	10308021	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+252	10308022	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+253	10308023	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	50000
+254	10308033	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+255	10308034	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+256	10308035	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+257	10308036	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+258	10308037	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+259	10308038	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+260	10308039	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+261	10308040	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+262	10308041	Xuân Thu Ph°n Lµ	102	-1	-1	0	2880000
+263	10300400	Xích Di­m CØu Vån Ðao	86	Tø Linh ThÕch	30505818	1	30000
+264	10300402	Xích Di­m CØu Vån Ðao	96	Tø Linh ThÕch	30505818	1	40000
+265	10300404	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+266	10300405	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+267	10300406	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+268	10300407	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+269	10300408	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+270	10300409	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+271	10300410	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+272	10300411	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+273	10300412	ÐÕi HÕ Long Tß¾c	102	Tø Linh ThÕch	30505818	1	50000
+274	10301400	Träm ¿u ÐoÕn S¥u Thß½ng	86	Tø Linh ThÕch	30505818	1	3000
+275	10301401	D¸ch Thiên Phá Tà Trßþng	96	Tø Linh ThÕch	30505818	1	4000
+276	10301404	Träm ¿u ÐoÕn S¥u Thß½ng	86	Tø Linh ThÕch	30505818	1	3000
+277	10301405	D¸ch Thiên Phá Tà Trßþng	96	Tø Linh ThÕch	30505818	1	4000
+278	10301408	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+279	10301409	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+280	10301410	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+281	10301411	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+282	10301412	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+283	10301413	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+284	10301414	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+285	10301415	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+286	10301416	ÐÕi T¥n Phong Ðính	102	Tø Linh ThÕch	30505818	1	5000
+287	10301417	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+288	10301418	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+289	10301419	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+290	10301420	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+291	10301421	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+292	10301422	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+293	10301423	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+294	10301424	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+295	10301425	ÐÕi Ðß¶ng Côn NhÕc	102	Tø Linh ThÕch	30505818	1	5000
+296	10302400	Hàm Quang Lµng Änh Kiªm	86	Tø Linh ThÕch	30505818	1	3000
+297	10302401	VÕn Nh§n Long Uyên Kiªm	86	Tø Linh ThÕch	30505818	1	3000
+298	10302402	Tinh Di Vô Ngân Kiªm	86	Tø Linh ThÕch	30505818	1	3000
+299	10302406	Hàm Quang Lµng Änh Kiªm	96	Tø Linh ThÕch	30505818	1	4000
+300	10302407	VÕn Nh§n Long Uyên Kiªm	96	Tø Linh ThÕch	30505818	1	4000
+301	10302408	Tinh Di Vô Ngân Kiªm	96	Tø Linh ThÕch	30505818	1	4000
+302	10302412	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+303	10302413	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+304	10302414	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+305	10302415	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+306	10302416	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+307	10302417	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+308	10302418	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+309	10302419	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+310	10302420	ÐÕi Thß½ng Tr¥n Änh	102	Tø Linh ThÕch	30505818	1	5000
+311	10302421	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+312	10302422	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+313	10302423	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+314	10302424	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+315	10302425	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+316	10302426	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+317	10302427	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+318	10302428	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+319	10302429	ÐÕi Yên V§n Chß½ng	102	Tø Linh ThÕch	30505818	1	5000
+320	10303400	Chuy¬n H°n Di®t Phách Câu	86	Tø Linh ThÕch	30505818	1	3000
+321	10303402	Chuy¬n H°n Di®t Phách Câu	86	Tø Linh ThÕch	30505818	1	3000
+322	10303404	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+323	10303405	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+324	10303406	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+325	10303407	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+326	10303408	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+327	10303409	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+328	10303410	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+329	10303411	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+330	10303412	ÐÕi Chu Lam DÕ	102	Tø Linh ThÕch	30505818	1	5000
+331	10303413	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+332	10303414	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+333	10303415	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+334	10303416	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+335	10303417	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+336	10303418	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+337	10303419	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+338	10303420	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+339	10303421	ÐÕi T¤n Tinh Ngân	102	Tø Linh ThÕch	30505818	1	5000
+340	10304400	Lôi Minh Ly Höa Phiªn	86	Tø Linh ThÕch	30505818	1	3000
+341	10304401	Lôi Minh Ly Höa Phiªn	86	Tø Linh ThÕch	30505818	1	3000
+342	10304404	Lôi Minh Ly Höa Phiªn	96	Tø Linh ThÕch	30505818	1	4000
+343	10304405	Lôi Minh Ly Höa Phiªn	96	Tø Linh ThÕch	30505818	1	4000
+344	10304408	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+345	10304409	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+346	10304410	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+347	10304411	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+348	10304412	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+349	10304413	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+350	10304414	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+351	10304415	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+352	10304416	ÐÕi T¯ng Quân S¥m	102	Tø Linh ThÕch	30505818	1	5000
+353	10305400	Toái Tình Vø Änh Hoàn	86	Tø Linh ThÕch	30505818	1	3000
+354	10305401	Thiên Tinh Di®u Dß½ng Hoàn	86	Tø Linh ThÕch	30505818	1	3000
+355	10305404	Toái Tình Vø Änh Hoàn	96	Tø Linh ThÕch	30505818	1	4000
+356	10305405	Thiên Tinh Di®u Dß½ng Hoàn	96	Tø Linh ThÕch	30505818	1	4000
+357	10305408	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+358	10305409	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+359	10305410	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+360	10305411	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+361	10305412	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+362	10305413	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+363	10305414	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+364	10305415	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+365	10305416	ÐÕi Hán Ho¢ng Cß½ng	102	Tø Linh ThÕch	30505818	1	5000
+366	10305417	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+367	10305418	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+368	10305419	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+369	10305420	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+370	10305421	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+371	10305422	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+372	10305423	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+373	10305424	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+374	10305425	ÐÕi Tüy Ngßng Sß½ng	102	Tø Linh ThÕch	30505818	1	5000
+375	10306008	CØu Tiêu Ng÷c QuÏnh Nö	86	Tø Linh ThÕch	30505818	1	3000
+376	10306009	CØu Tiêu Ng÷c QuÏnh Nö	96	Tø Linh ThÕch	30505818	1	4000
+377	10306024	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+378	10306025	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+379	10306026	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+380	10306027	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+381	10306028	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+382	10306029	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+383	10306030	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+384	10306031	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+385	10306032	ÐÕi Lß½ng Bích Thiên	102	Tø Linh ThÕch	30505818	1	5000
+386	10307008	Thái Hß Quy Tinh Trßþng	86	Tø Linh ThÕch	30505818	1	3000
+387	10307009	Thái Hß Quy Tinh Trßþng	96	Tø Linh ThÕch	30505818	1	4000
+388	10307024	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+389	10307025	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+390	10307026	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+391	10307027	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+392	10307028	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+393	10307029	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+394	10307030	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+395	10307031	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+396	10307032	ÐÕi Ngøy Trß¶ng Ca	102	Tø Linh ThÕch	30505818	1	5000
+397	10308008	Thiên Ð¸a NhÕc Ð°ng Tiêu	86	Tø Linh ThÕch	30505818	1	3000
+398	10308009	Thiên Ð¸a NhÕc Ð°ng Tiêu	96	Tø Linh ThÕch	30505818	1	4000
+399	10308024	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+400	10308025	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+401	10308026	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+402	10308027	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+403	10308028	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+404	10308029	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+405	10308030	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+406	10308031	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000
+407	10308032	ÐÕi Tuy®t Chính Âm	102	Tø Linh ThÕch	30505818	1	5000

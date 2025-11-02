@@ -1,0 +1,23 @@
+;观山海NPC技能 慕容
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(521)=1){AIS_ToSkill(521);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<30&AIS_IsCanSkill(1455)=1){AIS_ToSkill(1455);AIS_SetTimes(20);AIS_SetPRI(50);};在攻击状态20%的机率释放572号技能，次数3
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<35&AIS_IsCanSkill(1458)=1){AIS_ToSkill(1458);AIS_SetTimes(30);AIS_SetPRI(45);};在攻击状态20%的机率释放572号技能，次数3
+
+
+
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

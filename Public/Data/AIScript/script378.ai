@@ -1,0 +1,25 @@
+;观山海NPC技能 唐门
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(522)=1){AIS_ToSkill(522);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<30&AIS_IsCanSkill(1463)=1){AIS_ToSkill(1463);AIS_SetTimes(5);AIS_SetPRI(40);};在攻击状态20%的机率释放572号技能，次数3
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<32&AIS_IsCanSkill(433)=1){AIS_ToSkill(433);AIS_SetTimes(10);AIS_SetPRI(41);};在攻击状态20%的机率释放572号技能，次数3
+3:if(AIS_GetAIState()=SATTACK&AIS_Rand()<40&AIS_IsCanSkill(1461)=1){AIS_ToSkill(1461);AIS_SetTimes(20);AIS_SetPRI(42);};在攻击状态20%的机率释放572号技能，次数3
+4:if(AIS_GetAIState()=SATTACK&AIS_Rand()<42&AIS_IsCanSkill(1460)=1){AIS_ToSkill(1460);AIS_SetTimes(30);AIS_SetPRI(45);};在攻击状态20%的机率释放572号技能，次数3
+5:if(AIS_GetAIState()=SATTACK&AIS_Rand()<25&AIS_IsCanSkill(1462)=1){AIS_ToSkill(1462);AIS_SetTimes(5);AIS_SetPRI(48);};在攻击状态20%的机率释放572号技能，次数3
+6:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<75&AIS_IsCanSkill(439)=1){AIS_ToSkill(439);AIS_SetTimes(1);AIS_SetPRI(50);};血少于50%时释放603号技能（群体恐惧），次数3次
+7:if(AIS_GetAIState()=SATTACK&AIS_GetHP()<30&AIS_IsCanSkill(445)=1){AIS_ToSkill(445);AIS_SetTimes(1);AIS_SetPRI(55);};血少于50%时释放603号技能（群体恐惧），次数3次
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

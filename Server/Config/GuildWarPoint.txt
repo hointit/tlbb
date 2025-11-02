@@ -1,0 +1,9 @@
+INT	INT	STRING
+ID	»ı·Ö	»ı·Ö¹æÔòËµÃ÷
+0	3	M²i l¥n giªt chªt mµt ğ¯i phß½ng thành viên ğÕt ğßşc ği¬m tích lûy 
+1	1	M²i l¥n thu th§p mµt kh¯i khoáng thÕch ğÕt ğßşc ği¬m tích lûy
+2	50	M²i l¥n phá hüy ğ¯i phß½ng mµt tòa tháp ğÕt ğßşc ği¬m tích lûy
+3	20	M²i l¥n phá huÖ ğ¯i phß½ng mµt chiªc chiªn xa ğÕt ğßşc ği¬m tích lûy
+4	200	M²i l¥n chiªm lînh mµt l¥n trung ß½ng cüa c¶ l¾n ğÕt ğßşc ği¬m tích lûy
+5	500	Phá hüy ğ¯i phß½ng cüa ğÕi bän doanh lô-c¯t ğÕt ğßşc ği¬m tích lûy
+6	10	M²i l¥n chuy¬n ğ±i mµt l¥n chiªn xa cüa thuµc tính ğÕt ğßşc ği¬m tích lûy

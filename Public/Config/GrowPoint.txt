@@ -1,0 +1,403 @@
+INT	STRING	STRING	INT	INT	STRING	INT	INT	INT
+±àºÅ	Ãû³Æ$1$	¶ÔÓ¦Ä£ÐÍ	¶ÔÓ¦Éú»î¼¼ÄÜID	¶ÔÓ¦ÈÎÎñID	TipsÄ¬ÈÏ$1$	´ò¿ªÊ±¼äÄ¬ÈÏ	½Å±¾ID	´ò¿ª¶¯»­
+1	Mö Ð°ng	²ÝÒ©¿óÊ¯/Í­¿óÊ¯.obj	7				710000	
+2	Mö Thiªt	²ÝÒ©¿óÊ¯/Ìú¿óÊ¯.obj	7				710000	
+3	Mö BÕc	²ÝÒ©¿óÊ¯/Òø¿óÊ¯.obj	7				710000	
+4	Mö Hàn Thiªt	²ÝÒ©¿óÊ¯/º®Ìú¿óÊ¯.obj	7				710000	
+5	Mö Vàng	²ÝÒ©¿óÊ¯/½ð¿óÊ¯.obj	7				710000	
+6	Mö Huy«n Thiªt	²ÝÒ©¿óÊ¯/ÐþÌú¿óÊ¯.obj	7				710000	
+7	Mö Thüy Tinh	²ÝÒ©¿óÊ¯/Ë®¾§¿óÊ¯.obj	7				710000	
+8	Mö Phï Thúy	²ÝÒ©¿óÊ¯/ôä´ä¿óÊ¯.obj	7				710000	
+9	Mö Chân Võ	²ÝÒ©¿óÊ¯/ÕæÎä¿óÊ¯.obj	7				710000	
+10	Mö Long Huyªt	²ÝÒ©¿óÊ¯/ÁúÑª¿óÊ¯.obj	7				710000	
+11	Mö Phßþng Huyªt	²ÝÒ©¿óÊ¯/·ïÑª¿óÊ¯.obj	7				710000	
+12	Næ Oa ThÕch	²ÝÒ©¿óÊ¯/Å®æ´Ê¯.obj	7				710000	
+13	Côn S½n Mö Ng÷c	²ÝÒ©¿óÊ¯/À¥É½¿óÓñ.obj	7				710000	
+14	Chúng Sinh Khoáng ThÕch	²ÝÒ©¿óÊ¯/ÖÚÉú¿óÊ¯.obj	7				710000	
+15	Mö Chân Võ	²ÝÒ©¿óÊ¯/ÕæÎä¿óÊ¯.obj	7				710000	
+16	Mö Long Huyªt	²ÝÒ©¿óÊ¯/ÁúÑª¿óÊ¯.obj	7				710000	
+31	Tr°ng Tr÷t Bài	0ÎïÆ·/Ìú»Ï×Ó.mesh	11				711003	
+32	Ti¬u MÕch	0¹àÄ¾/Ð¡¹à1.mesh	-1				711004	
+33	Ti¬u MÕch Thøc	0¹àÄ¾/´ó¹à1.mesh	11				711005	
+34	Xu¤t QuÖ Thüy Hang	0ÎïÆ·/Ë®¸×1.mesh	12				713000	
+35	B¥y Cá	Ð¡¶¯Îï/ÓãÈº02.mesh	10				712000	
+36	Tàng Bäo Ði¬m	0ÎïÆ·/Ë®¸×1.mesh	13				713000	
+49	BÕch Lang ÐÕi Vß½ng Bäo Rß½ng	0ÎïÆ·/ïÚÏä.mesh	26				715000	
+50	Phong Hoä Ðài	0ÎïÆ·/ïÚÏä.mesh	26				715001	
+51	Løc Ph¦m Hi®p Nhân Sâm	³¤°×É½/ÈË²Î2.mesh	26				715002	
+93	Cüi LØa Phân Tán	Ê¦ÃÅÈÎÎñ/Ä¾²ñ.obj	26				715007	
+94	Cái N¤m Phân Tán	Ê¦ÃÅÈÎÎñ/Ä¢¹½.obj	26				715008	
+95	Quä Thông Phân Tán	Ê¦ÃÅÈÎÎñ/ËÉ¹û.obj	26				715009	
+96	Trång Tròn	Ê¦ÃÅÈÎÎñ/ÂúÔÂ.obj	26				715003	
+97	Nhãn Nhân M¸	Ê¦ÃÅÈÎÎñ/ÑÛ¶ùÃÄ.obj	26				715004	
+98	H°ng Trang T¯ Khöa	Ê¦ÃÅÈÎÎñ/ºì×±ËØ¹ü.obj	26				715005	
+99	Träo Phá MÛ Nhân Ki¬m	0ÎïÆ·/ÏÉÁ«×Ó.mesh	26				715006	
+101	BÕch Anh	²ÝÒ©¿óÊ¯/ºì»¨.obj	8				710000	
+102	B° Hoàng	²ÝÒ©¿óÊ¯/ÇàÒ¶.obj	8				710000	
+103	Xuyên B¯i	²ÝÒ©¿óÊ¯/´¨±´.obj	8				710000	
+104	Nguyên H°	²ÝÒ©¿óÊ¯/Ôªºú.obj	8				710000	
+105	Cây S½n Trà	²ÝÒ©¿óÊ¯/èÁèË.obj	8				710000	
+106	Cam Thäo	²ÝÒ©¿óÊ¯/¸Ê²Ý.obj	8				710000	
+107	Kim Ngân Hoa	²ÝÒ©¿óÊ¯/èÛè½×Ó.obj	8				710000	
+108	Hoàng C¥m	²ÝÒ©¿óÊ¯/üSÜË.obj	8				710000	
+109	C¦u KÖ	²ÝÒ©¿óÊ¯/èÛè½×Ó.obj	8				710000	
+110	Tr¥m Hß½ng	²ÝÒ©¿óÊ¯/èÁèË.obj	8				710000	
+111	Ð² Tr÷ng	²ÝÒ©¿óÊ¯/¶ÅÖÙ.obj	8				710000	
+112	Thß½ng Thu§t	²ÝÒ©¿óÊ¯/²ÔÊõ.obj	8				710000	
+113	Phøc Linh	²ÝÒ©¿óÊ¯/ÜòÜß.obj	8				710000	
+114	Phòng Phong	²ÝÒ©¿óÊ¯/·À·ç.obj	8				710000	
+115	Hß½ng Nhu	²ÝÒ©¿óÊ¯/ÏãÞ¸.obj	8				710000	
+116	Hoàng Liên	²ÝÒ©¿óÊ¯/Ôªºú.obj	8				710000	
+117	Ðß½ng Quy	²ÝÒ©¿óÊ¯/ÇàÒ¶.obj	8				710000	
+118	Quª Tâm	²ÝÒ©¿óÊ¯/Ë«»¨.obj	8				710000	
+119	Hß½ng Phø	²ÝÒ©¿óÊ¯/Î¦×Ó.obj	8				710000	
+120	Ho¡c Hß½ng	²ÝÒ©¿óÊ¯/²ÔÊõ.obj	8				710000	
+121	H°i Th¥n Thäo	²ÝÒ©¿óÊ¯/ÏãÞ¸.obj	8				710000	
+122	Thü Ô	²ÝÒ©¿óÊ¯/Ôªºú.obj	8				710000	
+123	Ðông Trùng HÕ Thäo	²ÝÒ©¿óÊ¯/ºì»¨.obj	8				710000	
+124	Long QuÏ TØ	²ÝÒ©¿óÊ¯/üSÜË.obj	8				710000	
+125	Tßþng B¯i	²ÝÒ©¿óÊ¯/èÁèË.obj	8				710000	
+126	Nhân Sâm	²ÝÒ©¿óÊ¯/´¨±´.obj	8				710000	
+127	Linh Chi	²ÝÒ©¿óÊ¯/·À·ç.obj	8				710000	
+128	Tuân Thäo	²ÝÒ©¿óÊ¯/ÜòÜß.obj	8				710000	
+129	HÕt Sen	²ÝÒ©¿óÊ¯/¸Ê²Ý.obj	8				710000	
+130	Khô Mµc Xuân	²ÝÒ©¿óÊ¯/èÛè½×Ó.obj	8				710000	
+201	Thäo Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+202	Cá Trích	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+203	Liên Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+204	Bình Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+205	Thi®n Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+206	H¡c Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+207	Ð¤u Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+208	Xß½ng Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+209	Ngân Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+210	Khuê Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+211	C¯t Thi®t Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+212	Løc Tuyªn Ngß	Ð¡¶¯Îï/ÓãÈº03.model	9				712000	
+213	Thanh Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+214	Ti­n Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+215	Lß Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+216	Bi¬n Ð¥u Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+217	Du Lñc Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+218	Thu Ðao Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+219	Toa Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+220	Quang B¯i Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+221	Câu Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+222	Bãi Kì Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+223	Trân Châu Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+224	Vån Xß½ng Ngß	Ð¡¶¯Îï/ÓãÈº04.model	9				712000	
+225	Thäo Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+226	Cá Trích	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+227	Liên Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+228	Bình Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+229	Thi®n Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+230	H¡c Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+231	Ð¤u Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+232	Xß½ng Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+233	Ngân Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+234	Khuê Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+235	C¯t Thi®t Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+236	Løc Tuyªn Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+237	Thanh Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+238	Ti­n Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+239	Lß Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+240	Bi¬n Ð¥u Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+241	Du Lñc Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+242	Thu Ðao Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+243	Toa Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+244	Quang B¯i Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+245	Câu Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+246	Bãi Kì Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+247	Trân Châu Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+248	Vån Xß½ng Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+249	Yên Chi Ngß	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+250	Th¤t Tinh Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+251	Trß¶ng Vân Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+252	Ða KÏ Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+253	Ki«u Chüy H°ng BÕch	Ð¡¶¯Îï/ÓãÈº02.model	9				712000	
+254	Thu BÕch Khuê	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+255	Ði®p Kì Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+256	Vån Diêu Ngß	Ð¡¶¯Îï/ÓãÈº01.model	9				712000	
+501	Täo Sän Ti¬u MÕch ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+502	Täo Sän Ti¬u MÕch ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+503	Täo Sän Ti¬u MÕch	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+504	Täo Sän ÐÕi M­ ( Cây Non )	ÖÖÖ²/´óÃ×Ð¡.mesh	-1				711000	
+505	Täo Sän ÐÕi M­ ( Ðang Sinh Trß·ng )	ÖÖÖ²/´óÃ×ÖÐ.mesh	-1				711001	
+506	Täo Sän ÐÕi M­	ÖÖÖ²/´óÃ×´ó.mesh	10				711002	
+507	Täo Sän Cây Ngô ( Cây Non )	ÖÖÖ²/ÖÖÖ²ÓñÃ×Ð¡.mesh	-1				711000	
+508	Täo Sän Cây Ngô ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÖÖÖ²ÓñÃ×ÖÐ.mesh	-1				711001	
+509	Täo Sän Cây Ngô	ÖÖÖ²/ÖÖÖ²ÓñÃ×´ó.mesh	10				711002	
+510	Täo Sän Hoa Sinh ( Cây Non )	ÖÖÖ²/»¨ÉúÐ¡.mesh	-1				711000	
+511	Täo Sän Hoa Sinh ( Ðang Sinh Trß·ng )	ÖÖÖ²/»¨ÉúÖÐ.mesh	-1				711001	
+512	Täo Sän Hoa Sinh	ÖÖÖ²/»¨Éú´ó.mesh	10				711002	
+513	Täo Sän Khoai Lang ( Cây Non )	ÖÖÖ²/ºìÊíÐ¡.mesh	-1				711000	
+514	Täo Sän Khoai Lang ( Ðang Sinh Trß·ng )	ÖÖÖ²/ºìÊíÖÐ.mesh	-1				711001	
+515	Täo Sän Khoai Lang	ÖÖÖ²/ºìÊí´ó.mesh	10				711002	
+516	Täo Sän Cao Lß½ng ( Cây Non )	ÖÖÖ²/¸ßÁ»Ð¡.mesh	-1				711000	
+517	Täo Sän Cao Lß½ng ( Ðang Sinh Trß·ng )	ÖÖÖ²/¸ßÁ»ÖÐ.mesh	-1				711001	
+518	Täo Sän Cao Lß½ng	ÖÖÖ²/¸ßÁ»´ó.mesh	10				711002	
+519	Täo Sän Chi Ma ( Cây Non )	ÖÖÖ²/Ö¥ÂéÐ¡.mesh	-1				711000	
+520	Täo Sän Chi Ma ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ö¥ÂéÖÐ.mesh	-1				711001	
+521	Täo Sän Chi Ma	ÖÖÖ²/Ö¥Âé´ó.mesh	10				711002	
+522	Täo Sän Ð§u Xanh ( Cây Non )	ÖÖÖ²/ÂÌ¶¹Ð¡.mesh	-1				711000	
+523	Täo Sän Ð§u Xanh ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÂÌ¶¹ÖÐ.mesh	-1				711001	
+524	Täo Sän Ð§u Xanh	ÖÖÖ²/ÂÌ¶¹´ó.mesh	10				711002	
+525	Täo Sän Ð§u Tß½ng ( Cây Non )	ÖÖÖ²/»Æ¶¹Ð¡.mesh	-1				711000	
+526	Täo Sän Ð§u Tß½ng ( Ðang Sinh Trß·ng )	ÖÖÖ²/»Æ¶¹ÖÐ.mesh	-1				711001	
+527	Täo Sän Ð§u Tß½ng	ÖÖÖ²/»Æ¶¹´ó.mesh	10				711002	
+528	Täo Sän Ð§u T¢m ( Cây Non )	ÖÖÖ²/²Ï¶¹Ð¡.mesh	-1				711000	
+529	Täo Sän Ð§u T¢m ( Ðang Sinh Trß·ng )	ÖÖÖ²/²Ï¶¹ÖÐ.mesh	-1				711001	
+530	Täo Sän Ð§u T¢m	ÖÖÖ²/²Ï¶¹´ó.mesh	10				711002	
+531	Täo Sän Cây Khoai Tây ( Cây Non )	ÖÖÖ²/ÍÁ¶¹Ð¡.mesh	-1				711000	
+532	Täo Sän Cây Khoai Tây ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÍÁ¶¹ÖÐ.mesh	-1				711001	
+533	Täo Sän Cây Khoai Tây	ÖÖÖ²/ÍÁ¶¹´ó.mesh	10				711002	
+534	Täo Sän Khoai S÷ ( Cây Non )	ÖÖÖ²/ÓóÍ·Ð¡.mesh	-1				711000	
+535	Täo Sän Khoai S÷ ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÓóÍ·ÖÐ.mesh	-1				711001	
+536	Täo Sän Khoai S÷	ÖÖÖ²/ÓóÍ·´ó.mesh	10				711002	
+537	Täo Sän Ma ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+538	Täo Sän Ma ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+539	Täo Sän Ma	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+540	Täo Sän Miên ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+541	Täo Sän Miên ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+542	Täo Sän Miên	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+543	Täo Sän Trù ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+544	Täo Sän Trù ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+545	Täo Sän Trù	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+546	Täo Sän BÕch ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+547	Täo Sän BÕch ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+548	Täo Sän BÕch	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+549	Täo Sän Quyên ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+550	Täo Sän Quyên ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+551	Täo Sän Quyên	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+552	Täo Sän Ti ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+553	Täo Sän Ti ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+554	Täo Sän Ti	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+555	Täo Sän ÐoÕn ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+556	Täo Sän ÐoÕn ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+557	Täo Sän ÐoÕn	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+558	Täo Sän Lång ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+559	Täo Sän Lång ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+560	Täo Sän Lång	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+561	Täo Sän La ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+562	Täo Sän La ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+563	Täo Sän La	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+564	Täo Sän Nhung ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+565	Täo Sän Nhung ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+566	Täo Sän Nhung	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+567	Täo Sän Sa ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+568	Täo Sän Sa ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+569	Täo Sän Sa	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+570	Täo Sän C¦m ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+571	Täo Sän C¦m ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+572	Täo Sän C¦m	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+573	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712501	
+574	Ti¬u Thanh Xà	ÈÎÎñÉß1.obj	26				715010	
+575	Ti¬u BÕch Xà	ÈÎÎñÉß2.obj	26				715011	
+576	Ti¬u H°ng Xà	ÈÎÎñÉß3.obj	26				715012	
+577	T¯ng Quân Ký Hi®u	Ê¦ÃÅÈÎÎñ/Ïä.obj	26				715013	
+578	Ba Tß Ký Hi®u	Ê¦ÃÅÈÎÎñ/Æ¿×Ó4.obj	26				715014	
+579	Liêu Qu¯c Ký Hi®u	Ê¦ÃÅÈÎÎñ/Ã×¿ð.obj	26				715015	
+580	Võ Ðang Linh Chi	Ê¦ÃÅÈÎÎñ/ÁéÖ¥.obj	26				715016	
+581	Võ Ðang Thü Ô	Ê¦ÃÅÈÎÎñ/ºÎÊ×ÎÚ.obj	26				715017	
+582	Võ Ðang Nhân Sâm	Ê¦ÃÅÈÎÎñ/ÈË²Î2.obj	26				715018	
+583	Tiêu Dao Mµc Chª Linh Ki®n	Ê¦ÃÅÈÎÎñ/¿þÀÜÖÐÑëÄ£×é.obj	26				715019	
+584	Tiêu Dao ThÕch Chª Linh Ki®n	Ê¦ÃÅÈÎÎñ/¿þÀÜÊý¾Ý´æ´¢Æ÷.obj	26				715020	
+585	Tiêu Dao Ð°ng Chª Linh Ki®n	Ê¦ÃÅÈÎÎñ/¿þÀÜ´ÅÅÌÇý¶¯Æ÷.obj	26				715021	
+586	Ti¬u Hoàng H¥u	ÈÎÎñºï×Ó1.obj	26				715022	
+587	Ti¬u H¡c H¥u	ÈÎÎñºï×Ó2.obj	26				715023	
+588	Ti¬u BÕch H¥u	ÈÎÎñºï×Ó3.obj	26				715024	
+589	Ðµc Ngô Công	ÈÎÎñòÚò¼.obj	26				715025	
+590	Ðµc Thi«m T×	ÈÎÎñó¸òÜ.obj	26				715026	
+591	Ðµc Tri Chu	ÈÎÎñÖ©Öë.obj	26				715027	
+592	Nho Khô	Ê¦ÃÅÈÎÎñ/ÆÏÌÑ¸É.obj	26				715028	
+593	Tuyªt Liên Hoa	Ê¦ÃÅÈÎÎñ/Ñ©Á«»¨.obj	26				715029	
+594	Dßa Cáp M§t	Ê¦ÃÅÈÎÎñ/¹þÃÜ¹Ï.obj	26				715030	
+595	Bäo Rß½ng	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				715031	
+596	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712502	
+597	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712503	
+598	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712504	
+599	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712505	
+600	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712506	
+601	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712507	
+602	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712508	
+603	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712509	
+604	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712510	
+605	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712511	
+606	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712512	
+607	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712513	
+608	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712514	
+609	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712515	
+610	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712516	
+611	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712517	
+612	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712518	
+613	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712519	
+614	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712520	
+615	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712521	
+616	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712522	
+617	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712523	
+618	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712524	
+619	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712525	
+620	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712528	
+621	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712529	
+622	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712530	
+623	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712531	
+624	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712532	
+625	Bäo V§t Phân Tán	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				712533	
+701	Vãn Sän Ti¬u MÕch ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+702	Vãn Sän Ti¬u MÕch ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+703	Vãn Sän Ti¬u MÕch	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+704	Vãn Sän ÐÕi M­ ( Cây Non )	ÖÖÖ²/´óÃ×Ð¡.mesh	-1				711000	
+705	Vãn Sän ÐÕi M­ ( Ðang Sinh Trß·ng )	ÖÖÖ²/´óÃ×ÖÐ.mesh	-1				711001	
+706	Vãn Sän ÐÕi M­	ÖÖÖ²/´óÃ×´ó.mesh	10				711002	
+707	Vãn Sän Cây Ngô ( Cây Non )	ÖÖÖ²/ÖÖÖ²ÓñÃ×Ð¡.mesh	-1				711000	
+708	Vãn Sän Cây Ngô ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÖÖÖ²ÓñÃ×ÖÐ.mesh	-1				711001	
+709	Vãn Sän Cây Ngô	ÖÖÖ²/ÖÖÖ²ÓñÃ×´ó.mesh	10				711002	
+710	Vãn Sän Hoa Sinh ( Cây Non )	ÖÖÖ²/»¨ÉúÐ¡.mesh	-1				711000	
+711	Vãn Sän Hoa Sinh ( Ðang Sinh Trß·ng )	ÖÖÖ²/»¨ÉúÖÐ.mesh	-1				711001	
+712	Vãn Sän Hoa Sinh	ÖÖÖ²/»¨Éú´ó.mesh	10				711002	
+713	Vãn Sän Khoai Lang ( Cây Non )	ÖÖÖ²/ºìÊíÐ¡.mesh	-1				711000	
+714	Vãn Sän Khoai Lang ( Ðang Sinh Trß·ng )	ÖÖÖ²/ºìÊíÖÐ.mesh	-1				711001	
+715	Vãn Sän Khoai Lang	ÖÖÖ²/ºìÊí´ó.mesh	10				711002	
+716	Vãn Sän Cao Lß½ng ( Cây Non )	ÖÖÖ²/¸ßÁ»Ð¡.mesh	-1				711000	
+717	Vãn Sän Cao Lß½ng ( Ðang Sinh Trß·ng )	ÖÖÖ²/¸ßÁ»ÖÐ.mesh	-1				711001	
+718	Vãn Sän Cao Lß½ng	ÖÖÖ²/¸ßÁ»´ó.mesh	10				711002	
+719	Vãn Sän Chi Ma ( Cây Non )	ÖÖÖ²/Ö¥ÂéÐ¡.mesh	-1				711000	
+720	Vãn Sän Chi Ma ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ö¥ÂéÖÐ.mesh	-1				711001	
+721	Vãn Sän Chi Ma	ÖÖÖ²/Ö¥Âé´ó.mesh	10				711002	
+722	Vãn Sän Ð§u Xanh ( Cây Non )	ÖÖÖ²/ÂÌ¶¹Ð¡.mesh	-1				711000	
+723	Vãn Sän Ð§u Xanh ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÂÌ¶¹ÖÐ.mesh	-1				711001	
+724	Vãn Sän Ð§u Xanh	ÖÖÖ²/ÂÌ¶¹´ó.mesh	10				711002	
+725	Vãn Sän Ð§u Tß½ng ( Cây Non )	ÖÖÖ²/»Æ¶¹Ð¡.mesh	-1				711000	
+726	Vãn Sän Ð§u Tß½ng ( Ðang Sinh Trß·ng )	ÖÖÖ²/»Æ¶¹ÖÐ.mesh	-1				711001	
+727	Vãn Sän Ð§u Tß½ng	ÖÖÖ²/»Æ¶¹´ó.mesh	10				711002	
+728	Vãn Sän Ð§u T¢m ( Cây Non )	ÖÖÖ²/²Ï¶¹Ð¡.mesh	-1				711000	
+729	Vãn Sän Ð§u T¢m ( Ðang Sinh Trß·ng )	ÖÖÖ²/²Ï¶¹ÖÐ.mesh	-1				711001	
+730	Vãn Sän Ð§u T¢m	ÖÖÖ²/²Ï¶¹´ó.mesh	10				711002	
+731	Vãn Sän Cây Khoai Tây ( Cây Non )	ÖÖÖ²/ÍÁ¶¹Ð¡.mesh	-1				711000	
+732	Vãn Sän Cây Khoai Tây ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÍÁ¶¹ÖÐ.mesh	-1				711001	
+733	Vãn Sän Cây Khoai Tây	ÖÖÖ²/ÍÁ¶¹´ó.mesh	10				711002	
+734	Vãn Sän Khoai S÷ ( Cây Non )	ÖÖÖ²/ÓóÍ·Ð¡.mesh	-1				711000	
+735	Vãn Sän Khoai S÷ ( Ðang Sinh Trß·ng )	ÖÖÖ²/ÓóÍ·ÖÐ.mesh	-1				711001	
+736	Vãn Sän Khoai S÷	ÖÖÖ²/ÓóÍ·´ó.mesh	10				711002	
+737	Vãn Sän Ma ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+738	Vãn Sän Ma ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+739	Vãn Sän Ma	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+740	Vãn Sän Miên ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+741	Vãn Sän Miên ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+742	Vãn Sän Miên	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+743	Vãn Sän Trù ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+744	Vãn Sän Trù ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+745	Vãn Sän Trù	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+746	Vãn Sän BÕch ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+747	Vãn Sän BÕch ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+748	Vãn Sän BÕch	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+749	Vãn Sän Quyên ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+750	Vãn Sän Quyên ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+751	Vãn Sän Quyên	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+752	Vãn Sän Ti ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+753	Vãn Sän Ti ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+754	Vãn Sän Ti	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+755	Vãn Sän ÐoÕn ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+756	Vãn Sän ÐoÕn ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+757	Vãn Sän ÐoÕn	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+758	Vãn Sän Lång ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+759	Vãn Sän Lång ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+760	Vãn Sän Lång	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+761	Vãn Sän La ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+762	Vãn Sän La ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+763	Vãn Sän La	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+764	Vãn Sän Nhung ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+765	Vãn Sän Nhung ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+766	Vãn Sän Nhung	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+767	Vãn Sän Sa ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+768	Vãn Sän Sa ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+769	Vãn Sän Sa	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+770	Vãn Sän C¦m ( Cây Non )	ÖÖÖ²/Ð¡ÂóÐ¡.mesh	-1				711000	
+771	Vãn Sän C¦m ( Ðang Sinh Trß·ng )	ÖÖÖ²/Ð¡ÂóÖÐ.mesh	-1				711001	
+772	Vãn Sän C¦m	ÖÖÖ²/Ð¡Âó´ó.mesh	10				711002	
+773	S½ C¤p K©o M×ng	Ï²°ü/ÆÕÍ¨Ï²°ü.mesh	26				712526	
+774	Cao C¤p K©o M×ng	Ï²°ü/¸ß¼¶Ï²°ü.mesh	26				712526	
+775	Hào Hoa K©o M×ng	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26				712526	
+776	Kính H° Thiên Niên Thäo	²ÝÒ©¿óÊ¯/ÏÉµ¤ÁéÒ©.obj	26				710531	
+777	HuÏnh Höa Trùng	²ÝÒ©¿óÊ¯/Ó©»ð³æ.obj	26				712527	
+778	Ð¯ng Tuyªt	0ÎïÆ·/npcÑ©¶Ñ.obj	26				712526	
+779	Giáng Sinh Bäo Rß½ng	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26				712526	
+780	Niên Thú Bäo Rß½ng	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26				50052	
+781	Niên Thú Bäo Rß½ng	Ï²°ü/¸ß¼¶Ï²°ü.mesh	26				50055	
+782	Ðèn Kh±ng Minh	²ÝÒ©¿óÊ¯/¿×Ã÷µÆ1.obj	26				808085	
+783	Ðèn Kh±ng Minh	²ÝÒ©¿óÊ¯/¿×Ã÷µÆ2.obj	26				808085	
+784	Ðèn Kh±ng Minh	²ÝÒ©¿óÊ¯/¿×Ã÷µÆ3.obj	26				808085	
+785	Hß½ng Huân	²ÝÒ©¿óÊ¯/ÏãÞ¸.obj	8				710000	
+786	S½n Chi	²ÝÒ©¿óÊ¯/Î¦×Ó.obj	8				710000	
+787	Song Hoa	²ÝÒ©¿óÊ¯/Ë«»¨.obj	8				710000	
+788	Thanh Hi®p	²ÝÒ©¿óÊ¯/ÇàÒ¶.obj	8				710000	
+789	Hoa H°ng	²ÝÒ©¿óÊ¯/ºì»¨.obj	8				710000	
+790	Sài Bích Khoáng ThÕch	²ÝÒ©¿óÊ¯/Üë±Ì¿óÊ¯.obj	7				710000	
+791	L¸ch ThÕch	²ÝÒ©¿óÊ¯/¹â»¬µÄÊ¯Í·.obj	50				712534	
+792	NhÕn Linh	²ÝÒ©¿óÊ¯/´óÑãÓðÃ«.obj	50				712534	
+793	Th¤t Hi®p Liên	²ÝÒ©¿óÊ¯/ÆßÒ¶Á«.obj	50				712534	
+794	BÕch H± ThÕch	²ÝÒ©¿óÊ¯/kvk°×»¢Ê¯.obj	51				710016	
+795	Bàn C± ThÕch	²ÝÒ©¿óÊ¯/kvkÅ®æ´Ê¯.obj	51				710019	
+796	Ð¯ng Phï Thúy	npcôä´ä¶Ñ20140609.obj	51				890842	
+797	Ð¯ng Mã Não	npcÂêè§¶Ñ20140609.obj	51				890842	
+798	Ð¯ng Thüy Tinh	npcË®¾§¶Ñ20140609.obj	51				890842	
+799	HÑa Nguy®n L­ Bao	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26			10000	712526	
+800	Ch§u Hoa Quý Hiªm	0ÎïÆ·/npc20091111ÜÔÀò»¨Åè.obj	26				716000	
+801	Hoa Bách Hþp	0ÎïÆ·/npc20091111ÜÔÀò»¨.obj	26				716001	
+802	Linh Ng÷c Mö MÕch	²ÝÒ©¿óÊ¯/npcÁéÓñ¿óÊ¯20091124.obj	7				712535	
+803	Khôi Giáp Phân Tán	Ê¦ÃÅÈÎÎñ/npcÉ¢ÂäµÄîø¼×100113.obj	26				715032	
+804	Cái Khiên Phân Tán	Ê¦ÃÅÈÎÎñ/npcÉ¢ÂäµÄ¶ÜÅÆ100113.obj	26				715033	
+805	Binh Khí Phân Tán	Ê¦ÃÅÈÎÎñ/npcÉ¢ÂäµÄ±øÆ÷100113.obj	26				715034	
+806	Bäo Rß½ng	Ê¦ÃÅÈÎÎñ/°×ÑÕÉ«±¦Ïä.obj	26				712501	
+807	Chúc Phúc L­ HÕp	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26				712526	
+808	Dßa H¤u Xan HÕp	Ï²°ü/ºÀ»ªÏ²°ü.mesh	26				712526	
+809	Ð¯ng Tuyªt	0ÎïÆ·/npcÑ©¶Ñ.obj	26				889270	
+810	Th¤t Thäi Huy«n Tinh	²ÝÒ©¿óÊ¯/npcÆß²ÊË®¾§¸»¿ó20110805.obj	54				889427	
+811	Th¤t Thäi Huy«n Tinh	²ÝÒ©¿óÊ¯/npcÆß²ÊË®¾§¿óÊ¯20110805.obj	54				889428	
+812	Tân LÕc Dß½ng Tu¥n Du Bäo Rß½ng	Ê¦ÃÅÈÎÎñ/±¦Ïä.mesh	26				46003	
+813	Long Tiên Thäo	²ÝÒ©¿óÊ¯/Áúµ¨²Ý110224.obj	8				710500	
+814	Vân Giang Lß	²ÝÒ©¿óÊ¯/npcµöÓãµã01.obj	9				710500	
+815	Mö Phßþng Huyªt ( Ki¬m Tra ChÑc Nång )	²ÝÒ©¿óÊ¯/·ïÑª¿óÊ¯.obj	7				710500	
+816	Th¤t Thäi Huy«n Tinh	²ÝÒ©¿óÊ¯/npcÆß²ÊË®¾§¿óÊ¯20110805.obj	54				889428	
+817	Th¤t Thäi Huy«n Tinh	²ÝÒ©¿óÊ¯/npcÆß²ÊË®¾§¿óÊ¯20110805.obj	54				889428	
+818	Vinh Thäo	²ÝÒ©¿óÊ¯/ÏÄ¹½²Ý110224.obj	8				710500	
+819	Dao Thäo	²ÝÒ©¿óÊ¯/½ðÇ®²Ý110224.obj	8				710500	
+820	Thanh Giang Ngß	²ÝÒ©¿óÊ¯/npcµöÓãµã02.obj	9				710500	
+821	Lß½n	²ÝÒ©¿óÊ¯/npcµöÓãµã03.obj	9				710500	
+822	Mµc Vß½ng Tri Chu	Ê¦ÃÅÈÎÎñ_É½Öë1.obj	55				715040	
+823	Tàn Phá Cüa Mµc Nhân	Ê¦ÃÅÈÎÎñ_ÒÅÆúÄ¾ÈË.obj	55				715035	
+824	Ác Viên Té Xïu	Ê¦ÃÅÈÎÎñ_ÊñµÀºÚÔ³.obj	55				715039	
+825	Tích Tø Tâm Ma	Ê¦ÃÅÈÎÎñ_¾µºþ»¨Ñý.obj	55				715038	
+826	Yêu Ma Khôi L²i	Ê¦ÃÅÈÎÎñ_ÒÅÆúÍ­ÈË.obj	55				715041	
+827	Ð¸nh Trø Cüa Tuyªt Quái	Ê¦ÃÅÈÎÎñ_Ñ©ÈË.obj	55				715042	
+828	Hoa ThÕch Khôi L²i	Ê¦ÃÅÈÎÎñ_Ê¯ÈË.obj	55				715043	
+829	Than Khóc Cüa Næ T£c	Ê¦ÃÅÈÎÎñ_npc¹Ö¹ÃËÕÃÅÅÉÇá¹¦·ÉÔô20091229.obj	55				715044	
+830	Thâu TØu Cüa H¥u TØ	Ê¦ÃÅÈÎÎñ_¸ßÉ½°×Ô³.obj	55				715037	
+831	M§t Thám Té Xïu	Ê¦ÃÅÈÎÎñ_ÇØ¼ÒÕ¯Ì½×Ó.obj	55				715036	
+832	Ngäi CÑu	0ÎïÆ·/°¬Ýï.obj	26				889878	
+833	Vân Ch§m Linh	Ê¦ÃÅÈÎÎñ/ÔÆº×Ïè.obj	26				715046	
+834	Thanh Ð°ng	Ê¦ÃÅÈÎÎñ/ÇàÍ­.obj	26				715045	
+835	Hàn Tuyªt Rèn ThÕch	Ê¦ÃÅÈÎÎñ/º®Ñ©¶ÍÊ¯.obj	26				715047	
+836	Tu Hành Khôi L²i	Ê¦ÃÅÈÎÎñ/NPC¶×ÏÂµÄÌÆÃÅÐÞÐÐ¿þÀÜ130701.obj	55				715048	
+837	Dong Thi Thäo	0¹àÄ¾/npcÈÜÊ¬²Ý20130917.obj	26				890319	
+838	DßÞng Tâm Thäo	²ÝÒ©¿óÊ¯/npcÑøÐÄ²Ý20130917.obj	26				890246	
+839	Tình Nhân Thäo	²ÝÒ©¿óÊ¯/npcÑøÐÄ²Ý20130917.obj	26				890657	
+840	Hoa Cúc TØ C§n	²ÝÒ©¿óÊ¯/npcÐÂ»Æ»¨×ÏÝÀ130924.obj	26				890504	
+841	Thiên Niên Nhân Sâm	²ÝÒ©¿óÊ¯/npcÐÂÇ§ÄêÈË²Î130924.obj	26				890505	
+842	Kim Ty H° Lô	²ÝÒ©¿óÊ¯/npc½ðË¿ºùÂ«130925.obj	26				890506	
+843	Linh Mµc Hoa Quª	²ÝÒ©¿óÊ¯/npcÁåÄ¾¹ð»¨130924.obj	26				890507	
+844	Ðông Trùng HÕ Thäo	²ÝÒ©¿óÊ¯/npc¶¬³æÏÄ²Ý130924.obj	26				890508	
+845	Nh¤t Ði¬m H°ng	²ÝÒ©¿óÊ¯/npcÐÂÒ»µãºì130924.obj	26				890501	
+846	Th¤t Hi®p Liên	²ÝÒ©¿óÊ¯/npcÐÂÆßÒ¶Á«130924.obj	26				890502	
+847	Nh§p Ð¸a Kim Ngßu	²ÝÒ©¿óÊ¯/npcÐÂÈëµØ½ðÅ£130924.obj	26				890503	
+848	Khí Linh Thäo	²ÝÒ©¿óÊ¯/Ôªºú.obj	26				890200	
+849	Huy­n Tr§n Huy«n Ðàn	Ê¦ÃÅÈÎÎñ/npc160831¹í¹È»ÃÕóÐþÌ³.obj	55	0		0	715049	
+850	Bát Quái Kính	Ê¦ÃÅÈÎÎñ/npc160901¹í¹È°ËØÔ¾µ.obj	26	0		0	715050	
+851	L®nh KÏ	Ê¦ÃÅÈÎÎñ/npc160906¹í¹ÈÁîÆì.obj	26	0		0	715051	
+852	Løc Di®n Pháp „n	Ê¦ÃÅÈÎÎñ/npc160906¹í¹È·¨Ó¡.obj	26	0		0	715052	
+853	Ki®n C¯t Ðinh	²ÝÒ©¿óÊ¯/èÁèË.obj	26				890201	
+854	Ð§u Liên Hoa	²ÝÒ©¿óÊ¯/¸Ê²Ý.obj	26				890202	
+855	Ð¯ng Phï Thúy	npcôä´ä¶Ñ20140609.obj	51				890842	
+856	Ð¯ng Mã Não	npcÂêè§¶Ñ20140609.obj	51				890842	
+857	Ð¯ng Thüy Tinh	npcË®¾§¶Ñ20140609.obj	51				890842	
+858	Tø Bäo B°n	npc¾Û±¦Åè20140609.obj	50				890842	

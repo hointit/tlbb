@@ -1,0 +1,20 @@
+;观山海NPC技能 逍遥
+[common]
+[commonend]
+
+;注意物理攻击技能优先级应该比远程技能优先级高
+[skill]
+0:if(AIS_IsCanSkill(520)=1){AIS_ToSkill(520);AIS_SetTimes(-1);AIS_SetPRI(30);};如果能使用0号技能则释放，次数不限（普通攻击）
+1:if(AIS_GetAIState()=SATTACK&AIS_Rand()<20&AIS_IsCanSkill(374)=1){AIS_ToSkill(374);AIS_SetTimes(5);AIS_SetPRI(40);};在攻击状态3%的机率释放画地为牢号技能，次数30
+2:if(AIS_GetAIState()=SATTACK&AIS_Rand()<30&AIS_IsCanSkill(1452)=1){AIS_ToSkill(1452);AIS_SetTimes(50);AIS_SetPRI(50);};在攻击状态3%的机率释放画地为牢号技能，次数30
+[skillend]
+
+[beskill]
+[beskillend]
+
+[damage]
+[damageend]
+
+[dead]
+[deadend]
+

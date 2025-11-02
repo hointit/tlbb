@@ -1,0 +1,154 @@
+INT	INT	INT	INT	STRING	INT	STRING	STRING
+ID(µÝÔö)	CLASS	LEVEL	²ÛÎ»£¨Î´ÊµÏÖ£©	³ÆºÅ£¨ÏÞ³¤20¸öCHAR£©$1$	ÓÐÐ§ÆÚ£¨Ð¡Ê±£¬Î´ÊµÏÖ£©	COLOR	ÃèÊö$1$
+0	0	1	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+1	0	2	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+2	0	3	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+3	0	4	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+4	0	5	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+5	0	6	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p ngµ tính danh hi®u #r thiên ngñ chi tÑc, ki¬u ki¬u thánh linh.
+6	0	7	-1	Th¥n Ph® Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p ngµ tính danh hi®u #r thánh tiêu kinh h°ng, tiên h°n tí hµ.
+7	0	8	-1	Th¥n Ph® Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p ngµ tính danh hi®u #r thánh tiêu kinh h°ng, tiên h°n tí hµ.
+8	0	9	-1	Th¥n Ph® Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p ngµ tính danh hi®u #r thánh tiêu kinh h°ng, tiên h°n tí hµ.
+9	0	10	-1	Th¥n Ph® Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p ngµ tính danh hi®u #r thánh tiêu kinh h°ng, tiên h°n tí hµ.
+10	1	0	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+11	1	1	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+12	1	2	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+13	1	3	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+14	1	4	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+15	1	5	-1	Phong Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p tß ch¤t danh hi®u #r vån phong nhi hành, tâm hæu linh tê.
+16	1	6	-1	Vân Hoang Th¥n Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p tß ch¤t danh hi®u #r ð¢ng vân phiêu mi¬u, Bát Hoang chi th¥n.
+17	1	7	-1	Vân Hoang Th¥n Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p tß ch¤t danh hi®u #r ð¢ng vân phiêu mi¬u, Bát Hoang chi th¥n.
+18	1	8	-1	Vân Hoang Th¥n Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p tß ch¤t danh hi®u #r ð¢ng vân phiêu mi¬u, Bát Hoang chi th¥n.
+19	1	9	-1	Vân Hoang Th¥n Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p tß ch¤t danh hi®u #r ð¢ng vân phiêu mi¬u, Bát Hoang chi th¥n.
+20	2	1	-1	Ð¸a Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p trß·ng thành dçn danh hi®u #r  tàng t× bi, thu¥n linh chi thi®n.
+21	2	2	-1	Ð¸a Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p trß·ng thành dçn danh hi®u #r  tàng t× bi, thu¥n linh chi thi®n.
+22	2	3	-1	Ð¸a Linh Thú 	-1	#e195e1a#c72d27c	( l²i th¶i ) trân thú s½ c¤p trß·ng thành dçn danh hi®u #r  tàng t× bi, thu¥n linh chi thi®n.
+23	2	4	-1	Th¥n Thß½ng Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p trß·ng thành dçn danh hi®u #r thß½ng khung cØu phách, th¥n tÑ chi thú.
+24	2	5	-1	Th¥n Thß½ng Tiên Thú 	-1	#ebb3e9f#cfd94b0	( l²i th¶i ) trân thú cao c¤p trß·ng thành dçn danh hi®u #r thß½ng khung cØu phách, th¥n tÑ chi thú.
+100001	3	100	-1	Linh Thú 	-1	#e195e1a#c72d27c	#Ytß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100002	3	200	-1	Thánh Thú 	-1	#e195e1a#c72d27c	#Ytß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100003	3	300	-1	Tiên Thú 	-1	#e195e1a#c72d27c	#Ytß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100004	3	400	-1	Th¥n Thú 	-1	#ebb3e9f#cfd94b0	#Ytß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100010	3	111	-1	Ð¸a Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100011	3	211	-1	Ð¸a Linh Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100012	3	311	-1	Ð¸a Thánh Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100013	3	411	-1	Ð¸a Tiên Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100014	3	511	-1	Ð¸a Th¥n Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100020	3	222	-1	Thiên Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100021	3	322	-1	Thiên Linh Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100022	3	422	-1	Thiên Thánh Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100023	3	522	-1	Thiên Tiên Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100024	3	622	-1	Thiên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100030	3	333	-1	Nguyên Thú 	-1	#e195e1a#c72d27c	#Ytrß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100031	3	433	-1	Nguyên Linh Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100032	3	533	-1	Nguyên Thánh Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100033	3	633	-1	Nguyên Tiên Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100034	3	733	-1	Nguyên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100040	3	444	-1	Siêu Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100041	3	544	-1	Siêu Linh Thú 	-1	#ebb3e9f#cfd94b0	#Ytrß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100042	3	644	-1	Siêu Thánh Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100043	3	744	-1	Siêu Tiên Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100044	3	844	-1	Siêu Th¥n Thú 	-1	#e96491f#gFF0FA0	#Ytrß·ng thành, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100100	3	210	-1	Trß¶ng Sinh Thú 	-1	#e195e1a#c72d27c	#Yngµ tính #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100101	3	310	-1	Trß¶ng Sinh Linh Thú 	-1	#e195e1a#c72d27c	#Yngµ tính, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100102	3	410	-1	Trß¶ng Sinh Thánh Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gh½n ngß¶i #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100103	3	510	-1	Trß¶ng Sinh Tiên Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gh½n ngß¶i #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100104	3	610	-1	Trß¶ng Sinh Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100110	3	321	-1	Trß¶ng Sinh  Thú 	-1	#e195e1a#c72d27c	#Yngµ tính, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100111	3	421	-1	Trß¶ng Sinh Ð¸a Linh Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính, trß·ng thành, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100112	3	521	-1	Trß¶ng Sinh  Thánh Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100113	3	621	-1	Trß¶ng Sinh  Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100114	3	721	-1	Trß¶ng Sinh  Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100120	3	432	-1	Trß¶ng Sinh Thiên Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100121	3	532	-1	Trß¶ng Sinh Thiên Linh Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính, tß ch¤t #Gh½n ngß¶i #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100122	3	632	-1	Trß¶ng Sinh Thiên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100123	3	732	-1	Trß¶ng Sinh Thiên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100124	3	832	-1	Trß¶ng Sinh Thiên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100130	3	543	-1	Trß¶ng Sinh Nguyên Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100131	3	643	-1	Trß¶ng Sinh Nguyên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gh½n ngß¶i #Y, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100132	3	743	-1	Trß¶ng Sinh Nguyên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100133	3	843	-1	Trß¶ng Sinh Nguyên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100134	3	943	-1	Trß¶ng Sinh Nguyên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100140	3	654	-1	Trß¶ng Sinh Siêu Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100141	3	754	-1	Trß¶ng Sinh Siêu Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gh½n ngß¶i #Y, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100142	3	854	-1	Trß¶ng Sinh Siêu Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100143	3	954	-1	Trß¶ng Sinh Siêu Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100144	3	1054	-1	Trß¶ng Sinh Siêu Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gh½n ngß¶i #Y, trß·ng thành, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100200	3	420	-1	Thiên Niên Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100201	3	520	-1	Thiên Niên Linh Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100202	3	620	-1	Thiên Niên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100203	3	720	-1	Thiên Niên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100204	3	820	-1	Thiên Niên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100210	3	531	-1	Thiên Niên  Thú 	-1	#ebb3e9f#cfd94b0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100211	3	631	-1	Thiên Niên Ð¸a Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100212	3	731	-1	Thiên Niên  Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100213	3	831	-1	Thiên Niên  Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100214	3	931	-1	Thiên Niên  Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100220	3	642	-1	Thiên Niên Thiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100221	3	742	-1	Thiên Niên Thiên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100222	3	842	-1	Thiên Niên Thiên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100223	3	942	-1	Thiên Niên Thiên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100224	3	1042	-1	Thiên Niên Thiên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100230	3	753	-1	Thiên Niên Nguyên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100231	3	853	-1	Thiên Niên Nguyên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành # thiên hÕ vô song #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100232	3	953	-1	Thiên Niên Nguyên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gsiêu phàm thoát tøc #Y, trß·ng thành # thiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100233	3	1053	-1	Thiên Niên Nguyên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành, tß ch¤t # thiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100234	3	1153	-1	Thiên Niên Nguyên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành # thiên hÕ vô song #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100240	3	864	-1	Thiên Niên Siêu Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100241	3	964	-1	Thiên Niên Siêu Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành # vang dµi c± kim #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100242	3	1064	-1	Thiên Niên Siêu Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gsiêu phàm thoát tøc #Y, trß·ng thành # vang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100243	3	1164	-1	Thiên Niên Siêu Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành # vang dµi c± kim #Y, tß ch¤t #Gthiên hÕ vô song ðàn #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100244	3	1264	-1	Thiên Niên Siêu Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gsiêu phàm thoát tøc #Y, trß·ng thành, tß ch¤t # vang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100300	3	630	-1	CØu Chuy¬n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100301	3	730	-1	CØu Chuy¬n Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100302	3	830	-1	CØu Chuy¬n Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100303	3	930	-1	CØu Chuy¬n Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100304	3	1030	-1	CØu Chuy¬n Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100310	3	741	-1	CØu Chuy¬n  Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100311	3	841	-1	CØu Chuy¬n Ð¸a Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100312	3	941	-1	CØu Chuy¬n  Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100313	3	1041	-1	CØu Chuy¬n  Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gthiên hÕ vô song #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100314	3	1141	-1	CØu Chuy¬n  Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100320	3	852	-1	CØu Chuy¬n Thiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100321	3	952	-1	CØu Chuy¬n Thiên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100322	3	1052	-1	CØu Chuy¬n Thiên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100323	3	1152	-1	CØu Chuy¬n Thiên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gthiên hÕ vô song #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100324	3	1252	-1	CØu Chuy¬n Thiên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100330	3	963	-1	CØu Chuy¬n Nguyên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100331	3	1063	-1	CØu Chuy¬n Nguyên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100332	3	1163	-1	CØu Chuy¬n Nguyên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100333	3	1263	-1	CØu Chuy¬n Nguyên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100334	3	1363	-1	CØu Chuy¬n Nguyên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100340	3	1074	-1	CØu Chuy¬n Siêu Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100341	3	1174	-1	CØu Chuy¬n Siêu Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100342	3	1274	-1	CØu Chuy¬n Siêu Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100343	3	1374	-1	CØu Chuy¬n Siêu Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gthiên hÕ vô song #Y, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100344	3	1474	-1	CØu Chuy¬n Siêu Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gthiên hÕ vô song #Y, trß·ng thành, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100400	3	840	-1	H²n Ðµn Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100401	3	940	-1	H²n Ðµn Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100402	3	1040	-1	H²n Ðµn Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100403	3	1140	-1	H²n Ðµn Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100404	3	1240	-1	H²n Ðµn Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100410	3	951	-1	H²n Ðµn  Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100411	3	1051	-1	H²n Ðµn Ð¸a Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100412	3	1151	-1	H²n Ðµn  Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100413	3	1251	-1	H²n Ðµn  Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gh½n ngß¶i #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100414	3	1351	-1	H²n Ðµn  Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gvang dµi c± kim #Y, trß·ng thành #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100420	3	1062	-1	H²n Ðµn Thiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100421	3	1162	-1	H²n Ðµn Thiên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100422	3	1262	-1	H²n Ðµn Thiên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100423	3	1362	-1	H²n Ðµn Thiên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gsiêu phàm thoát tøc #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100424	3	1462	-1	H²n Ðµn Thiên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gvang dµi c± kim #Y, trß·ng thành #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100430	3	1173	-1	H²n Ðµn Nguyên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100431	3	1273	-1	H²n Ðµn Nguyên Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100432	3	1373	-1	H²n Ðµn Nguyên Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành #Gthiên hÕ vô song #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100433	3	1473	-1	H²n Ðµn Nguyên Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính #Gvang dµi c± kim #Y, trß·ng thành, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100434	3	1573	-1	H²n Ðµn Nguyên Th¥n Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, tß ch¤t #Gvang dµi c± kim #Y, trß·ng thành #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100440	3	1284	-1	H²n Ðµn Siêu Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100441	3	1384	-1	H²n Ðµn Siêu Linh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gh½n ngß¶i #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100442	3	1484	-1	H²n Ðµn Siêu Thánh Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gsiêu phàm thoát tøc #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100443	3	1584	-1	H²n Ðµn Siêu Tiên Thú 	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành #Gvang dµi c± kim #Y, tß ch¤t #Gthiên hÕ vô song #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+100444	3	1684	-1	H²n Ðµn Siêu Th¥n Thú	-1	#e96491f#gFF0FA0	#Yngµ tính, trß·ng thành, tß ch¤t #Gvang dµi c± kim #Ytrân thú tài nång ðÕt ðßþc này danh hi®u.
+							
+							
+##±¾ÎÄ¼þÓÉäìÏæ¹¤¾ßÓÅ»¯ Ãë´«µØÍ¼ ÏÂÔØÈº923288704							

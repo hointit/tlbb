@@ -1,0 +1,1108 @@
+INT	INT	INT	STRING	STRING
+Ë÷Òı£¨ÎŞ¾ßÌåº¬Òå£©0123456	6	4	Ğánh Lén Môn Phái	#Ptr?n thoát #Gtrong Phó Bän Ác Nhân #Pcüa T¤t Sát Bí KÛ Sau Khi,#W&U#Plòng Còn Sş Hãi Cüa Ng°i — Mµt Kh¯i Nham ThÕch Bên Trên. Hãy Còn Th· Dài Gian, Cang Ch¸u Bí KÛ L­ RØa Tµi LÕi Tao Tr÷ng Lñc Xâm Nh§p Cüa Nham ThÕch Ti®n VŞ Vøn M· Ra, ChÑa Nhi«u ThÕch Tiªt Giæa #W&I#Plên Tiªng Trä L¶i R½i Xu¯ng Ğ¤t.
+				
+				
+				
+				
+				
+				
+				
+7	7	4	Ğánh Lén Môn Phái	#Ptr?n thoát #Gtrong Phó Bän Ác #Pcüa T¤t Sát Bí KÛ Sau Khi,#W&U#Plòng Còn Sş Hãi Cüa Ng°i — Mµt Kh¯i Nham ThÕch Bên Trên. Hãy Còn Th· Dài Gian, Cang Ch¸u Bí KÛ L­ RØa Tµi LÕi Tao Tr÷ng Lñc Xâm Nh§p Cüa Nham ThÕch Ti®n VŞ Vøn M· Ra, ChÑa Nhi«u ThÕch Tiªt Giæa #W&I#Plên Tiªng Trä L¶i R½i Xu¯ng Ğ¤t.
+				
+				
+				
+				
+				
+				
+				
+8	8	4	Ğánh Lén Môn Phái	#Ptr?n thoát #Gtrong Phó Bän Ác #Pcüa T¤t Sát Bí KÛ Sau Khi,#W&U#Plòng Còn Sş Hãi Cüa Ng°i — Mµt Kh¯i Nham ThÕch Bên Trên. Hãy Còn Th· Dài Gian, Cang Ch¸u Bí KÛ L­ RØa Tµi LÕi Tao Tr÷ng Lñc Xâm Nh§p Cüa Nham ThÕch Ti®n VŞ Vøn M· Ra, ChÑa Nhi«u ThÕch Tiªt Giæa #W&I#Plên Tiªng Trä L¶i R½i Xu¯ng Ğ¤t.
+				
+				
+				
+				
+				
+				
+				
+9	9	4	Ngân Ngai Tuyªt Nguyên	#W&U#Pğang #G&S#Pthß·ng Tuyªt, Chşt Th¤y Hàn Quang Chşt Lóe,#W&U#Pthân Thü Tiªp Ğßşc, Ğúng Là Mµt Phen #W&I.
+				
+				
+				
+				
+				
+				
+				
+10	10	4	Kính H°	#PğÕi Chiªn Tam Bách Hi®p Sau Ğó,#{_BOSS14}#Pnhäy Ra Ngoài Vòng Tròn, Hô To Mµt Tiªng: #W&U#P! Kháng Höa Cüa Ngß½i Th§t Là Lşi HÕi, M² Gia Không Phäi Ğ¯i Thü, Này #W&I#Ps¨ Ğßa Cho Ngß½i !
+				
+				
+				
+				
+				
+				
+				
+11	11	4	Ğánh Lén Môn Phái	#W&U#Pcùng V¾i #{_BOSS27}#Phüy Ği C§n Bách Hi®p R¯t Cøc Th¡ng Lşi, Chß·ng Môn Nhân M×ng RŞ, Ğem #W&I#Pt£ng Chi Làm Nhß Trä Thù Lao.
+				
+				
+				
+				
+				
+				
+				
+12	12	4	Ğánh Lén Môn Phái	#{_BOSS27}#PtÕi Tiªp #W&U#Pmµt Chß·ng Sau Khi Hµc Máu Mà Ği, Ğánh R½i Mµt Cái #W&I#Ptrên M£t Ğ¤t.
+				
+				
+				
+				
+				
+				
+				
+13	13	4	Ğánh Lén Môn Phái	#{_BOSS27}#Pkhông Ğ¸ch LÕi #W&U#Pxoay Ngß¶i Mu¯n ChÕy Tr¯n,#W&U#Pkéo L¤y Qu¥n Áo Cüa H¡n, Qu¥n Áo Lên Tiªng Trä L¶i Mà Li®t, Mµt Cái #W&I#Pd×ng — Thßşng.
+				
+				
+				
+				
+				
+				
+				
+14	14	4	Thánh Thú S½n HoÕt Ğµng Ti¬u Quái	#PtÕi Mßa Sa Gió Gi§t Cüa #Gtrong Thánh Thú S½n #P,#W&U#Pbay Lên Mµt Cß¾c, Ğem Nh¤t Con BÕo T¦u Dã Trß Thích Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Tràn Ra Cüa Hài Bên Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+15	15	4	Thánh Thú S½n HoÕt Ğµng Ti¬u Quái	#PtÕi Cát Vàng Ğ¥y Tr¶i Cüa #Gtrong Thánh Thú S½n #P,#W&U#Pbay Lên Mµt Quy«n, Ğem Nh¤t Con BÕo T¦u Dã Trß Luân Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa VŞ Ra Cüa Hµ Thü Trong Phát Hi®n Mµt Quy¬n #W&I#!
+				
+				
+				
+				
+				
+				
+				
+16	16	4	Thánh Thú S½n HoÕt Ğµng Ti¬u Quái	#PtÕi ĞÕi Tuyªt Bay Tán LoÕn Cüa #Gtrong Thánh Thú S½n #Ptrung,#W&U#Pbay Lên Nh¤t B±ng, Ğem Nh¤t Con BÕo T¦u Dã Trß Bång Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Gãy Cüa Cây G§y Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+17	17	4	Dã Trß BÕo LoÕn Ti¬u Quái	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Mµt Cß¾c, Ğem Nh¤t Con Tiêm Nha Dã Trß Thích Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Tràn Ra Cüa Hài Bên Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+18	18	4	Dã Trß BÕo LoÕn Ti¬u Quái	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Mµt Quy«n, Ğem Nh¤t Con Tiêm Nha Dã Trß Luân Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa VŞ Ra Cüa Hµ Thü Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+19	19	4	Dã Trß BÕo LoÕn Ti¬u Quái	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Nh¤t B±ng, Ğem Nh¤t Con Tiêm Nha Dã Trß Bång Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Gãy Cüa Cây G§y Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+20	20	4	Dã Trß BÕo LoÕn Boss	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Mµt Cß¾c, Ğem Nh¤t Con #{_BOSS20} Thích Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Tràn Ra Cüa Hài Bên Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+21	21	4	Dã Trß BÕo LoÕn Boss	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Mµt Quy«n, Ğem Nh¤t Con #{_BOSS20} Luân Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa VŞ Ra Cüa Hµ Thü Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+22	22	4	Dã Trß BÕo LoÕn Boss	#Gtrong Dã Trß Nông Trß¶ng #P,#W&U#Pbay Lên Nh¤t B±ng, Ğem Nh¤t Con #{_BOSS20} Bång Thßşng Giæa Không Trung. Kªt Quä Ngoài İ Mu¯n Cüa TÕi Bän Thân Cüa Gãy Cüa Cây G§y Trong Phát Hi®n Mµt Quy¬n #W&I!
+				
+				
+				
+				
+				
+				
+				
+23	23	4	Huy«n Vû Ğäo R½i Xu¯ng	#W&U#Phôm Nay T¦u ĞÕi V§n, TÕi #G&S#Ptùy İ Giªt Chªt Nh¤t Chï Ğ± Th×a Phäi Ğªn Mµt Quy¬n #W&I#P, Th§t Sñ Là Ghen T¸ Ngß¶i Bên Ngoài.
+				
+				
+				
+				
+				
+				
+				
+24	24	4	Huy«n Vû Ğäo R½i Xu¯ng	#W&U#Ptung Hoành #G&S#Pth§p Dß Thiên, Hôm Nay R¯t Cøc ĞÕt Ğßşc Mµt Quy¬n #W&I#P, Không Khöi NgØa M£t Lên Tr¶i Thét Dài.
+				
+				
+				
+				
+				
+				
+				
+25	25	4	Huy«n Vû Ğäo R½i Xu¯ng	#W&U#PtÕi #G&S#Pxem Xét Trân Thú, Thª Nhßng Nhßşng H¡n Tìm Ğßşc Mµt Quy¬n #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+26	26	4	Yªn Vß½ng C± Mµ Th¶i Trang Ğ° Tß¶ng R½i Xu¯ng	#PtÕi H¡c Ğång Tàn Höa Cüa Yªn Vß½ng C± Mµ Trung,#W&U#Pkhông C¦n Th§n Quång Ngã Cái Ğ£t Mông, Kªt Quä Ngoài İ Mu¯n Cüa Phát Hi®n Bän Thân Cánh Ng°i — Mµt #W&I#Pthßşng.
+				
+				
+				
+				
+				
+				
+				
+27	27	4	Yªn Vß½ng C± Mµ Th¶i Trang Ğ° Tß¶ng R½i Xu¯ng	#W&U#PtÕi Yªn Vß½ng C± Mµ Trung Anh Dûng D¸ Thß¶ng, Chúng Ti¬u Yêu D÷c Theo Ğß¶ng Ği B¸ Ğánh Nghe Tin Ğã Sş M¤t M§t, Cu¯i Cùng Cánh Dâng Lên Mµt #W&I#Pğªn Xin Khoan Dung C¥u Hòa.
+				
+				
+				
+				
+				
+				
+				
+28	28	4	Yªn Vß½ng C± Mµ Th¶i Trang Ğ° Tß¶ng R½i Xu¯ng	#W&U#Pğánh B§y Ğánh BÕ Cüa Xông Vào Yªn Vß½ng C± Mµ — Ch² Sâu Trong, Ğµt Nhiên Nghênh Di®n Cu°ng Phong Gào Thét, Mµt #W&I#Ptheo Gió Quát Ğªn, H° — TÕi #W&U#Pcüa Khuôn M£t Nhö Nh¡n Thßşng.
+				
+				
+				
+				
+				
+				
+				
+29	29	4	Nga Mi Boss	#{_BOSS9}#Pcüa Quân Ğµi TÕi Võ Di L÷t Vào B¸ Thß½ng N£ng, Quân Lính Tan Rã! Th¡ng Lşi Cüa Anh Hùng #W&U#Ptuân Theo Thßşng Nh£t Lên Mµt Cái #W&I#P, Cùng V¾i Ğ°ng Ğµi Môn Nhìn Nhau Cß¶i To.
+				
+				
+				
+				
+				
+				
+				
+30	30	4	Thäo Nguyên Boss	#W&U#Pğem Ngß¶i TÕi Thäo Nguyên Tung Hoành Ngang D÷c, V×a M¾i San B¢ng #{_BOSS11}#Psào Huy®t. Cu¯i Cùng TÕi Bäo Kh¯ Bên Trong Phát Hi®n Mµt Cái #W&I#P!
+				
+				
+				
+				
+				
+				
+				
+31	31	4	Kim Cang Boss	#{_BOSS7}#Pcüa Quân Ğµi TÕi Thß½ng S½n L÷t Vào Ğánh B¤t Ng¶, Quân Lính Tan Rã! Th¡ng Lşi Cüa Anh Hùng #W&U#Ptuân Theo Thßşng Nh£t Lên Mµt Cái #W&I#P, Cùng V¾i Ğ°ng Ğµi Môn Nhìn Nhau Cß¶i To.
+				
+				
+				
+				
+				
+				
+				
+32	32	4	Chu Cáp Boss	#{_BOSS5}#Pcüa ĞÕi Quân TÕi Huy«n Vû Ğäo B¸ #W&U#Pch£n ĞÑng Mµt Chút Hành Hung, Ném Bao G°m #W&I#P· Bên Trong Cüa R¤t Nhi«u Bäo V§t, B¯n Phía Bôn Ğào!
+				
+				
+				
+				
+				
+				
+				
+33	33	4	Huy«n Vû Ğäo Phi Thiên Miêu	#{_BOSS3}#Pg£p Ğßşc T¾i CØa Lãnh Giáo Ngß¶i, Nh¤t Th¶i Ğ¥u Óc Không T¯t, Nghî L¥m Ğ¯i Phß½ng Là T¾i H÷c Tri ThÑc Cüa, Vì Thª Ğem Mµt Quy¬n #W&I#Pğßa Cho #W&U#P.
+				
+				
+				
+				
+				
+				
+				
+34	34	4	Huy«n Vû Ğäo Phi Thiên Miêu	#{_BOSS3}#Pg£p Ğßşc T¾i CØa Khiêu Chiªn Ngß¶i, Nh¤t Th¶i Ğ¥u Óc Không T¯t, Nghî L¥m Ğâu Trong Trang Là Nh¤t Ki®n Ám Khí, Kªt Quä Ğem Mµt Quy¬n #W&I#Pném T¾i #W&U#Pcüa Trên M£t.
+				
+				
+				
+				
+				
+				
+				
+35	35	4	Huy«n Vû Ğäo Phi Thiên Miêu	#{_BOSS3}#Pg£p Ğßşc T¾i CØa Thích Quán Cüa Ngß¶i, Nh¤t Th¶i Ğ¥u Óc Không T¯t, Nghî L¥m Ğ¯i Phß½ng Có Quy Thu§n Chi İ, Vì Thª Xu¤t Ra Mµt Quy¬n #W&I#Pğªn Thu Mua #W&U#P.
+				
+				
+				
+				
+				
+				
+				
+36	36	4	Yªn TØ ‘ Ğoàn Duyên Khánh R½i Xu¯ng	#W&U#Pcùng V¾i #{_BOSS2}#Pgi¢ng Co Sau Mµt Lúc Lâu, Ğµt Nhiên Nói: Ngß½i Dám Cùng Ta So V¾i Cao Âm Sao? #{_BOSS2} Tr¥m Ngâm Mµt Phen, X¤u H± Mà Ği, Di Kª Tiªp #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+37	37	4	Yªn TØ ‘ Ğoàn Duyên Khánh R½i Xu¯ng	#W&U#Pcùng V¾i #{_BOSS2}#Pmµt Phen Kích Ğ¤u Th¶i, Ği Ngang Qua Mµt V¸ Tóc Dài R¯i Tung Cüa BÕch Y Næ TØ,#{_BOSS2} B²ng Nhiên Hai M¡t Ğåm Ğåm, B¸ Th×a C½ Mµt Cß¾c Ğoán Phiên V¸ Trí, Bö LÕi Mµt Cái #W&I#Phoäng LoÕn Mà Bö ChÕy.
+				
+				
+				
+				
+				
+				
+				
+38	38	4	Yªn TØ ‘ Cßu Ma Trí R½i Xu¯ng	#W&U#Pğem #{_BOSS1}#Phành Hung Mµt Chút Sau Ğó, Mang Theo H¡n Cüa Áo Höi: Các HÕ Khiªm Cüa Tôi Ğ± Trái Khi Nào Thì Vçn. #{_BOSS1} Tìm Biªn Toàn Thân, Con Tìm Ra Mµt Cái #W&I#P, Làm Nhß Lşi TÑc.
+				
+				
+				
+				
+				
+				
+				
+39	39	4	Yªn TØ ‘ Cßu Ma Trí R½i Xu¯ng	#W&U#Pcùng V¾i Ğ°ng Ğµi Ğem #{_BOSS1}#Plßşc Ngã Xu¯ng Ğ¤t, Cu°ng Tao Gan Bàn Chân,#{_BOSS1} Cß¶i Ğªn Không Th¬ Nh¸n Ğßşc Næa, Mang Giao Ra #W&I#PchÕy Tr¯n Mà Ği.
+				
+				
+				
+				
+				
+				
+				
+40	40	4	Yªn TØ ‘ Mµ Dung Phøc R½i Xu¯ng	#W&U#Pcùng V¾i #{_BOSS0}#Pmµt Phen Kích Ğ¤u, B²ng Nhiên Kêu To: Các Huynh Ğ® Mau Ra Ğây H² Trş A...... #{_BOSS0} Nghe V§y L§p Ğµn, B¯i R¯i Sa Sút Kª Tiªp #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+41	41	4	Yªn TØ ‘ Mµ Dung Phøc R½i Xu¯ng	#W&U#Pgi½ Lên Cao Bäo Kiªm, Dûng Mãnh Phi Thß¶ng Vô Cùng, Ğem #{_BOSS0}#Pğánh Cho Hoäng LoÕn Mà Bö ChÕy, Thu§n Tay Vçn Mò Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+42	42	4	Liên Hoàn Phó Bän Th¥n Tài R½i Xu¯ng	#W&U#Ptha Kh·i #{_BOSS47}#Pcüa Thi Th¬ Mu¯n Bàn Hß¾ng T¾i N½i Khác, Cánh Tuân Theo Thi Th¬ HÕ Phát Hi®n Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+43	43	4	Liên Hoàn Phó Bän Th¥n Tài R½i Xu¯ng	#{_BOSS47}#Ptñ Biªt Không Phäi #W&U#Pğ¯i Thü, Xu¤t Ra Mµt Cái #W&I#PquÏ Xu¯ng Ğ¤t C¥u Xin Tha ThÑ.
+				
+				
+				
+				
+				
+				
+				
+44	44	4	Bäo Tàng Ğµng Th¥n Tài R½i Xu¯ng	#W&U#PtÕi #G&S#Pl¤y Mµt Cái U¤t ºc Cß¾c Ğá Trúng #{_BOSS23}#Pth¯i Bµ, ĞÕi L¤y Ğßşc Toàn Th¡ng, ĞÕt Ğßşc Nh¤t Ki®n #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+45	45	4	Cái Bang T±ng Ğà Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS50}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+46	46	4	Nga Mi S½n Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS51}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+47	47	4	Quang Minh Ği®n Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS52}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+48	48	4	Thiªu Lâm Tñ Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS53}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+49	49	4	Tinh Túc Häi Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS54}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+50	50	4	Linh ThÑu Phong Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS55}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+51	51	4	Võ Ğang S½n Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS56}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+52	52	4	Lång Ba Ğµng Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS57}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+53	53	4	Thiên Long Tñ Th¥n Tài R½i Xu¯ng	#G&S#P,#{_BOSS58}#Pm¡t Th¤y Không Ğ¸ch LÕi #W&U#P, L¤y Ra Mµt Cái #W&I#Pmu¯n Ngån Cän Mµt Chút, LÕi B¸ #W&U#Pthân Thü ĞoÕt Quá.
+				
+				
+				
+				
+				
+				
+				
+54	54	4	Bän Ğ° Boss Th¥n Tài R½i Xu¯ng	#G&S#P, ĞÕi Chiªn Tam Bách Hi®p Sau Ğó #{_BOSS14}#Pdçn D¡t Cüa Ác Nhân Du Kích Phân Ğµi Nhö Nhäy Ra Ngoài Vòng Tròn, Hô L¾n: #W&U#P! Kháng Höa Cüa Ngß½i Th§t Là Lşi HÕi, Chúng Ta Không Phäi Ğ¯i Thü, Này #W&I#Ps¨ Ğßa Cho Ngß½i !
+				
+				
+				
+				
+				
+				
+				
+55	55	4	Bang Phái Hi®u Su¤t Phó Bän Th¥n Tài R½i Xu¯ng	#W&U#PtÕi Tiêu Di®t #{_BOSS43}#Pnh¤t D¸ch Trung ĞÕi L¤y Ğßşc Toàn Th¡ng, Vçn Ngoài İ Mu¯n Cüa Ğã ĞÕt Ğßşc Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+56	56	4	Quét Phän R½i Xu¯ng	#W&U#PtÕi Vây B¡t #{_BOSS29}#Pth¶i, Ğµt Nhiên #{_BOSS29}#PquÏ RÕp Xu¯ng Ğ¤t, Anh Hùng! Các HÕ Nªu Tha Ta B¤t TØ, Này &I#Pchính Là Cüa Ngß½i .
+				
+				
+				
+				
+				
+				
+				
+57	57	4	Quét Phän R½i Xu¯ng	#{_BOSS29}#Pv×a Ğánh V×a Lui, Th· Dài: Bãi Bãi Bãi! Xem Nhß Ngß½i Lşi HÕi! Phi Thân Mà Ği, Chßa Mu¯n Khß¾c R½i Xu¯ng Cái Ti¬u Bao,#W&U#Pm· Xem, Cûng Là #Cb3Db35&I#Pmµt Cái.
+				
+				
+				
+				
+				
+				
+				
+58	58	4	Quét Phän R½i Xu¯ng	#W&U#Pcùng V¾i #{_BOSS29}#Pm¡t LÕnh Tß½ng Ğ¯i, Ğ°ng Th¶i Ra Chiêu,#W&U#Pli«u MÕng Ai Mµt Ğao, Tuân Theo #{_BOSS29}#Ptrên Ngß¶i Mßşn Gió Bë Mång L¤y Ra Mµt Cái #Cb3Db35&I#Pğªn.
+				
+				
+				
+				
+				
+				
+				
+59	59	4	Bäo Rß½ng Ğ°ng TØ R½i Xu¯ng	#G&S#Pthßşng, #W&U#Ptrèo Non Lµi Su¯i, Trèo Ğèo Lµi Su¯i, R¯t Cøc Mµt Phen B¡t #{_BOSS61}#Pcüa Bím Tóc, Mµt Quy¬n #W&I#PcÑ Nhß V§y Vào Tay.
+				
+				
+				
+				
+				
+				
+				
+60	60	4	Long Quy	#Gthánh Thú S½n #Pthßşng Phong Quang Häo,#{_BOSS44}#Pğang Mang Theo Trân Quı Cüa Long Quy Ğän TÕi H¤p Thu Thiên Ğ¸a Linh Khí, Không Ng¶ Phía Sau Bøi Cö Trung Ğµt Nhiên Thoát Ra #W&U#P, Ôm L¤y #W&I#Pxoay Ngß¶i Bö ChÕy.
+				
+				
+				
+				
+				
+				
+				
+61	61	4	Anh Chiêu	#W&U#Pnghe Nói Yªn TØ ‘ Trung Có Thßşng C± Th¥n Thú Anh Thú Nh§n Không Có, ToÕi T§p Hşp Nhân Thü Hß¾ng #{_BOSS0}#PmÕnh M¨ Tác Mu¯n,#{_BOSS0}#Pr½i Vào Ğß¶ng Cùng Chï Phäi Giao Ra Mµt T¤m #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+62	62	4	Hàn Ng÷c C¯c Hùng	#Gtô Châu [179,130]#Y Lâm Triêu Hùng #Pm¶i Dñ H÷p Tham Gia Hàn Ng÷c C¯c ChÕy Bµ Giäi. Tr§n Ğ¤u Trung,#{_BOSS62} Nhân Th¬ Tr÷ng Quá ĞÕi, Ğem #W&I#Pném Xu¯ng Ğ¤t, Phát Ğµng Tiªn Lên. Nhßng Vçn Ğang Không Ğ¸ch LÕi #W&U#Pcüa Lång Ba Vi Bµ!
+				
+				
+				
+				
+				
+				
+				
+63	63	4	Hàn Ng÷c C¯c Thö	#W&U#Pthông Qua #Gtô Châu [179,130]#Y Lâm Triêu Hùng #Pbiªt Ğßşc #{_BOSS64} †n Cß TÕi Hàn Ng÷c C¯c, Vì Thª S¤n Kì Gi¤c Ngü Trßa Lúc, Nh¤t Chiêu Hoàn Toàn Thay Ğ±i Cß¾c . Ğã ĞÕt Ğßşc Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+64	64	4	Hàn Ng÷c C¯c Áp	#W&U#Pkhoái İ Ân Thù, Thiên Lı Bay Nhanh, TÕi #Gtô Châu [179,130]#Y Lâm Triêu Hùng #Pcüa Dß¾i Sñ Trş Giúp Trñc Ğäo Hàn Ng÷c Trong C¯c, Mµt Chß·ng Ğem #{_BOSS63} Cüa Chüy Ğä Bi¬n. Ğã ĞÕt Ğßşc Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+65	65	4	Trß¶ng BÕch S½n	#W&U#Pğang #G&S#Pchung Quanh Tìm Kiªm Nhân Sâm, Khß¾c Ngoài İ Mu¯n Cüa Phát Hi®n Mµt Phen #W&I#P, Không Khöi Vui M×ng Quá Ğ²i.
+				
+				
+				
+				
+				
+				
+				
+66	66	4	Trß¶ng BÕch S½n	#W&U#Pkhông Ch¸u N±i Nóng BÑc Th¶i Tiªt, Thiên Lı Xa Xôi Lao T¾i #G&S#P, R¯t Cøc Tìm Ğ¡c #W&I#Pmµt Phen, Trong Lúc Nh¤t Th¶i Nhß L¤y Ğßşc Chí Bäo, Vui Vë Ra M£t.
+				
+				
+				
+				
+				
+				
+				
+67	67	4	Bang Hµi Lãnh Ğ¸a R½i Xu¯ng	#Ps½n Th¥n BÕi Lui Sau Ğó #W&U#Ptï L® Ğµi Quét Tß¾c Chiªn Trß¶ng, TÕi S½n Th¥n Lßu LÕi Cüa Th§t L¾n Cüa D¤u Chân Trung, Phát Hi®n Mµt T¤m Ánh Sáng Ng÷c ĞoÕt Møc Cüa #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+68	68	4	Phiêu Mi­u Phong Nguyên Li®u R½i Xu¯ng	#W&U#PtÕi Phiêu Mi­u Phong Thßşng Vô İ Trßşt Chân Ngã Vào Thâm C¯c, ĞÕi NÕn Không Chªt Sau Khi Dù Chßa Phát Hi®n Cái Gì Võ Lâm Bí Kíp, Nhßng Tìm Ğßşc R°i #W&I#P, Coi Nhß Là Nh¤t Bút İ NgoÕi Chi Tài A.
+				
+				
+				
+				
+				
+				
+				
+69	69	4	Phiêu Mi­u Phong Th¥n Tiªt R½i Xu¯ng	#W&U#PtÕi Phiêu Mi­u Phong Trung Phát Hi®n Nh¤t Næ TØ C¥m Trong Tay BÑc HoÕ Cuµn Tròn NgØa M£t Lên Tr¶i Hô To: Là Tha, Là Tha! Sau Khi Thä Ngß¶i Khiêu Nhai. Mà Mµt Cái Sáng Long Lanh Cüa #W&I#Ptuân Theo Di Lßu Trên M£t Ğ¤t Cüa BÑc HoÕ Cuµn Tròn Trung Lån Ra Ğây.
+				
+				
+				
+				
+				
+				
+				
+70	70	4	Phiêu Mi­u Phong Hàn Ng÷c R½i Xu¯ng	#Pphiêu Mi­u Phong Thßşng Dông T¯ Näy Ra,#W&U#P· Trong S½n Ğµng Ğøt Mßa Th¶i Trong Lúc Vô İ Phát Hi®n Mµt Viên #W&I#P· Trong Góc Lòe Lòe Sáng Lên.
+				
+				
+				
+				
+				
+				
+				
+71	71	4	Bäo V® Bang Hµi Thiên Cang R½i Xu¯ng	#Ps½n Th¥n BÕi Lui Sau Ğó,#W&U#Ptï L® Ğµi Quét Tß¾c Chiªn Trß¶ng, TÕi S½n Th¥n Lßu LÕi Cüa Th§t L¾n Cüa D¤u Chân Trung, Phát Hi®n Mµt T¤m Ánh Sáng Ng÷c ĞoÕt Møc Cüa #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+72	72	4	Bäo V® Bang Hµi TrÑng Trân Thú R½i Xu¯ng	#W&U#Pğang Bang Hµi Thành Th¸ Trung Tu¥n Tra Gác Ğêm, Chşt Nghe Cách Ğó Không Xa Mµt Tiªng N±, Mµt T¤m Kim Quang B¡n Ra B¯n Phía Cüa #W&I#Pt× Trên Tr¶i Giáng Xu¯ng.
+				
+				
+				
+				
+				
+				
+				
+73	73	4	T¥n Hoàng Ğ¸a Cung	#W&U#Ps¤n #{_BOSS78}#PtÕi T¥n Hoàng Ğ¸a Cung Mµt T¥ng Xu¤t Th¥n Cüa Ki¬m Kê Bäo V§t Lúc, Sau Lßng Mµt Cái Muµn Côn Ğem Thä Ğäo, Và Thu§n Ği R°i H¡n Trong Tay Cüa #W&I#Pnh¤t Ki®n.
+				
+				
+				
+				
+				
+				
+				
+74	74	4	T¥n Hoàng Ğ¸a Cung	#W&U#PtÕi T¥n Hoàng Ğ¸a Cung Nh¸ T¥ng G£p #{_BOSS79}#P, Ğành Phäi Hùng H± Cüa Bång Ghª, Dép Lê, Hành Tây. T« Phát, Ğem Hách Th¯i, Và Cao HÑng Cüa Nh£t Lên Kì Lßu LÕi Cüa #W&I#Pnh¤t Ki®n.
+				
+				
+				
+				
+				
+				
+				
+75	75	4	T¥n Hoàng Ğ¸a Cung	#Pt¥n Hoàng Ğ¸a Cung Ba T¥ng Cüa #{_BOSS80} B¤t Ğ¡c Dî Cüa Ğ¯i V¾i #W&U#Pnói, Không Phäi Là #W&I#Pma! Cho Các Ngß½i Còn Không Ğßşc Sao, Bi®t Lão Tiªn Ngß¶i Ta Phòng Ngü.
+				
+				
+				
+				
+				
+				
+				
+76	76	4	Lâu Lan Liên Hoàn Phó Bän	#W&U#Pbay Lên Mµt Cß¾c Ğem #{_BOSS95}#Pthích Ğäo, Ğang Mu¯n Ği Lên Thi L¤y Quä Ğ¤m, Ngßu Khúc, Ngßu Kì Nâng Lên #{_BOSS95}#Pxoay Ngß¶i Bö ChÕy, Cu¯ng Quít Bên Trong #W&I#Pb¸ Lßu TÕi Thßşng.
+				
+				
+				
+				
+				
+				
+				
+77	77	4	Lâu Lan Liên Hoàn Phó Bän	#W&U#PtÕi Ğµc Chß¾ng TrÕch Thu Th§p Thäo Dßşc, Chßa Mu¯n Khß¾c B¯i R¯i Gian Ngµ Nh§p #{_BOSS96}#P±, Và Thành Công Thu§n Tay Khiên Xu¤t #W&I#Psau Khi †n Thân R¶i Khöi.
+				
+				
+				
+				
+				
+				
+				
+78	78	4	Lâu Lan Liên Hoàn Phó Bän	#W&U#Pnh¤t Chiêu Bång Thiên Tuyªt ,#{_BOSS97}#Pch¯ng ĞŞ Không Ğßşc Cái Này Th¤u Xß½ng Cüa Giá LÕnh, TÕi Li®t Thành Vô S¯ Toái Kh¯i Cüa Ğ°ng Th¶i Ğ¬ LÕi Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+79	79	4	Huy«n Vû Ğäo Phó Bän Hµ Ğäo Th¥n Thú	#W&U#Pğã S¾m Nghe Nói Huy«n Vû Ğäo Phong Cänh Tuy®t Ğ©p, Th×a D¸p Hôm Nay Häo Th¶i Tiªt Ğªn Du L¸ch.#{_BOSS88}#PtÕi Tu¥n Tra Th¶i Cánh Vô İ Thäi Ğªn H¡n Tùy Tay Ném Ra Cüa Hß½ng Tiêu Bì, HoÕt Ğªn V¸ Trí, Ği®u Ra Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+80	80	4	Huy«n Vû Ğäo Phó Bän Phi Thiên Miêu	#{_BOSS89}#Psu¤t Lînh Chúng Ti¬u Ğ® TÕi Huy«n Vû Ğäo Thßşng T× Trß¾c Ch¡n Xung Ğánh ThÆng, Kªt Quä Hôm Nay Trßşt Chân Khß¾c Tiªn Vào #W&U#Pğào Mµt Ngày Cüa CÕm Bçy Trong, R½i Vào Ğß¶ng Cùng Ğành Phäi L¤y Ra #W&I#P, Cúi Ğ¥u Xßng Th¥n .
+				
+				
+				
+				
+				
+				
+				
+81	81	4	Huy«n Vû Ğäo Phó Bän Phi Thiên Miêu Ti¬u Ğ®	#{_BOSS90}#Pği Theo ĞÕi Ca Vô Ğ¸ch Phi Thiên Miêu, TÕi Huy«n Vû Ğäo Thßşng T× Trß¾c Ch¡n Xung Ğánh ThÆng, Kªt Quä Hôm Nay Khß¾c Tiªn Vào #W&U#Pğào Mµt Ngày Cüa CÕm Bçy Trong, R½i Vào Ğß¶ng Cùng Ğành Phäi L¤y Ra #W&I#P, Liên Thanh Xin Khoan Dung.
+				
+				
+				
+				
+				
+				
+				
+82	82	4	Huy«n Vû Ğäo Phó Bän Phi Thiên Miêu Ti¬u Ğ®	#{_BOSS91}#Pği Theo ĞÕi Ca Vô Ğ¸ch Phi Thiên Miêu, TÕi Huy«n Vû Ğäo Thßşng T× Trß¾c Ch¡n Xung Ğánh ThÆng, Kªt Quä Hôm Nay Khß¾c Tiªn Vào #W&U#Pğào Mµt Ngày Cüa CÕm Bçy Trong, R½i Vào Ğß¶ng Cùng Ğành Phäi L¤y Ra #W&I#P, Liên Thanh Xin Khoan Dung.
+				
+				
+				
+				
+				
+				
+				
+83	83	4	Huy«n Vû Ğäo Phó Bän Phi Thiên Miêu Ti¬u Ğ®	#{_BOSS92}#Pği Theo ĞÕi Ca Vô Ğ¸ch Phi Thiên Miêu, TÕi Huy«n Vû Ğäo Thßşng T× Trß¾c Ch¡n Xung Ğánh ThÆng, Kªt Quä Hôm Nay Khß¾c Tiªn Vào #W&U#Pğào Mµt Ngày Cüa CÕm Bçy Trong, R½i Vào Ğß¶ng Cùng Ğành Phäi L¤y Ra #W&I#P, Liên Thanh Xin Khoan Dung.
+				
+				
+				
+				
+				
+				
+				
+84	84	4	Huy«n Vû Ğäo Phó Bän Phi Thiên Miêu Ti¬u Ğ®	#{_BOSS93}#Pği Theo ĞÕi Ca Vô Ğ¸ch Phi Thiên Miêu, TÕi Huy«n Vû Ğäo Thßşng T× Trß¾c Ch¡n Xung Ğánh ThÆng, Kªt Quä Hôm Nay Khß¾c Tiªn Vào #W&U#Pğào Mµt Ngày Cüa CÕm Bçy Trong, R½i Vào Ğß¶ng Cùng Ğành Phäi L¤y Ra #W&I#P, Liên Thanh Xin Khoan Dung.
+				
+				
+				
+				
+				
+				
+				
+85	85	4	Chß·ng Cñ Yªu Quyªt R½i Xu¯ng	#{_BOSS29}#Pm¡t Th¤y Không Ğ¸ch LÕi, Tình Thª C¤p Bách HÕ T× Trong Lòng L¤y Ra Mµt V§t N®n — #W&U#Ptrên M£t, Nguyên Lai Cûng Là B±n #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+86	86	4	B±ng Ğä C¦u Ğ¥u R½i Xu¯ng	#W&U#Pğang Thäo Nguyên Ği DÕo, H¯t L÷t Vào #{_BOSS11} Cüa T§p Kích, Nh¤t Th¶i Nµ Tuân Theo Tâm Kh·i, Ğem B¡t L¤y Chính Là Mµt Chút Hành Hung,#{_BOSS11} Không Ğ¸ch LÕi, Xu¤t Ra Mµt Cái #W&I#PquÏ Xu¯ng Ğ¤t C¥u Xin Tha ThÑ.
+				
+				
+				
+				
+				
+				
+				
+87	87	4	Yªn Vß½ng R½i Xu¯ng	#W&U#PtÕi #Gyªn Vß½ng C± Mµ Ba T¥ng #Pl¤y Mµt Cái U¤t ºc Cß¾c Ğá Trúng #{_BOSS33}#Pth¯i Bµ, ĞÕi L¤y Ğßşc Toàn Th¡ng, ĞÕt Ğßşc Nh¤t Ki®n #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+88	88	4	Yªn Vß½ng R½i Xu¯ng	#W&U#PtÕi #Gyªn Vß½ng C± Mµ Løc T¥ng #Pnh¤t Chiêu Løc MÕch Th¥n Kiªm Ğánh BÕi #{_BOSS37}#P, Nh£t Lên #{_BOSS37}#Pr¾t Xu¯ng Cüa #W&I#Pcß¶i To Mà Ği.
+				
+				
+				
+				
+				
+				
+				
+89	89	4	Yªn Vß½ng R½i Xu¯ng	#{_BOSS41}#PtÕi #Gyªn Vß½ng C± Mµ Chín T¥ng #Pb¸ #W&U#Ptuân Theo Phía Sau Mµt Cái Mãnh Quy«n Ğä Thß½ng, Chï Phäi Giao Ra Nh¤t Ki®n #W&I#Pc¥u Xin Tha ThÑ.
+				
+				
+				
+				
+				
+				
+				
+90	90	4	Lâu Lan T¥m Bäo	#W&U#Pcùng V¾i Ğ°ng Ğµi Ğánh BÕi #{_BOSS94}#Psau Khi, Cån CÑ Liên D¤u Chân Cûng Không Mu¯n Lßu LÕi Cüa Nguyên T¡c Quét Tß¾c Chiªn Trß¶ng, Chßa Mu¯n Cánh TÕi #Glâu Lan Tàng Bäo Ğµng #Pcüa Góc Sáng Süa Phát Hi®n Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+91	91	4	Thánh Thú S½n Thi¬m Ği®n C¦u	#{_BOSS115}#Pdçn D¡t Ti¬u Ğ® Leo Lên Thánh Thú S½n Ğïnh, Cang Ba Ğªn Mµt NØa LÕi B¸ &U#Pmµt Tiªng Thét Dài Khiªn Cho Cüa Tuyªt L· Vùi L¤p, Chï Còn Mµt Quy¬n #W&I#Ptheo Gió Phi Vû.
+				
+				
+				
+				
+				
+				
+				
+92	92	4	Thánh Thú S½n Khiªt H°n Tích D¸ch	#W&U#PtÕi #Gthánh Thú S½n #Pcùng V¾i #{_BOSS117}#Pchiªn Ğ¡c K¸ch Li®t, B²ng Nhiên B¸ Mµt Kh¯i Bay T¾i V§t CÑng TÕp Trung Ğïnh Ğ¥u, Ğang Mu¯n TÑc Gi§n, Chßa Mu¯n Nh£t Lên Xem, Ğúng Là Mµt Quy¬n #W&I#P, Không Khöi Là Nhân H÷a Ğ¡c Phúc Mà May M¡n.
+				
+				
+				
+				
+				
+				
+				
+93	93	4	Thánh Thú S½n H¤p Huyªt Biên BÑc	#W&U#PtÕi #Gthánh Thú S½n #Pcùng V¾i #{_BOSS116}#Pchiªn Ğ¡c K¸ch Li®t, B²ng Nhiên B¸ Mµt Kh¯i Bay T¾i V§t CÑng TÕp Trung Ğïnh Ğ¥u, Ğang Mu¯n TÑc Gi§n, Chßa Mu¯n Nh£t Lên Xem, Ğúng Là Mµt Quy¬n #W&I#P, Không Khöi Là Nhân H÷a Ğ¡c Phúc Mà May M¡n.
+				
+				
+				
+				
+				
+				
+				
+94	94	4	Minh Giáo 45 Yªu Quyªt	#{_BOSS11}#Pğang #Gthäo Nguyên #Phß¾ng M÷i Ngß¶i Khoe Ra Thâu Ğªn Tài Bäo, Cûng Không Mu¯n #W&U#Pmang Theo Chúng Huynh Ğ® Giªt,#{_BOSS11} Cñc KÏ Vây Cánh B¸ V×a M¾i Tiêu Di®t, Ngã Xu¯ng Ğ¤t Lúc Mµt Quy¬n #W&I#Ptuân Theo Trên Ngß¶i Ği®u Xu¤t.
+				
+				
+				
+				
+				
+				
+				
+95	95	4	Thiªu Lâm Tinh Túc Thiên S½n 45 Yªu Quyªt	#W&U#Pdçn D¡t Tinh Anh Ğ°ng Ğµi TÕi #Gvõ Di #Pb¸ Thß½ng N£ng #{_BOSS9}#Pcüa Quân Ğµi,#{_BOSS9}#Pm¡t Th¤y ĞÕi Thª Ğã M¤t, Dâng Mµt Quy¬n #W&I#Pliên Thanh Xin Khoan Dung.
+				
+				
+				
+				
+				
+				
+				
+96	96	4	Tiêu Dao Nga Mi 45 Yªu Quyªt	#W&U#Pğái Chúng Huynh Ğ® Ğïnh TrÑ S¤m Ğánh Tr× Bö #{_BOSS7}#P,#Gthß½ng S½n #Pcüa ĞÕi Ğ¸a LÕi Khôi Phøc Bình Tînh. Ğ¸a Phß½ng Dân Chúng L¤y Mµt Quy¬n #W&I#Pğem T£ng Làm Báo Ğáp.
+				
+				
+				
+				
+				
+				
+				
+97	97	4	Võ Ğang Thiên Long 45 Yªu Quyªt	#{_BOSS5}#Pğang #Ghuy«n Vû Ğäo #Pbài Binh Bày Tr§n, Ğáng Tiªc Tr§n Hình Chßa Ti®n L÷t Vào #W&U#Pti¬u Ğµi Cüa Ğánh B¤t Ng¶, Quân Lính Tan Rã, Ğành Phäi Giao Ra Mµt Quy¬n #W&I#Pxin Hàng!
+				
+				
+				
+				
+				
+				
+				
+98	98	4	Ti¬u Phiªu Mi¬u Cây QuÕt	#{_BOSS87}#Pğang #Gphiêu Mi­u Phong #Ptrung Quát Tháo Ğ¤u Ngoan, ºc Hiªp Linh ThÑu Cung Chúng,#W&U#Pğúng Lúc Ğu±i T¾i Mµt Cái Tr÷ng Quy«n Ğánh Cho Kì Nhãn MÕo Kim Tinh! Ng¤t Lúc, Mµt Phen #W&I#Pr¾t Ra Ğây.
+				
+				
+				
+				
+				
+				
+				
+99	99	4	ĞÕi Phiªu Mi¬u Cây QuÕt	#{_BOSS70}#Pğang #Gphiêu Mi­u Phong #Ptrung Khoe Ra Kì Hai Thanh ĞÕi ChuÏ Nhß Thª Nào Lşi HÕi, Chßa Mu¯n B¸ #W&U#Ptuân Theo Sau Lßng Mµt Cái Tr÷ng Quy«n Anh Ğäo, Chï Phäi Giao Ra Mµt Phen #W&I#Pai Lên Án Công Khai Nhiêu.
+				
+				
+				
+				
+				
+				
+				
+100	100	4	Yªn TØ ‘ Cây QuÕt	#{_BOSS0}#Pğang #Gyªn TØ ‘ #Ptrung Mßu Hoa Phøc Yªn QuÖ Kª, Cûng Không Mu¯n #W&U#Pmang Theo Ğ°ng Ğµi T¾i R°i, Vài Cái Ğem Ğánh Gøc, Kì Ngã Xu¯ng Ğ¤t Lúc, Mµt Phen #W&I#Ptuân Theo C± Tay Áo Chäy Xu¯ng Ra Ğây.
+				
+				
+				
+				
+				
+				
+				
+101	101	4	Ğ¸a Cung TÑ Ğª H§u	#W&U#R V÷t T¾i #Gt¥n Hoàng Ğ¸a Cung B¯n T¥ng #R, Ğang T¡m RØa Cüa #Gğª H§u #R Phát Hi®n Kì Ğµt Nhiên Kêu To, Thu§n Tay Ğâu Xu¤t Mµt V§t.#W&U#R B¡t L¤y Xem, Oa T¡c Nguyên Lai Là #W&I#R, Nh¤t Th¶i Trong Lòng M×ng RŞ.
+				
+				
+				
+				
+				
+				
+				
+102	102	4	Ğ¸a Cung TÑ T¥n Tß½ng Vong H°n	#W&U#PtÕi #Gt¥n Hoàng Ğ¸a Cung B¯n T¥ng #Pcùng V¾i #GğÕi T¥n Tß¾ng Quân Vong H°n #Pchiªn Ğ¡c K¸ch Li®t, B²ng Nhiên B¸ Mµt Kh¯i Bay T¾i V§t CÑng TÕp Trung Ğïnh Ğ¥u, Ğang Mu¯n TÑc Gi§n, Chßa Mu¯n Nh£t Lên Xem, Ğúng Là #W&I#P, Không Khöi Là Nhân H÷a Ğ¡c Phúc Mà May M¡n.
+				
+				
+				
+				
+				
+				
+				
+103	103	4	Thúc Hà Go TØ	#W&U#Pğã S¾m Nghe Nói Thúc Hà C± Tr¤n Phong Cänh Tuy®t Ğ©p, Th×a D¸p Hôm Nay Häo Th¶i Tiªt Ğªn Du L¸ch.#Ggo TØ Tù Trß·ng #Pği DÕo Th¶i Vô İ Thäi Ğªn H¡n Ném Ra Cüa Hß½ng Tiêu Bì, HoÕt Ğªn V¸ Trí, Ği®u Ra Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+104	104	4	Côn Luân Thái „t Chân Nhân	#W&U#Pğªn #Gcôn Lôn S½n #Pği Bµ,#Gthái „t Chân Nhân #Pkiªn ThÑ Nh¤t Phó Ğiªu Nhân Lang Ğß½ng L§p Mã Ğ¯i V¾i Kì B¯n Phía Thuyªt Giáo,#W&U#Pkhông N« Kì Phi«n Ğßa H¡n Mãnh T¤u Mµt Chút Sau Khi Thu§n Tay MÕc T¦u Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+105	105	4	Phúc Ğ¸a Côn Luân Yêu Vß½ng	#Gcôn Luân Yêu Vß½ng #Pğang #Gcôn Lôn Phúc Ğ¸a #Pbài Binh Bày Tr§n, Ğáng Tiªc Tr§n Hình Chßa Ti®n L÷t Vào #W&U#Pti¬u Ğµi Cüa Ğánh B¤t Ng¶, Quân Lính Tan Rã, Ğành Phäi Giao Ra Mµt Quy¬n #W&I#Pxin Hàng!
+				
+				
+				
+				
+				
+				
+				
+106	106	4	Côn Luân Chß½ng Ngß Ca	#W&U#Pkim Cái B¡t #Gcôn Lôn S½n #Pcüa #Gcôn S½n Chß½ng Ngß Vß½ng #Pchu¦n B¸ Bæa Ån Ngon Mµt Chút, Sş T¾i MÑc Chß½ng Ngß Ca C¤p Hô: Häo Hán Tha MÕng Nµt!#W&I#Pcho Ngài Tác L­ G£p M£t, C¥u BÕn Bi®t C§t Ta!
+				
+				
+				
+				
+				
+				
+				
+107	107	4	Phúc Ğ¸a U Minh	#W&U#Pnh¤t Chiêu Bång Thiên Tuyªt ,#Gcôn Lôn Phúc Ğ¸a -- Tuyªt Ğ¸a U Minh #Pch¯ng ĞŞ Không Ğßşc Cái Này Th¤u Xß½ng Cüa Giá LÕnh, TÕi Li®t Thành Vô S¯ Toái Kh¯i Cüa Ğ°ng Th¶i Ğ¬ LÕi Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+108	108	4	Th§p Nh¸ Sát Tinh	#W&U#PtÕi #Gsinh TØ Lôi Ğài #PcØ Binh Thäo PhÕt Chi Tr¯ng Không Xem Xét Gian, C½ Duyên Xäo Hşp Dß¾i Ngoài İ Mu¯n Ğã ĞÕt Ğßşc Mµt Cái #W&I#P, Th§t Là Vui M×ng Hoa Tay Múa Chân ĞÕo ĞÑng Lên.
+				
+				
+				
+				
+				
+				
+				
+109	109	4	ThÑ L²i Hàn Bång H°	#W&U#Pcùng V¾i #GthÑ L²i Hàn Bång H° #PtÕi #Gkính H° #Plui T¾i So Chiêu Không Dß¾i Tam Bách Hi®p Sau Khi, Thu§n Tay Ğâu Xu¤t Mµt Viên Töi Sş T¾i MÑc H° Yêu Té Lúc Ğøng Ğªn Mµt Cái #W&I#P, Th§t Sñ Là Thiên Giáng H°ng Phúc Nha!
+				
+				
+				
+				
+				
+				
+				
+110	110	4	Tát Mã Boss	#W&U#PsØ Xu¤t Su¯t Ğ¶i S· H÷c, Ğem #Gtát Mã Nhî Hãn #Pcüa #Gô Tß Ngõa Kh¡c #Pch¤n Xu¤t Ba D£m — Ngoài, Chï Th¤y #W&I#Pği®u TÕi Bän Thân Dß¾i Chân, M÷i Ngß¶i Nh¤t Th¶i Trong Lòng M×ng RŞ.
+				
+				
+				
+				
+				
+				
+				
+111	111	4	Thánh Höa Cung Boss	#W&U#Pxoay Ngß¶i Mµt Cái Mãnh Kích, TÕi #Gthánh Höa Cung #Pchính Giæa #Gbái Höa Yêu ĞÕo #Pcüa Ngñc, Chï Th¤y #W&I#Ptuân Theo Cái Này Lão T£c Trên Ngß¶i Ği®u Xu¤t, M÷i Ngß¶i Nh¤t Th¶i Trong Lòng M×ng RŞ.
+				
+				
+				
+				
+				
+				
+				
+112	112	4	Thánh Höa Ti¬u Quái Ği®u Trùng Lâu	&U#PğÕi Hi®p Ğang Thåm Dò #G&S#P, C½ Duyên Xäo Hşp Dß¾i, Thª Nhßng Ğã ĞÕt Ğßşc #Y&I#P, Th§t Sñ Làm Cho Ngß¶i Ta Hâm Mµ Ghen T¸ H§n.
+				
+				
+				
+				
+				
+				
+				
+113	113	4	TÑ Tuy®t Trang	#W&U#PtÕi #GtÑ Tuy®t Trang #Pliên Phá Bàng Xí Cüa Khí Xa Bäo Su¤t, Mßu Ğ¸nh Thiên HÕ, Th§p Bµ Nh¤t Sát Tam ĞÕi Tuy®t KÛ, Bàng Xí Kinh Hãi, Vµi Vàng T¯ng Xu¤t #W&I#Pl¤y Kì Khâm Phøc.
+				
+				
+				
+				
+				
+				
+				
+114	114	4	Thông Thiên Tháp	&U#Pdçn D¡t Huynh Ğ® #Gthông Thiên Tháp #PğÕi Khai Sát Gi¾i, Quá Quan Träm Tß¾ng. Thu Ğßşc Chiªn Lşi Ph¦m Th¶i, Không Ng¶ Phát Hi®n #Y&I#P, Th§t Là Vui M×ng Không Chï!
+				
+				
+				
+				
+				
+				
+				
+115	115	4	Sát Tinh R½i Xu¯ng Liên Quan	#W&U#PtÕi #Gsinh TØ Lôi Ğài #PğÕi Sát TÑ Phß½ng, Thoäi Mái Tuân Theo Chúng Sát Tinh N½i Ğó Cß¾p L¤y #W&I#P!
+				
+				
+				
+				
+				
+				
+116	116	4	Thiªu Th¤t S½n	#W&U#PtÕi #Gthiªu Th¤t S½n #Ps½n Thßşng, Th§n Tr÷ng, SØ Xu¤t Môn Phái Tuy®t Thª KÛ Nång, Chï Th¤y TÑ Phß½ng Ánh LØa B¡n Ra B¯n Phía, Thiªu Th¤t S½n Bày Ra Âm Mßu Giä Kinh Hãi Biªt ĞÕi Thª Ğã M¤t, Vµi Vàng T¯ng Xu¤t #W&I#Pl¤y Kì Khâm Phøc.
+				
+				
+				
+				
+				
+				
+				
+117	117	4	Binh Thánh KÏ Tr§n	#Pğ¯i M£t Giang H° Häo Thü TÑ Phía Vây Công,#GkÏ Tr§n Bên Trong Xßng Bá Giä #Pm£t Không Ğ±i S¡c Ğáp Trä Thong Dong, Ğµt Nhiên Mµt Tiªng Kì T§t Nhß Gió Li«n Biªn M¤t M÷i Ngß¶i Trß¾c M¡t.#W&U#Pnh£t Lên Thßşng Cüa #W&I#Psau Khi, Mi®ng Thì Thào Nói: T§t Nhß Gió Quä Nhiên Danh B¤t Hß Truy«n, Liên Ta Cûng Chï Có Th¬ Thß½ng Ğªn Cüa Ngß½i Hành Nang...... .
+				
+				
+				
+				
+				
+				
+118	117	4	Binh Thánh KÏ Tr§n	#Ptr?n thoát #GkÏ Tr§n Trung Xßng Bá Giä #Pcüa T¤t Sát Bí KÛ Sau Khi,#W&U#Plòng Còn Sş Hãi Cüa Ng°i — Mµt Kh¯i Nham ThÕch Bên Trên. Hãy Còn Th· Dài Gian, Cang Ch¸u Bí KÛ L­ RØa Tµi LÕi Tao Tr÷ng Lñc Xâm Nh§p Cüa Nham ThÕch Ti®n VŞ Vøn M· Ra, ChÑa Nhi«u ThÕch Tiªt Giæa #W&I#Plên Tiªng Trä L¶i R½i Xu¯ng Ğ¤t.
+				
+				
+				
+				
+				
+				
+				
+119	119	4	Thiên Long Huy­n Cänh	#W&U#PtÕi Thiên Long Huy­n Cänh Trung ĞÕi Chiªn Mµt H°i, Ngß¶i Thü Hµ Cu¯i Cùng Nhân Kî Không B¢ng Nhân BÕi HÕ Tr§n Ğªn, Chï Phäi Xu¤t Ra Mµt Cái #W&I#Pb°i Thß¶ng.
+				
+				
+				
+				
+				
+				
+				
+120	120	4	Bàn S½n ĞÕo Nhân	#W&U#Pdçn D¡t Chúng Hào Ki®t Tìm Kiªm Bäo Tàng, Cùng V¾i Bàn S½n ĞÕo Nhân #PğÕi Chiªn Mµt Tråm Hi®p, H¡n Bö LÕi #W&I#Pcu¯ng Quít Ğào T¦u.
+				
+				
+				
+				
+				
+				
+121	120	4	Bàn S½n ĞÕo Nhân	Bàn S½n ĞÕo Nhân #Pthß·ng ThÑc Trong Tay Cüa KÏ Bäo, Ğµt Nhiên #W&U#Pbay Ra, Cß¾p Ği Bàn S½n ĞÕo Nhân #Ptrong Tay Cüa #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+122	122	4	Tàng Kinh Các Boss R½i Xu¯ng Ğiêu Vån Liên Quan	#W&U#PtÕi #Gtàng Kinh Các #Pnghiên Ğ÷c Kinh Thß, Chßa Mu¯n Quét Rác Th¥n Tång #Pkhß¾c — Trong Ğó L¾n Tiªng n Ào,#W&U#Pl¤y ĞÑc Thu Phøc Ngß¶i, V×a Thông Su¯t ĞÕo Lı Thuyªt Cüa Quét Rác Th¥n Tång #Pğành Phäi Xu¤t Ra Mµt Cái #W&I#Pğªn B°i Tµi.
+				
+				
+				
+				
+				
+				
+123	123	4	Vi­n C± Kì H°n	Vi­n C± Kì H°n #Pthß·ng ThÑc Trong Tay Cüa KÏ Bäo, Ğµt Nhiên #W&U#Pbay Ra, Cß¾p Ği Vi­n C± Kì H°n #Ptrong Tay Cüa #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+124	124	4	ĞoÕt Bäo Mã T£c Ğ¥u Lînh	#W&U#PtÕi #G&S#Pdøng Bán Mã Tác Thä Ğäo ĞoÕt Bäo Mã T£c Ğ¥u Lînh #Psau Khi Sßu Xu¤t #W&I#Pvô Cùng Mà Ği.
+				
+				
+				
+				
+				
+				
+125	124	4	ĞoÕt Bäo Mã T£c Ğ¥u Lînh	#W&U#P #G&S#Phô To XÕ Nhân Tiên XÕ Mã! ĞoÕt Bäo Mã T£c Ğ¥u Lînh #Pyêu Quı Thú CßŞi Giao Ra #W&I#Pc¥u Xin Tha ThÑ.
+				
+				
+				
+				
+				
+				
+126	124	4	ĞoÕt Bäo Mã T£c Ğ¥u Lînh	#W&U#PtÕi #G&S#Pki¬m Tra Ğ° Döm Bäo Ğ°, ĞoÕt Bäo Mã T£c Ğ¥u Lînh #Pkhông Nhìn Ğßşc Th§t Giä, Ğßa Ra Døng #W&I#Ptrao Ğ±i.
+				
+				
+				
+				
+				
+				
+				
+127	127	4	Lâu Lan Liên Hoàn Phó Bän	#W&U#Pnh¤t Chiêu Bång Thiên Tuyªt , Höa Di­m Yêu Ma #Pch¯ng ĞŞ Không Ğßşc Cái Này Th¤u Xß½ng Cüa Giá LÕnh, TÕi Li®t Thành Vô S¯ Toái Kh¯i Cüa Ğ°ng Th¶i Ğ¬ LÕi Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+128	128	4	Ngh¸ch T§p HoÕt Ğµng R½i Xu¯ng	#W&U#Pğánh Tan #Y Khiªt Ğan Thích Khách #Pnhi­u LoÕn Túc C¥u Cüa Âm Mßu, Tuân Theo #Y Khiªt Ğan Thích Khách #Ptrên Ngß¶i Sßu Ği R°i Mµt Cái #W&I#P!
+				
+				
+				
+				
+				
+				
+129	129	4	Huyªt Chiªn CØu Lê	#W&U#Pnh¤t Chiêu Bång Thiên Tuyªt , Huy«n Häi Yêu Ma #Pch¯ng ĞŞ Không Ğßşc Cái Này Th¤u Xß½ng Cüa Giá LÕnh, TÕi Li®t Thành Vô S¯ Toái Kh¯i Cüa Ğ°ng Th¶i Ğ¬ LÕi Mµt Cái #W&I#P.
+				
+				
+				
+				
+				
+				
+				
+130	130	4	Huyªt Chiªn NhÕn Môn Quan R½i Xu¯ng	#W&U#Pmµt Chß·ng Ti®n Ğem Liêu Tß¾ng Quân Lînh Ğánh Gøc TÕi Chiªn Mã Bên Trên, Ngay TÕi Liêu Quân Mãnh Tß¾ng Tuân Theo L§p TÑc Ngã Xu¯ng Là Lúc,#W&I#Pthª Nhßng Phân Tán V¸ Trí, M÷i Ngß¶i Mµt Tr§n Vui M×ng!
+				
+				
+				
+				
+				
+				
+131	130	4	Huyªt Chiªn NhÕn Môn Quan R½i Xu¯ng	#Pm÷i Ngß¶i Cùng V¾i Tiêu Phong Càng Ğánh Càng Hång, Ğ¯i M£t ĞÕi Liêu Danh Tß¾ng Cûng Không Chút Nào Sş Hãi, Mµt Phen K¸ch Chiªn Sau Ğó,#W&U#Pphát Hi®n Thßşng Thª Nhßng Có V×a Ğªn Quang, Nh£t Lên Xem Dî Nhiên Là #W&I#P, Th§t Sñ Là Nh¤t Bút İ NgoÕi Chi Tài A!
+				
+				
+				
+				
+				
+				
+132	130	4	Huyªt Chiªn NhÕn Môn Quan R½i Xu¯ng	#Ptiêu Phong TÕi Các Lµ Anh Hùng Cüa Hi®p Trş HÕ, R¯t Cøc B¡t Giæ ĞÕi Liêu Danh Tß¾ng, BÑc Cüa Liêu Quân Bây Gi¶ Lui Binh, Ngay TÕi #W&U#Pd÷n D©p Liêu Quân ĞÕi Trß¾ng Là Lúc Thª Nhßng Phát Hi®n #W&I#P, Trong Lòng Mµt Tr§n Vui M×ng!
+				
+				
+				
+				
+				
+				
+				
+133	133	4	Lang Hoàn Phúc Ğ¸a R½i Xu¯ng	#W&U#Phu« Chúng Hào Hi®p Lñc S¤m #Glang Hoàn Phúc Ğ¸a #P, N½i N½i T¥m Bäo! Chï Th¤y Quang Hoa Ch¾p Ğµng, Mµt Cái #W&I#Ptuân Theo Kì Dß¾i Thân Hi®n Ra Ğªn!
+				
+				
+				
+				
+				
+				
+134	134	4	Tam Th¥n Huy­n Cänh R½i Xu¯ng	#W&U#Phu« Chúng Hào Hi®p Lñc S¤m #Gtam Th¥n Huy­n Cänh #P, Cu¯i Cùng Ğem Th¥n Thú #Pkích Phiên V¸ Trí! Chï Th¤y Quang Hoa Ch¾p Ğµng, Mµt Cái #W&I#Ptuân Theo Kì Dß¾i Thân Hi®n Ra Ğªn!
+				
+				
+				
+				
+				
+				
+				
+135	135	4	Thiên Hoang Tru Ma	#W&U#Phu« Chúng Hào Hi®p Lñc S¤m #Glâm Häi Khê C¯c #P, Cu¯i Cùng Ğem Tru Phï Bình LoÕn Ğem Yêu Ma #Pkích Phiên V¸ Trí! Chï Th¤y Quang Hoa Ch¾p Ğµng, Mµt Cái #W&I#Ptuân Theo Kì Dß¾i Thân Hi®n Ra Ğªn!
+				
+				
+				
+				
+				
+				
+				
+136	136	4	Dã NgoÕi Ği DÕo	#W&U#Plà Cà L½ Ph¤t Ph½ Cüa TÕi #Gchung Quanh Ği DÕo #P, Ği T¾i Ği T¾i B¸ Này N÷ Sçy #Psu¤t Phiên Trên M£t Ğ¤t! Chï Th¤y Quang Hoa Ch¾p Ğµng, Mµt Cái #W&I#Ptuân Theo Kì Dß¾i Thân Hi®n Ra Ğªn, Trong Lòng Mµt Tr§n Vui M×ng!
+				
+				
+				
+				
+				
+				
+				
+137	137	4	Tân Thü Boos	#W&U#PtÕi #G&S#PğÕi Chiªn # Tân Thü Boos#P, Nhân Ğ¯i Thü Quá Cß¶ng ĞÕi, Ti®n Giao Ra #W&I#P, BÕi Tr§n Mà Ği.
+				
+				
+				
+				
+				
+138	138	4	Tân Thü Boos	#W&U#P #G&S#Pkh± Chiªn # Tân Thü Boos#P, T¯i L¤y Nh¤t Chiêu Th¡ng Hi¬m, Chï Th¤y #W&I#PtÕi Kì Trên Ngß¶i Chäy Xu¯ng, Ti®n Ğem Chi Thu Vào Trong Túi
+				
+				
+				
+				
+				
+139	139	4	Tân Thü Boos	#W&U#Phôm Nay T¦u ĞÕi V§n, TÕi #G&S#Ptùy İ Giªt Chªt Nh¤t Chï Ğ± Th×a Phäi Ğªn #W&I#P, Th§t Sñ Là Ghen T¸ Ngß¶i Bên Ngoài.
+				
+				
+				
+				
+				
+140	140	4	Tân Thü Boos	#W&U#Pdçn D¡t Chúng Hào Ki®t TÕi #G&S#Ptìm Kiªm Bäo Tàng, Cùng V¾i # Tân Thü Boos#PğÕi Chiªn Mµt Tråm Hi®p, H¡n Bö LÕi #W&I#Pcu¯ng Quít Ğào T¦u.
+				
+				
+				
+				
+				
+141	141	4	Cao C¤p Boos	#W&U#P #G&S#Pkh± Chiªn # Cao C¤p Boos#P, Phí SÑc Chín Trâu Hai H± Chï Th¤y #W&I#PtÕi Kì Trên Ngß¶i R½i Xu¯ng.
+				
+				
+				
+				
+142	142	4	Cao C¤p Boos	#W&U#Pdçn D¡t Chúng Anh Hùng TÕi #G&S#Pthß·ng Cänh, Ğøng T¾i # Cao C¤p Boos#Pti®n Cùng V¾i To L¾n Chiªn Mµt Tråm Hi®p, Chï Th¤y Kì Bö LÕi #W&I#Phoäng LoÕn Mà Bö ChÕy.
+				
+				
+				
+				
+143	143	4	Cao C¤p Boos	#W&U#Phôm Nay T¦u ĞÕi V§n, TÕi #G&S#Pgiªt Chªt Nh¤t Chï Ğ± Th×a Phäi Ğªn #W&I#P, Th§t Sñ Là Ghen T¸ Ngß¶i Bên Ngoài.
+				
+				
+				
+				
+144	144	4	Cao C¤p Boos	#W&U#PtÕi #G&S#PğÕi Chiªn # Cao C¤p Boos#P, Nhân Ğ¯i Thü Quá Cß¶ng ĞÕi, Ti®n Giao Ra #W&I#P, Phçn Nµ R¶i Ği.
+				
+				
+				
+				
+				
+145	145	4	Ma Gi¾i SÑ Giä	#W&U#Pğã S¾m Nghe Nói Thúc Hà C± Tr¤n Phong Cänh Tuy®t Ğ©p, Th×a D¸p Hôm Nay Häo Th¶i Tiªt Ğªn Du L¸ch.#Ggo TØ Tù Trß·ng #Pği DÕo Th¶i Vô İ Thäi Ğªn H¡n Ném Ra Cüa Hß½ng Tiêu Bì, HoÕt Ğªn V¸ Trí, Ği®u Ra Mµt Cái #W&I#P.
+				
+				
+				
+				
+146	146	4	Ma Vß½ng	#W&U#PtÕi #G&S#PğÕi Chiªn # Ma Vß½ng Quân Ğµi #P, Khiªn Cho Quân Lính Tan Rã! Th¡ng Lşi Cüa Anh Hùng #W&U#Ptuân Theo Thßşng Nh£t Lên Mµt Cái #W&I#P, Cùng V¾i Ğ°ng Ğµi Môn Nhìn Nhau Cß¶i To
+				
+				
+				
+				
+147	147	4	Thiên Ğª Cân Xi Vßu	#W&U#PtÕi #G&S#Pg£p Ğßşc # Máy Chü Kªt Cøc Boos#Pcüa Thi Th¬ Mu¯n Bàn Hß¾ng T¾i N½i Khác, Cánh Tuân Theo Thi Th¬ HÕ Phát Hi®n Mµt Cái #W&I#P.
+				
+				
+				
+				
+148	148	4	Boss Khác	#W&U#PtÕi #G&S#Pthành Công Giªt Máy Chü #Boos#P, Hùng H± Cüa Bång Ghª, Dép Lê, Hành Tây. T« Phát, Và Cao HÑng Cüa Nh£t Lên Kì Lßu LÕi Cüa #W&I#Pnh¤t Ki®n
+				
+				
+149	149	4	Boss Khác	#Pmáy Chü Cüa Boos#PğÕi Quân TÕi #G&S#Pb¸ #W&U#Pch£n ĞÑng Mµt Chút Hành Hung, Ném Bao G°m #W&I#P· Bên Trong Cüa R¤t Nhi«u Bäo V§t, B¯n Phía Bôn Ğào!
+				
+				
+150	150	4	Tô Châu	Ti¬u U BÕo Tï L® Biên T§p Khí
+				
+151	151	4	Thiên Long Thiªu Lâm 80 Yªu Quyªt	#{_BOSS118}#PtÕi #Gtàng Kinh Các #Pcß¶ng ĞoÕt Kinh Thß, M¡t Th¤y S¨ Ğ¡c Thü Lúc, B¸ #W&U#Pthân Cß¾c Nh¤t Bán, Bän Thân Bän Thân B¸ Tr÷ng Thß½ng Không Nói, Vçn Tuân Theo Áo Cà Sa Trung Ği®u Ra Mµt Quy¬n #W&I#P.
